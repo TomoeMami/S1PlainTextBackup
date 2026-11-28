@@ -1665,3 +1665,19 @@ Blu-ray附生产限定版将收录Ave Mujica LIVE TOUR 2026「Exitus」-FINAL- D
 
        [https://www.youtube.com/watch?v=iX3OwPyPxII](https://www.youtube.com/watch?v=iX3OwPyPxII)
 
+
+*****
+
+####  asikies  
+##### 42242#       发表于 2026-11-28 20:50
+
+剧场版这就没了？
+
+
+*****
+
+####  asikies  
+##### 42242#       发表于 2026-11-28 20:50
+
+剧场版这就没了？
+
