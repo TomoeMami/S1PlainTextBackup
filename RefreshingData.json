@@ -12552,7 +12552,7 @@
     "lastedit": 1795875060,
     "category": "漫区",
     "active": true,
-    "update": true
+    "update": false
   },
   "2271402": {
     "totalreply": 8770,
@@ -13074,7 +13074,7 @@
     "lastedit": 1795875480,
     "category": "漫区",
     "active": true,
-    "update": true
+    "update": false
   },
   "1992785": {
     "totalreply": 447,
@@ -13575,7 +13575,7 @@
     "totalreply": 44536,
     "title": "[【B92】VUP综合讨论楼]",
     "newtitle": "[【B92】VUP综合讨论楼]",
-    "lastedit": 1795878170,
+    "lastedit": 1795878600,
     "category": "虚拟主播区专楼",
     "active": true,
     "update": false
@@ -13863,9 +13863,9 @@
     "totalreply": 150,
     "title": "[【2026年／10月播出】罗梅莉亚战记 动画⚔️预告解禁‼️]",
     "newtitle": "[【2026年／10月播出】罗梅莉亚战记 动画⚔️预告解禁‼️]",
-    "lastedit": 1795357122,
+    "lastedit": 1795878480,
     "category": "漫区",
-    "active": false,
+    "active": true,
     "update": false
   },
   "2280008": {
@@ -13893,7 +13893,7 @@
     "lastedit": 1795878000,
     "category": "漫区",
     "active": true,
-    "update": true
+    "update": false
   },
   "2283078": {
     "totalreply": 935,
@@ -17025,7 +17025,7 @@
     "lastedit": 1795873740,
     "category": "外野",
     "active": true,
-    "update": true
+    "update": false
   },
   "2294763": {
     "totalreply": 100,
@@ -17331,7 +17331,7 @@
     "lastedit": 1795878300,
     "category": "外野",
     "active": true,
-    "update": true
+    "update": false
   },
   "2289162": {
     "totalreply": 215,
@@ -17619,7 +17619,7 @@
     "lastedit": 1795875900,
     "category": "外野",
     "active": true,
-    "update": true
+    "update": false
   },
   "2294857": {
     "totalreply": 42,
