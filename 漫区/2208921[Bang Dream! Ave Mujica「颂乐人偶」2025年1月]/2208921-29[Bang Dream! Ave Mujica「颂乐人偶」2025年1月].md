@@ -1887,3 +1887,254 @@ Blu-ray附生产限定版将收录Ave Mujica LIVE TOUR 2026「Exitus」-FINAL- D
 #AveMujica# #BanGDream#</blockquote>
        [https://www.bilibili.com/video/BV1etyUzWEDt](https://www.bilibili.com/video/BV1etyUzWEDt)
 
+
+*****
+
+####  堀内爱里衣  
+##### 42243#       发表于 2026-11-28 21:43
+
+       <[strong>剧场版「BanG Dream! Ave Mujica prima aurora」观影礼仪讲座剧场</strong>](https://www.bilibili.com/video/BV1etyUzWEDt) <blockquote>
+
+<img src="https://img.stage1st.com/forum/202611/28/214007zlzbt8pkl85k5tpb.jpg" referrerpolicy="no-referrer">
+
+<strong>cf17a67e32e72b1e92e134da971cd4d414fac048.jpg</strong> (363.44 KB, 下载次数: 0)
+
+下载附件
+
+2026-11-28 21:40 上传
+
+※本视频将限时公开至2026年12月14日00:00（北京时间）。
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+Ave Mujica 8th LIVE「Discrimen Fati」
+
+2027年5月29日（周六）・30日（周日）K-Arena YOKOHAMA
+
+Ave Mujica迄今为止规模最大的单独LIVE 2DAYS公演。
+
+门票最速先行抽选申请券将封入Ave Mujica Mini Album「神の名を」初回生产分中。
+
+详情请见：[https://bang-dream.com/events/avemujica-8th/](https://bang-dream.com/events/avemujica-8th/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」
+
+将于2027年1月8日（周五）正式放送。
+
+敬请期待后续情报！
+
+详情请见：[https://anime.bang-dream.com/mygo-avemujica/](https://anime.bang-dream.com/mygo-avemujica/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+Ave Mujica 4th Single 发售纪念LIVE「Anima Incorrupta」
+
+2027年2月27日（周六） duo MUSIC EXCHANGE
+
+为纪念Ave Mujica 4th Single发售而举办的特别LIVE。
+
+门票抽选申请券将封入Ave Mujica 4th Single初回生产分中。
+
+详情请见：[https://bang-dream.com/events/avemujica_anima-incorrupta/](https://bang-dream.com/events/avemujica_anima-incorrupta/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+「EVANESCENCE 2026 JAPAN」
+
+2026年12月1日（周二）・2日（周三） SGC HALL ARIAKE
+
+2026年12月4日（周五） Zepp Osaka Bayside
+
+BanG Dream!旗下乐队Ave Mujica将作为助演嘉宾出演。
+
+详情请见：[https://www.creativeman.co.jp/artist/2026/12evanescence/](https://www.creativeman.co.jp/artist/2026/12evanescence/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+Ave Mujica Mini Album「神の名を」
+
+现正好评发售中。
+
+Blu-ray附生产限定版将收录Ave Mujica LIVE TOUR 2026「Exitus」-FINAL- DAY2演出影像。
+
+限量生产5,000张的特装版除上述影像外，还将收录同场LIVE的DAY1演出影像。
+
+详情请见：[https://bang-dream.com/discographies/4238/](https://bang-dream.com/discographies/4238/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+全新手机游戏「BanG Dream! Our Notes（アワーノーツ）」
+
+详情请见：[https://bang-dream-on.bushimo.jp/](https://bang-dream-on.bushimo.jp/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+#AveMujica# #BanGDream#</blockquote>
+       [https://www.bilibili.com/video/BV1etyUzWEDt](https://www.bilibili.com/video/BV1etyUzWEDt)
+
+*****
+
+####  堀内爱里衣  
+##### 42244#       发表于 2026-11-28 22:01
+
+       <[strong>剧场版「BanG Dream! Ave Mujica prima aurora」</strong>](https://www.bilibili.com/video/BV1YbyUzXEWs) <blockquote>
+
+※本视频将限时公开至2026年12月14日00:00（北京时间）。
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+Ave Mujica 8th LIVE「Discrimen Fati」
+
+2027年5月29日（周六）・30日（周日）K-Arena YOKOHAMA
+
+Ave Mujica迄今为止规模最大的单独LIVE 2DAYS公演。
+
+门票最速先行抽选申请券将封入Ave Mujica Mini Album「神の名を」初回生产分中。
+
+详情请见：[https://bang-dream.com/events/avemujica-8th/](https://bang-dream.com/events/avemujica-8th/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」
+
+将于2027年1月8日（周五）正式放送。
+
+敬请期待后续情报！
+
+详情请见：[https://anime.bang-dream.com/mygo-avemujica/](https://anime.bang-dream.com/mygo-avemujica/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+Ave Mujica 4th Single 发售纪念LIVE「Anima Incorrupta」
+
+2027年2月27日（周六） duo MUSIC EXCHANGE
+
+为纪念Ave Mujica 4th Single发售而举办的特别LIVE。
+
+门票抽选申请券将封入Ave Mujica 4th Single初回生产分中。
+
+详情请见：[https://bang-dream.com/events/avemujica_anima-incorrupta/](https://bang-dream.com/events/avemujica_anima-incorrupta/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+「EVANESCENCE 2026 JAPAN」
+
+2026年12月1日（周二）・2日（周三） SGC HALL ARIAKE
+
+2026年12月4日（周五） Zepp Osaka Bayside
+
+BanG Dream!旗下乐队Ave Mujica将作为助演嘉宾出演。
+
+详情请见：[https://www.creativeman.co.jp/artist/2026/12evanescence/](https://www.creativeman.co.jp/artist/2026/12evanescence/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+Ave Mujica Mini Album「神の名を」
+
+现正好评发售中。
+
+Blu-ray附生产限定版将收录Ave Mujica LIVE TOUR 2026「Exitus」-FINAL- DAY2演出影像。
+
+限量生产5,000张的特装版除上述影像外，还将收录同场LIVE的DAY1演出影像。
+
+详情请见：[https://bang-dream.com/discographies/4238/](https://bang-dream.com/discographies/4238/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+全新手机游戏「BanG Dream! Our Notes（アワーノーツ）」
+
+详情请见：[https://bang-dream-on.bushimo.jp/](https://bang-dream-on.bushimo.jp/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+#AveMujica# #BanGDream#</blockquote>
+       [https://www.bilibili.com/video/BV1YbyUzXEWs](https://www.bilibili.com/video/BV1YbyUzXEWs)
+
+*****
+
+####  堀内爱里衣  
+##### 42245#       发表于 2026-11-28 22:02
+
+       <[strong>剧场版「BanG Dream! Ave Mujica prima aurora」</strong>](https://www.bilibili.com/video/BV1YbyUzXEWs) <blockquote>
+
+<img src="https://img.stage1st.com/forum/202611/28/214736nb1rorrjbhbjzozi.jpg" referrerpolicy="no-referrer">
+
+<strong>0656f10226bbc3b50aa4f90036d8a5fa5492ba4c.jpg</strong> (446.36 KB, 下载次数: )
+
+下载附件
+
+2026-11-28 21:47 上传
+
+※本视频将限时公开至2026年12月14日00:00（北京时间）。
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+Ave Mujica 8th LIVE「Discrimen Fati」
+
+2027年5月29日（周六）・30日（周日）K-Arena YOKOHAMA
+
+Ave Mujica迄今为止规模最大的单独LIVE 2DAYS公演。
+
+门票最速先行抽选申请券将封入Ave Mujica Mini Album「神の名を」初回生产分中。
+
+详情请见：[https://bang-dream.com/events/avemujica-8th/](https://bang-dream.com/events/avemujica-8th/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」
+
+将于2027年1月8日（周五）正式放送。
+
+敬请期待后续情报！
+
+详情请见：[https://anime.bang-dream.com/mygo-avemujica/](https://anime.bang-dream.com/mygo-avemujica/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+Ave Mujica 4th Single 发售纪念LIVE「Anima Incorrupta」
+
+2027年2月27日（周六） duo MUSIC EXCHANGE
+
+为纪念Ave Mujica 4th Single发售而举办的特别LIVE。
+
+门票抽选申请券将封入Ave Mujica 4th Single初回生产分中。
+
+详情请见：[https://bang-dream.com/events/avemujica_anima-incorrupta/](https://bang-dream.com/events/avemujica_anima-incorrupta/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+「EVANESCENCE 2026 JAPAN」
+
+2026年12月1日（周二）・2日（周三） SGC HALL ARIAKE
+
+2026年12月4日（周五） Zepp Osaka Bayside
+
+BanG Dream!旗下乐队Ave Mujica将作为助演嘉宾出演。
+
+详情请见：[https://www.creativeman.co.jp/artist/2026/12evanescence/](https://www.creativeman.co.jp/artist/2026/12evanescence/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+Ave Mujica Mini Album「神の名を」
+
+现正好评发售中。
+
+Blu-ray附生产限定版将收录Ave Mujica LIVE TOUR 2026「Exitus」-FINAL- DAY2演出影像。
+
+限量生产5,000张的特装版除上述影像外，还将收录同场LIVE的DAY1演出影像。
+
+详情请见：[https://bang-dream.com/discographies/4238/](https://bang-dream.com/discographies/4238/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+全新手机游戏「BanG Dream! Our Notes（アワーノーツ）」
+
+详情请见：[https://bang-dream-on.bushimo.jp/](https://bang-dream-on.bushimo.jp/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+#AveMujica# #BanGDream#</blockquote>
+       [https://www.bilibili.com/video/BV1YbyUzXEWs](https://www.bilibili.com/video/BV1YbyUzXEWs)
+
