@@ -9875,3 +9875,13 @@ yes，向 Google 申请的，目前第三方都是要走 Google 审核，加入�
 
 感觉去年是AI暴打文书和翻译行业，今年前半年是视频和Coding。现在感觉是开始暴打游戏、数学和科学之类了。硅基爬科技树就是快啊。
 
+
+*****
+
+####  tonyunreal  
+##### 21510#       发表于 2026-11-28 20:03
+
+[https://github.com/anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune)
+
+opencode已官方加入rust神教
+
