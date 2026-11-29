@@ -2389,3 +2389,38 @@ Blu-ray附生产限定版将收录Ave Mujica LIVE TOUR 2026「Exitus」-FINAL- D
 #AveMujica# #BanGDream#</blockquote>
        [https://www.bilibili.com/video/BV1YbyUzXEWs](https://www.bilibili.com/video/BV1YbyUzXEWs)
 
+
+*****
+
+####  堀内爱里衣  
+##### 42246#       发表于 2026-11-29 14:34
+
+       
+
+<img src="https://img.stage1st.com/forum/202611/29/143408xfn9n51b4073e0f5.png" referrerpolicy="no-referrer">
+
+<strong>2026-11-29_14-29-51.png</strong> (1.45 MB, 下载次数: 0)
+
+下载附件
+
+2026-11-29 14:34 上传
+
+       [https://x.com/bang_dream_info/status/2126858691702141025](https://x.com/bang_dream_info/status/2126858691702141025)
+
+       [https://tver.jp/episodes/epr3s3ciel](https://tver.jp/episodes/epr3s3ciel)
+
+​
+
+       <strong>【Avemujica】《KiLLKiSS》_2026/11/28直播（大模型字幕）</strong> <blockquote>
+
+<img src="https://img.stage1st.com/forum/202611/29/143408o1bur1p51ubfp1bf.jpg" referrerpolicy="no-referrer">
+
+<strong>bf383502510c6822e3e55d38e5cd3003a3ed1156.jpg</strong> (222.58 KB, 下载次数: 0)
+
+下载附件
+
+2026-11-29 14:34 上传
+
+</blockquote>
+       [https://www.bilibili.com/video/BV1kW1MzZEeU](https://www.bilibili.com/video/BV1kW1MzZEeU)
+

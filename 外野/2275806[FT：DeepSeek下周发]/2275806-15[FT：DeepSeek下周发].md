@@ -10200,3 +10200,48 @@ https://www.zhihu.com/question/1993286763838472971/answer/2110120041253430949?sh
 大肥鱼在推特上二次爆火，连反应慢的日本人都开始大规模讨论了</blockquote>
 日本人说大肥鱼视频是虐待大肥鱼<img src="https://static.stage1st.com/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  warlock228  
+##### 21521#       发表于 2026-11-29 15:15
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70562932&amp;ptid=2275806" target="_blank">静哮苍穹 发表于 2026-11-29 14:11</a>
+
+日本人说大肥鱼视频是虐待大肥鱼</blockquote>
+确实最近冒出很多克劳德和大肥龙整蛊大肥鱼的视频
+
+*****
+
+####  The_Ether_  
+##### 21522#       发表于 2026-11-29 15:29
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70562932&amp;ptid=2275806" target="_blank">静哮苍穹 发表于 2026-11-29 14:11</a>
+
+日本人说大肥鱼视频是虐待大肥鱼</blockquote>
+看到各种语言的评论里只有日本人有这想法，感觉日本确实很多人有大病
+
+*****
+
+####  MW1314  
+##### 21523#       发表于 2026-11-29 15:55
+
+<img src="https://static.stage1st.com/image/smiley/face2017/067.png" referrerpolicy="no-referrer">对恶作剧的PTSD犯了，不安desu，启动！
+
+*****
+
+####  洛拉斯  
+##### 21524#       发表于 2026-11-29 17:33
+
+我现在同时用qoder，workbuddy和豆包工作上的Deepseek
+
+我发现阿里最抠门，同样积分跑的量最少。
+
+workbuddy比较大方，而且比较开放，系统提示词就放本地，我直接cdp模式让其客户端化为DSH子代理干活
+
+豆包工作最保守，提示词完全在服务器，本地只能看到注册技能的提示词，不过现在版本Deepseek完全免费，爽蹬。而且还有一点，豆包工作的长任务完成效果最好，虽然慢，但是bug最少，返工最少，oneshot成功率最高。看样子同样模型不同的约束器还是有影响的。
+
+DSH最近反而用的最少，一个是真花钱，二个是毛坯房要装修太多了，目前让workbuddy装修中。
+
+国内这波AI圈地，爽到
+

@@ -22,3 +22,17 @@
 
 比较想吐槽的地方就是类废土的世界观一群人竟然能够这么悠闲的天天喝咖啡办电竞看S赛靠比赛来大兴发展旅游业<img src="https://static.stage1st.com/image/smiley/face2017/067.png" referrerpolicy="no-referrer"> 要素太多了。看到现在六分还是有的，就看后面怎么拍了。
 
+
+*****
+
+####  aptx8285144  
+##### 54#       发表于 2026-11-29 15:46
+
+ 本帖最后由 aptx8285144 于 2026-11-29 15:49 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70562890&amp;ptid=2193041" target="_blank">hikuchimakoto 发表于 2026-11-29 13:42</a>
+
+一口气追到最新话，一开始看到bgm上4.几的时候还以为剧情有多烂，结果只是剧情推进方式太“传统”了，前几 ...</blockquote>
+其实分低估计主要是因为<strong>不喜欢魔鬼经理人把这三个都是连哄带骗拐进来的</strong>，然后男主即想立足本地找人 又愿意玩游戏，性格木讷而愿意听从经理人摆布（而另外2个队友还会口头抗议和抱怨经理人），海里和露德拉都不是特别讨喜的性格（所以b站up主有指责这两个都是烂人<img src="https://static.stage1st.com/image/smiley/face2017/068.png" referrerpolicy="no-referrer">。不过有一说一，第二话开始，有些侧面描写也把这些人关系给密切化了，男二和男一谈自己的过去，红发称赞男二的技术，服务娘坚决不让露德拉上机等等
+
+还有个原因应该是<strong>电竞题材的外皮劝退很多人</strong>，机战虽然可圈可点但因为背景设定不够亮的关系，对于经历90,00世代的阿宅们而言就不如太多了，不过我适应了这种机战环境后就感觉还可以
+
