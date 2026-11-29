@@ -10061,3 +10061,35 @@ opencode已官方加入rust神教
 —— 来自 Xiaomi 25060RK16C, Android 17, 鹅球 v3.5.99 ...</blockquote>
 本地小炉子界的巨大损失了
 
+
+*****
+
+####  cube  
+##### 21514#       发表于 2026-11-29 12:36
+
+<img src="https://img.stage1st.com/forum/202611/29/123606ty77cq551c1jwl4a.jpg" referrerpolicy="no-referrer">
+
+<strong>76d21b21ly1ijiy7iaspnj20so0h7jtw.jpg</strong> (57.38 KB, 下载次数: 0)
+
+下载附件
+
+2026-11-29 12:36 上传
+
+串麻了<img src="https://static.stage1st.com/image/smiley/face2017/067.png" referrerpolicy="no-referrer">。
+
+
+*****
+
+####  cube  
+##### 21514#       发表于 2026-11-29 12:36
+
+<img src="https://img.stage1st.com/forum/202611/29/123606ty77cq551c1jwl4a.jpg" referrerpolicy="no-referrer">
+
+<strong>76d21b21ly1ijiy7iaspnj20so0h7jtw.jpg</strong> (57.38 KB, 下载次数: 0)
+
+下载附件
+
+2026-11-29 12:36 上传
+
+串麻了<img src="https://static.stage1st.com/image/smiley/face2017/067.png" referrerpolicy="no-referrer">。
+
