@@ -10039,3 +10039,13 @@ opencode已官方加入rust神教
 
 2026-11-28 22:25 上传
 
+
+*****
+
+####  tonyunreal  
+##### 21512#       发表于 2026-11-29 11:57
+
+著名项目heretic的作者p-e-w因健康原因退网了
+
+—— 来自 Xiaomi 25060RK16C, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v3.5.99
+
