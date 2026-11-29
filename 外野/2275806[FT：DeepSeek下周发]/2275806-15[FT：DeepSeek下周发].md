@@ -10189,3 +10189,14 @@ https://www.zhihu.com/question/1993286763838472971/answer/2110120041253430949?sh
 
 2026-11-29 13:57 上传
 
+
+*****
+
+####  静哮苍穹  
+##### 21520#       发表于 2026-11-29 14:11
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70562917&amp;ptid=2275806" target="_blank">The_Ether_ 发表于 2026-11-29 13:57</a>
+
+大肥鱼在推特上二次爆火，连反应慢的日本人都开始大规模讨论了</blockquote>
+日本人说大肥鱼视频是虐待大肥鱼<img src="https://static.stage1st.com/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
