@@ -10173,3 +10173,19 @@ https://www.zhihu.com/question/1993286763838472971/answer/2110120041253430949?sh
 
 我个人认为奇点的实现不是瞬间的事，而是一个过程。或者说等绝大部分人意识过来的时候已经在奇点后了。从这个角度说现在我们可能已经在跨过奇点
 
+
+*****
+
+####  The_Ether_  
+##### 21519#       发表于 2026-11-29 13:57
+
+大肥鱼在推特上二次爆火，连反应慢的日本人都开始大规模讨论了<img src="https://static.stage1st.com/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+<img src="https://img.stage1st.com/forum/202611/29/135718zggglg22nxhh7sqh.jpg" referrerpolicy="no-referrer">
+
+<strong>DDAFF61D4D602FAAC452C19F6371681A.jpg</strong> (41.22 KB, 下载次数: 0)
+
+下载附件
+
+2026-11-29 13:57 上传
+
