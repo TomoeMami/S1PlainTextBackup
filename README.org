@@ -10,6 +10,8 @@
 |[[https://github.com/TomoeMami/S1PlainTextArchive2022][2022]]|[[https://github.com/TomoeMami/S1PlainTextArchive2023][2023]]|[[https://github.com/TomoeMami/S1PlainTextArchive2024][2024]]|[[https://github.com/TomoeMami/S1PlainTextArchive2025][2025]]
 |[[https://github.com/TomoeMami/S1PlainTextArchive2026][2026年至今]] ||
 
+* 重要更新
+2026年11月29日，S1论坛正式加上需要一段时间验证一次的反爬，本REPO即日起停止更新。
 ** 目前支持的特殊效果
 
 - 粗体
