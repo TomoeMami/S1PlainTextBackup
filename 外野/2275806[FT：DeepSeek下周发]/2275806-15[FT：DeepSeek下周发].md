@@ -10093,3 +10093,13 @@ opencode已官方加入rust神教
 
 串麻了<img src="https://static.stage1st.com/image/smiley/face2017/067.png" referrerpolicy="no-referrer">。
 
+
+*****
+
+####  Promeus  
+##### 21515#       发表于 2026-11-29 13:05
+
+https://www.zhihu.com/question/1993286763838472971/answer/2110120041253430949?share_code=1nxi9hhaSlOkt&amp;utm_psn=2110358483451241993
+
+按照这个分析可能梁子新开源的东西和华子之前部署的25.6万卡超节点有关？<img src="https://static.stage1st.com/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
