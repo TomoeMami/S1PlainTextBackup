@@ -3879,3 +3879,53 @@ rc2出了但是没更新模型(
 嗷，谢谢。另外问下大家都用的是什么？我GPT,WORKBUDDY,COMMAND CODE,DEEPSEEK HARNESS开了四个用，感觉 ...</blockquote>
 直接API调用就行了
 
+
+*****
+
+####  cscbzcbz  
+##### 25496#       发表于 2026-12-29 19:50
+
+完全没动静，rc2理论是否已经可以宣告破产<img src="static/image/smiley/face2017/066.png" referrerpolicy="no-referrer">
+
+[论坛助手,iPhone](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2029836)
+
+*****
+
+####  D.C.alFine  
+##### 25497#       发表于 2026-12-29 19:52
+
+<blockquote>cscbzcbz 发表于 2026-12-29 19:50
+完全没动静，rc2理论是否已经可以宣告破产
+
+论坛助手,iPhone</blockquote>
+rc2不绑定新模型，新模型绑定rc2(
+
+*****
+
+####  很久就在那边l  
+##### 25498#       发表于 2026-12-29 19:54
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70673391&amp;ptid=2275806" target="_blank">神手之兔 发表于 2026-12-29 19:14</a>
+嗷，谢谢。另外问下大家都用的是什么？我GPT,WORKBUDDY,COMMAND CODE,DEEPSEEK HARNESS开了四个用，感觉 ...</blockquote>
+用magpie全部反代到你喜欢的agent上，或者在t3 code/kettu用
+
+—— 来自 Xiaomi 2407FRK8EC, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
+
+*****
+
+####  serj005  
+##### 25499#       发表于 2026-12-29 19:54
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70673546&amp;ptid=2275806" target="_blank">cscbzcbz 发表于 2026-12-29 19:50</a>
+完全没动静，rc2理论是否已经可以宣告破产
+
+论坛助手,iPhone</blockquote>
+目前规律是新模型必有rc2,但rc2不一定有新模型<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  mrkikokiko  
+##### 25500#       发表于 2026-12-29 19:56
+
+这个rc2看起来没啥内容，只是修复了一些小bug
+
