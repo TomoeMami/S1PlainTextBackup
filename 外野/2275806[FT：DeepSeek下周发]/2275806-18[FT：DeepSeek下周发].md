@@ -2845,3 +2845,56 @@ kale
 
 和gpt一个天上一个地下
 
+
+*****
+
+####  mrkikokiko  
+##### 25423#       发表于 2026-12-29 15:42
+
+怪不得我的任务半个小时还没跑完<img src="static/image/smiley/face2017/233.png" referrerpolicy="no-referrer">
+
+*****
+
+####  杀人鲸  
+##### 25424#       发表于 2026-12-29 15:45
+
+说起来现在倒是没用，所以API的接口那边是不是也停了呢？
+
+—— 来自 [S1Fun](https://s1fun.koalcat.com)
+
+*****
+
+####  猫🐱  
+##### 25425#       发表于 2026-12-29 15:45
+
+据腾讯科技，中芯国际联合创始人谢志峰近日在一次专访中给出一个判断：国产芯片制造与台积电的差距不在缩小，而在扩大。谢志峰说：“原来我们最鼎盛的时候，离台积电的距离就差一年；今天这个距离已经到五六年了。”
+
+*****
+
+####  夜雨夜雨夜雨  
+##### 25426#       发表于 2026-12-29 15:45
+
+ 本帖最后由 夜雨夜雨夜雨 于 2026-12-29 15:47 编辑 
+
+应该是也卡了。不过我这里接的阿里的订阅，没事。
+
+status上显示对话、api都性能下降。
+
+——来自 [S1 Orange](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2244111) 1.5.9beta
+
+*****
+
+####  zypyong  
+##### 25427#       发表于 2026-12-29 15:47
+
+看别人说的 在 o 内部 ada 比 6.3 还要早。真的假的
+
+*****
+
+####  四氧化三铅  
+##### 25428#       发表于 2026-12-29 15:48
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70672508&amp;ptid=2275806" target="_blank">zypyong 发表于 2026-12-29 15:47</a>
+看别人说的 在 o 内部 ada 比 6.3 还要早。真的假的</blockquote>
+那这么说6.3就是ada的阉割版？<img src="static/image/smiley/face2017/002.png" referrerpolicy="no-referrer">
+
