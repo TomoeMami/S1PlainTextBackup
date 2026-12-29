@@ -4339,3 +4339,13 @@ dsh最新版终于把原来那堆模式给精简了，现在默认就只有智�
 
 —— 来自 HUAWEI HBN-AL00, Android 16, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
 
+
+*****
+
+####  鸳鸳相抱  
+##### 25545#       发表于 2026-12-29 23:52
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70674418&amp;ptid=2275806" target="_blank">colice 发表于 2026-12-29 23:30</a>
+就我个人感觉而言，九成的工作用不到那么高端的模型，国模目前的强度已经足够用了。而且行政机关和企事业单 ...</blockquote>
+本地部署就图一乐，即使是有保密需求， 不说成本，计算卡产能也满足不了他们，最后应该是依赖国资数据中心
+
