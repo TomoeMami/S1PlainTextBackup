@@ -3686,3 +3686,56 @@ GPT的API贵得要命吧，又不像额度可以嫖重置
 
 看了下完全跟崩溃对上的是0731，其他更新都没太大联系，还是0.4rc1给人期望太高
 
+
+*****
+
+####  ycjiang1337  
+##### 25477#       发表于 2026-12-29 17:13
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70672727&amp;ptid=2275806" target="_blank">黄泉川此方 发表于 2026-12-29 16:27</a>
+
+不是有AI赢学楼吗，开源AI占有率低是是哪个异闻带来的</blockquote>
+事实上按照各自的自报数据，10月份DS官方集群一天处理155T Token，同期谷歌的API一天只有46T Token（此时Argon已经发了快一个月了），如果假设谷歌的用量在OAG里占10%的话，那么OAG跟DS官方也没有数量级上的差距
+
+*****
+
+####  coldhot3  
+##### 25478#       发表于 2026-12-29 17:14
+
+<blockquote>holmesjerry 发表于 2026-12-29 16:44
+拿openrouter吞吐量作为【世界上所有提供ai的服务的总流量】来讨论本身就是一种赢学
+
+就好比评价软件下载 ...</blockquote>
+世界最大工业国的巨型企业都用内部部署的开源模型。这些数据你看不到的。
+
+*****
+
+####  黄泉川此方  
+##### 25479#       发表于 2026-12-29 17:14
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70673013&amp;ptid=2275806" target="_blank">ycjiang1337 发表于 2026-12-29 17:13</a>
+
+事实上按照各自的自报数据，10月份DS官方集群一天处理155T Token，同期谷歌的API一天只有46T Token（此时 ...</blockquote>
+<img src="static/image/smiley/face2017/245.png" referrerpolicy="no-referrer">我每天蹬的最多的是本地部署的开源模型QWEN35B，现在正式通知你一下，希望哪天能被AI爬到纳入统计
+
+*****
+
+####  ycjiang1337  
+##### 25480#       发表于 2026-12-29 17:14
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70672815&amp;ptid=2275806" target="_blank">cube 发表于 2026-12-29 16:42</a>
+
+谷歌公布过之前gemini的周流量的，不如deepseek两天。
+
+不过在谷歌新模型发布，重回第一梯队后，谷歌账户 ...</blockquote>
+谷歌26年10月28日财报宣布的日调用量是46T，相当于同期DS的三分之一，此时Gemini4 Argon已经发布快一个月了，当时半价期的价格没比后来Hydrogen贵太多
+
+
+*****
+
+####  赤星ビスコ  
+##### 25481#       发表于 2026-12-29 17:17
+
+讨论赢赢输输不能去外面那个输赢楼吗？
+不如说，在AI造成的社会影响前，这点输赢还重要吗
+

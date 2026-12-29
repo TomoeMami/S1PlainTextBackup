@@ -374,3 +374,29 @@ HTGohtBaYAABjDg.jpg
 
 希望这次的xb是我期待已久的xb2plus
 
+
+*****
+
+####  woaimiyabi  
+##### 2130#       发表于 2026-12-29 17:09
+
+用ai高清处理了一下
+
+image_edit_7c5e11cb43110e3e1551d0e0aaf8f87f_0.png
+(409 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-29 17:09 上传
+
+<img src="https://img.stage1st.com/forum/202612/29/170920jbndk8s11bndbk1z.png" referrerpolicy="no-referrer">
+
+image_edit_29404e43a2fc78d869d515c05048fd30_0.png
+(302.83 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-29 17:09 上传
+
+<img src="https://img.stage1st.com/forum/202612/29/170928qhjkp39k9993oz9p.png" referrerpolicy="no-referrer">
+
