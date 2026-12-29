@@ -3775,3 +3775,14 @@ kimi 是国模读图里输入分辨率压缩最少的，ds 还是压缩太狠了
 这几天k3.2 flash用爽了
 在我这k3.2 flash和step 5已经完全取代ds 4.1f了
 
+
+*****
+
+####  lubo  
+##### 25486#       发表于 2026-12-29 18:29
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70671231&amp;ptid=2275806" target="_blank">serj005 发表于 2026-12-29 11:06</a>
+
+我试验过一段时间，发现这个批量执行的情况根据模型不同会有很大漂移，有的时候只留bash它就只用一个bash ...</blockquote>
+的确，下午加上REPL mode，拿之前的真实开发任务又跑了几轮，测下来还是保留工具，让模型自由发挥效果最好。最终只删了系统提示里那几条规定怎么用原生工具的指令
+
