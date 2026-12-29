@@ -3997,3 +3997,20 @@ magpie真是好东西,都不怕api暴露,反正只有自己能用
 
 DS每天承接的流量，如果全给别家，基本上都得打崩
 
+
+*****
+
+####  cube  
+##### 25509#       发表于 2026-12-29 20:33
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70673599&amp;ptid=2275806" target="_blank">kakul 发表于 2026-12-29 20:05</a>
+下午deepseek崩溃的时候codex好几个对话都同时失去连接了，O畜该不会看我是国内IP直接连的deepseek代打吧… ...</blockquote>
+是因为大肥鱼炸后很多人都会把任务切到其他模型，一瞬间挤进来这么多人就变成连环炸。
+
+*****
+
+####  tonyunreal  
+##### 25510#       发表于 2026-12-29 20:37
+
+恢复了，散了散了 
+
