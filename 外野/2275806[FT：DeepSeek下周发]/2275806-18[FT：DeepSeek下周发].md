@@ -3600,3 +3600,89 @@ Ds的使用量，得官方+各种第三方平台加起来吧。其实没法完�
 
 —— 来自 HUAWEI NOH-AN00, Android 12, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
 
+
+*****
+
+####  土豆章鱼烧  
+##### 25469#       发表于 2026-12-29 16:59
+
+现在在搞yolo识别完成之后deepseek做一下修正，正确率也就那样。
+
+而gpt，根本不需要yolo，直接原图识别正确率接近100%，XD
+
+要不是公司网用不了gpt，我都想让领导直接买点gpt的api得了
+
+*****
+
+####  飞剪号  
+##### 25470#       发表于 2026-12-29 17:00
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70672936&amp;ptid=2275806" target="_blank">土豆章鱼烧 发表于 2026-12-29 16:59</a>
+
+现在在搞yolo识别完成之后deepseek做一下修正，正确率也就那样。
+
+而gpt，根本不需要yolo，直接原图识别正 ...</blockquote>
+GPT的API贵得要命吧，又不像额度可以嫖重置
+
+*****
+
+####  D.C.alFine  
+##### 25471#       发表于 2026-12-29 17:01
+
+<blockquote>土豆章鱼烧 发表于 2026-12-29 16:59
+现在在搞yolo识别完成之后deepseek做一下修正，正确率也就那样。
+
+而gpt，根本不需要yolo，直接原图识别正 ...</blockquote>
+你视觉识别哪怕用hy4.1f呢……
+
+*****
+
+####  土豆章鱼烧  
+##### 25472#       发表于 2026-12-29 17:02
+
+<blockquote>D.C.alFine 发表于 2026-12-29 17:01
+你视觉识别哪怕用hy4.1f呢……</blockquote>
+试过了，国模都差不多...
+
+主要是识别内容不常见
+
+*****
+
+####  blackll7  
+##### 25473#       发表于 2026-12-29 17:03
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70672936&amp;ptid=2275806" target="_blank">土豆章鱼烧 发表于 2026-12-29 16:59</a>
+
+现在在搞yolo识别完成之后deepseek做一下修正，正确率也就那样。
+
+而gpt，根本不需要yolo，直接原图识别正 ...</blockquote>
+<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">DS最菜的就是多模态啊
+
+*****
+
+####  夜雨夜雨夜雨  
+##### 25474#       发表于 2026-12-29 17:04
+
+ 本帖最后由 夜雨夜雨夜雨 于 2026-12-29 17:05 编辑 
+
+以后额度不足可以用qwen4 35b a3b，我发现阿里把这玩意儿部署到百炼平台上了。理论点数消耗速度为ds1214的1/4。
+但是估计用不上，因为我用ds1214一天也就用1%多一点，还用不完。
+
+——来自 [S1 Orange](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2244111) 1.5.9beta
+
+*****
+
+####  夜雨夜雨夜雨  
+##### 25475#       发表于 2026-12-29 17:06
+
+关闭滑块后，s1确实偶尔小卡，但是整体还好。
+
+——来自 [S1 Orange](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2244111) 1.5.9beta
+
+*****
+
+####  D.C.alFine  
+##### 25476#       发表于 2026-12-29 17:08
+
+看了下完全跟崩溃对上的是0731，其他更新都没太大联系，还是0.4rc1给人期望太高
+
