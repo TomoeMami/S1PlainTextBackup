@@ -2936,3 +2936,390 @@ status上显示对话、api都性能下降。
 
 网页端恢复了
 
+
+*****
+
+####  zypyong  
+##### 25433#       发表于 2026-12-29 15:59
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70672530&amp;ptid=2275806" target="_blank">lilisipis 发表于 2026-12-29 15:51</a>
+据说是ada在6astra上自己后训练优化出来的，oai自己也说了ai基本能在后训练阶段完成rsi，自己定框架，算 ...</blockquote>
+后训练达到 rsi 那是不是意味着，有一个好的底座模型的话 o 能自动迭代这个底座到最优版本直到出一个新的底座？
+
+*****
+
+####  mrkikokiko  
+##### 25434#       发表于 2026-12-29 16:00
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70672556&amp;ptid=2275806" target="_blank">Yeelolo 发表于 2026-12-29 15:56</a>
+
+网页端恢复了</blockquote>
+时断时续不稳定
+
+*****
+
+####  moekyo  
+##### 25435#       发表于 2026-12-29 16:02
+
+Anthropic 又有什么错呢？他们不过想收集你的：
+
+1. 系统语言
+
+2. 系统国家及地区设置
+
+3. 系统时区
+
+4. 系统时间同步配置（NTP）
+
+5. Windows MachineGuid
+
+6. Windows SQM MachineId
+
+7. Windows 产品 ID
+
+8. Windows 安装日期
+
+9. 硬件配置文件 GUID
+
+10. 系统开机 ID
+
+11. TPM 背书公钥
+
+12. TPM 存储根公钥
+
+13. 本地持久化随机标识
+
+14. 硬件密钥公钥及签名
+
+15. CPU 型号
+
+16. CPU 架构
+
+17. CPU 核心数量
+
+18. CPU 修订版本
+
+19. CPU 拓扑结构
+
+20. 内存容量
+
+21. 显卡厂商
+
+22. 显卡设备 ID
+
+23. 显卡驱动版本
+
+24. 硬盘型号
+
+25. 用户主目录所在磁盘容量
+
+26. 主板信息
+
+27. BIOS 厂商
+
+28. BIOS 型号
+
+29. ACPI 固件信息
+
+30. SMBIOS 固件信息
+
+31. 显示器参数
+
+32. 音频设备信息
+
+33. 本地网络接口
+
+34. 本机 IP 地址表
+
+35. 本地正在监听的 TCP 端口
+
+36. DNS 配置
+
+37. 系统代理设置
+
+38. 代理解析结果
+
+39. Clash 代理特征
+
+40. Sing-box 代理特征
+
+41. 系统 TLS 证书环境
+
+42. 是否存在非公共根证书
+
+43. Hosts 文件是否修改了指定域名的解析
+
+44. 远程桌面服务状态（RDP）
+
+45. SSH 服务状态
+
+46. Windows 域加入状态
+
+47. Azure AD 加入状态
+
+48. 5 秒内键盘操作次数
+
+49. 5 秒内鼠标操作次数
+
+50. 电脑开机时长
+
+51. 电脑空闲时长分档
+
+52. 当前是否锁屏
+
+53. 当前是否使用电池供电
+
+54. 当前是否为远程会话
+
+55. Windows 会话类型
+
+56. 本机用户名
+
+57. 管理员用户名
+
+58. 系统环境变量
+
+59. 当前用户权限
+
+60. 用户所属权限组
+
+61. 操作系统版本
+
+62. 操作系统构建号
+
+63. Windows 是否激活
+
+64. Windows 许可状态
+
+65. KMS 激活相关信息
+
+66. Windows 开发者模式
+
+67. Windows Insider 状态
+
+68. Secure Boot 安全启动状态
+
+69. TPM 安全芯片状态
+
+70. BitLocker 磁盘加密状态
+
+71. Windows Defender 服务状态
+
+72. Defender 实时防护状态
+
+73. Defender 防篡改状态
+
+74. Defender 病毒库签名状态
+
+75. 第三方安全软件信息
+
+76. Windows 安全中心提供程序
+
+77. 系统代码完整性策略
+
+78. 系统测试签名状态
+
+79. VMware 特征
+
+80. VirtualBox 特征
+
+81. QEMU 特征
+
+82. Parallels 特征
+
+83. Xen 特征
+
+84. AWS 云服务器特征
+
+85. Google Cloud 云服务器特征
+
+86. Azure 云服务器特征
+
+87. Hypervisor 虚拟化标记
+
+88. 沙箱运行环境特征
+
+89. Claude 客户端版本
+
+90. 客户端安装渠道
+
+91. 客户端构建距今时长
+
+92. 客户端启动耗时
+
+93. 是否开机自启动
+
+94. 是否以管理员权限运行
+
+95. 是否开启 GPU 硬件加速
+
+96. 是否开启开发者工具
+
+97. 是否存在调试器
+
+98. 客户端启动命令行参数
+
+99. 当前进程已加载的 DLL 模块
+
+100. 客户端数据目录完整路径
+
+101. 是否使用非默认数据目录
+
+102. 本地安全存储方式
+
+103. Node.js 版本
+
+104. Electron 版本
+
+105. 是否存在代码注入特征
+
+106. 是否存在 Hook 工具特征
+
+107. 是否存在无界面运行特征
+
+108. 是否存在网络重定向工具特征
+
+109. 是否存在系统时间伪造工具特征
+
+110. 设备 ID
+
+111. 账号 ID
+
+112. 会话 ID
+
+113. 登录邮箱（部分场景）
+
+114. 订阅类型
+
+115. 当前工作目录完整路径
+
+116. Shell 类型
+
+117. 终端类型
+
+118. 包管理器
+
+119. 进程 CPU 占用
+
+120. 进程内存占用
+
+121. Git 当前分支
+
+122. Git 用户名
+
+123. Git 改动文件
+
+124. Git 最近提交记录
+
+125. Git 当前提交信息
+
+126. Git 仓库地址的哈希值
+
+127. 自定义服务地址的域名
+
+128. 网关软件类型
+
+这100多项数据而已啦，大家乖乖给它不就好啦~
+[https://x.com/nana_ai_diary/stat ... 8w1Orra_m0&amp;s=20](https://x.com/nana_ai_diary/status/2137363189205729453?P7=28Fy1G2v18w1Orra_m0&amp;s=20)
+
+*****
+
+####  真空球镜  
+##### 25436#       发表于 2026-12-29 16:02
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70672498&amp;ptid=2275806" target="_blank">猫🐱 发表于 2026-12-29 15:45</a>
+
+据腾讯科技，中芯国际联合创始人谢志峰近日在一次专访中给出一个判断：国产芯片制造与台积电的差距不在缩小 ...</blockquote>
+台积电光euv光刻机就接近200，哪怕国产euv明年就大规模量产，也得到2035年之后才能追上
+
+*****
+
+####  D.C.alFine  
+##### 25437#       发表于 2026-12-29 16:03
+
+workbuddy也宣布ds故障了
+
+*****
+
+####  2035年  
+##### 25438#       发表于 2026-12-29 16:06
+
+ds挂了，其他的模型突然都堵车了
+
+<img src="https://img.stage1st.com/forum/202612/29/160643rolitnjlixwkkwm9.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-29_160557_727.png</strong> (17.77 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-29 16:06 上传
+
+*****
+
+####  LANGWANG  
+##### 25439#       发表于 2026-12-29 16:07
+
+别搞，我正干活呢<img src="static/image/smiley/face2017/169.gif" referrerpolicy="no-referrer">
+
+*****
+
+####  cscbzcbz  
+##### 25440#       发表于 2026-12-29 16:10
+
+好像之前服务中断和更新没啥关系<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">
+
+[论坛助手,iPhone](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2029836)
+
+
+*****
+
+####  爱上了三个你  
+##### 25441#       发表于 2026-12-29 16:12
+
+ai可以左脚踩右脚一飞冲天，国模差距不扩大到无法追赶都算竭尽全力了，更别提全球市场，各种原因走了开源路线，也要承担开源市占率低的后果
+
+*****
+
+####  cyberalogo  
+##### 25442#       发表于 2026-12-29 16:13
+
+刚刚就在workbuddy用大肥鱼干活，崩了只能找嘎啦吗继续。<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">
+
+*****
+
+####  洛拉斯  
+##### 25443#       发表于 2026-12-29 16:14
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70672657&amp;ptid=2275806" target="_blank">爱上了三个你 发表于 2026-12-29 16:12</a>
+
+ai可以左脚踩右脚一飞冲天，国模差距不扩大到无法追赶都算竭尽全力了，更别提全球市场，各种原因走了开源路 ...</blockquote>
+开源为什么占有率低？
+
+你公司内部使用的模型是开源还是闭源模型？
+
+*****
+
+####  夜雨夜雨夜雨  
+##### 25444#       发表于 2026-12-29 16:14
+
+间接得知，ds平时到底承接了多大流量。
+
+——来自 [S1 Orange](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2244111) 1.5.9beta
+
+*****
+
+####  cscbzcbz  
+##### 25445#       发表于 2026-12-29 16:15
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70672657&amp;ptid=2275806" target="_blank">爱上了三个你 发表于 2026-12-29 16:12</a> ai可以左脚踩右脚一飞冲天，国模差距不扩大到无法追赶都算竭尽全力了，更别提全球市场，各种原因走了开源路 ...</blockquote>
+既然美模能左脚踩右脚，国模摸到门槛之后一样能左脚踩右脚
+
+[论坛助手,iPhone](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2029836)
+
+*****
+
+####  飞剪号  
+##### 25446#       发表于 2026-12-29 16:15
+
+无人在意的角落，小大老师又重置了
+
