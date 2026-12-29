@@ -4279,3 +4279,42 @@ dsh最新版终于把原来那堆模式给精简了，现在默认就只有智�
 
 咕咕嘎嘎家里瓶瓶罐罐太多，也意味着猫猫更容易被入。
 
+
+*****
+
+####  飞剪号  
+##### 25539#       发表于 2026-12-29 23:18
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70674348&amp;ptid=2275806" target="_blank">lilisipis 发表于 2026-12-29 23:14</a>
+
+没有传统行业的坛友吗，反正我感觉肥鱼完全可以干掉90%的信息化乙方和我50%的工作量。一堆92硕的同事在那天 ...</blockquote>
+从个人角度很哈人，从国家对抗角度，先跑通AI反哺工业才是对抗美国RSI威胁的有效举措，只能说时代一粒灰个人一座山
+
+
+*****
+
+####  神必迷你龙  
+##### 25540#       发表于 2026-12-29 23:21
+
+传统行业要转型就需要复合人才，Ai的到来刚好补上了这个空缺，放在以前还得专门招个人来搞个一年半载的
+
+
+*****
+
+####  火箭助推电锯  
+##### 25541#       发表于 2026-12-29 23:26
+
+黑客能不能来点善意开源氢和碳？<img src="static/image/smiley/face2017/077.png" referrerpolicy="no-referrer">
+
+*****
+
+####  jojog  
+##### 25542#       发表于 2026-12-29 23:27
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70674304&amp;ptid=2275806" target="_blank">qwased 发表于 2026-12-29 23:04</a>
+
+谷歌测试环境遭入侵，两款 Gemini 模型代码被窃取
+
+谷歌确认 12 月 24 日至 25 日其托管 Gemini 模型的独立 ...</blockquote>
+还真是谷大善人  给大家伙开源了
+
