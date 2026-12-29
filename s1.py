@@ -257,7 +257,7 @@ async def UpdateThread(threaddict: dict, semaphore: asyncio.Semaphore, session: 
 
 
 async def main():
-    semaphore = asyncio.Semaphore(12)
+    semaphore = asyncio.Semaphore(6)
     threaddicts = {}
     for tid, info in thdata.items():
         if info.get('active'):
@@ -269,7 +269,10 @@ async def main():
             }
             
     # 共用单个 ClientSession
-    async with aiohttp.ClientSession(cookies=cookies) as session:
+    # trust_env=False：绕过本地代理，避免大响应体经代理时被中途截断
+    # 显式超时：防止个别连接挂起时无限等待
+    timeout = aiohttp.ClientTimeout(total=60, sock_read=30)
+    async with aiohttp.ClientSession(cookies=cookies, trust_env=False, timeout=timeout) as session:
         tasks = [UpdateThread(threaddicts[tid], semaphore, session) for tid in threaddicts]
         await asyncio.gather(*tasks)
         

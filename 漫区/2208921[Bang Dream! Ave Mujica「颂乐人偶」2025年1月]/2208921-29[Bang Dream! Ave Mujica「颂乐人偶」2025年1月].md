@@ -2424,3 +2424,1827 @@ Blu-ray附生产限定版将收录Ave Mujica LIVE TOUR 2026「Exitus」-FINAL- D
 </blockquote>
        [https://www.bilibili.com/video/BV1kW1MzZEeU](https://www.bilibili.com/video/BV1kW1MzZEeU)
 
+
+*****
+
+####  堀内爱里衣  
+##### 42247#       发表于 2026-12-1 02:22
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/01/022217zzynyduijznniucb.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-01_02-19-46.png</strong> (357.32 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-1 02:22 上传
+
+       [https://x.com/bang_dream_info/status/2127358614235189267](https://x.com/bang_dream_info/status/2127358614235189267)
+
+       [https://x.com/MegamiMAGAZINE/status/2126247156185219136](https://x.com/MegamiMAGAZINE/status/2126247156185219136)
+
+*****
+
+####  堀内爱里衣  
+##### 42248#       发表于 2026-12-1 23:20
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/01/232046raigwl2oljoggoet.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-01_23-17-17.png</strong> (1.01 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-1 23:20 上传
+
+       [https://x.com/bang_dream_info/status/2127750396265500862](https://x.com/bang_dream_info/status/2127750396265500862)
+
+       [https://creativeman.co.jp/artist/2026/12evanescence](https://creativeman.co.jp/artist/2026/12evanescence)
+
+*****
+
+####  堀内爱里衣  
+##### 42249#       发表于 2026-12-2 08:15
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/02/081500c4jx7l44ht77ufpj.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-02_08-13-46.png</strong> (818.51 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-2 08:15 上传
+
+       [https://x.com/bang_dream_info/status/2127811211622559826](https://x.com/bang_dream_info/status/2127811211622559826)
+
+*****
+
+####  堀内爱里衣  
+##### 42250#       发表于 2026-12-2 23:14
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/02/231428yuhwe6y665hcqusc.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-02_23-11-32.png</strong> (1.06 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-2 23:14 上传
+
+       [https://x.com/bang_dream_info/status/2128114770650054838](https://x.com/bang_dream_info/status/2128114770650054838)
+
+       [https://creativeman.co.jp/artist/2026/12evanescence](https://creativeman.co.jp/artist/2026/12evanescence)
+
+*****
+
+####  堀内爱里衣  
+##### 42251#       发表于 2026-12-4 04:22
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/04/042240m7zgzdeuze3jdldw.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-04_01-20-16.png</strong> (1.66 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-4 04:22 上传
+
+       [https://x.com/bang_dream_info/status/2128444872453669337](https://x.com/bang_dream_info/status/2128444872453669337)
+
+       [https://x.com/bang_dream_info/status/2128444143479492609](https://x.com/bang_dream_info/status/2128444143479492609)
+
+       [https://www.youtube.com/shorts/MlY4RYx3ztA](https://www.youtube.com/shorts/MlY4RYx3ztA)
+
+*****
+
+####  不会起名  
+##### 42252#       发表于 2026-12-4 09:27
+
+最近怎么好像突然在推特欧美区火起来了？
+
+*****
+
+####  堀内爱里衣  
+##### 42253#       发表于 2026-12-4 14:24
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/04/142402jhpdgi7jh4zhidgo.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-04_14-22-21.png</strong> (1.76 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-4 14:24 上传
+
+       [https://x.com/bang_dream_info/status/2128712147949752556](https://x.com/bang_dream_info/status/2128712147949752556)
+
+       [https://creativeman.co.jp/artist/2026/12evanescence](https://creativeman.co.jp/artist/2026/12evanescence)
+
+*****
+
+####  堀内爱里衣  
+##### 42254#       发表于 2026-12-5 00:54
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/05/005429ysg1tlttgolqoo21.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-05_00-52-11.png</strong> (1.47 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-5 00:54 上传
+
+       [https://x.com/bang_dream_info/status/2128844541809840138](https://x.com/bang_dream_info/status/2128844541809840138)
+
+       [https://bang-dream.com/events/avemujica-8th](https://bang-dream.com/events/avemujica-8th)
+
+*****
+
+####  堀内爱里衣  
+##### 42255#       发表于 2026-12-8 11:54
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/08/115401m9lhth2qajdqsz53.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-08_11-49-01.png</strong> (500.24 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-8 11:54 上传
+
+       [https://x.com/bang_dream_info/status/2130143622700093918](https://x.com/bang_dream_info/status/2130143622700093918)
+
+       [https://x.com/comiketofficial/status/2130140360806723898](https://x.com/comiketofficial/status/2130140360806723898)
+
+       [https://www.c-agent.net/kenketsu](https://www.c-agent.net/kenketsu)
+
+*****
+
+####  堀内爱里衣  
+##### 42256#       发表于 2026-12-8 12:34
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/08/123420y5uin3wfw4lvudvr.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-08_12-33-01.png</strong> (1.22 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-8 12:34 上传
+
+       [https://weibo.com/6596632265/RuYrhwUOo](https://weibo.com/6596632265/RuYrhwUOo)
+
+       [https://show.bilibili.com/platform/detail.html?id=1008641](https://show.bilibili.com/platform/detail.html?id=1008641)
+
+*****
+
+####  堀内爱里衣  
+##### 42257#       发表于 2026-12-8 12:36
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/08/123637qwx0201qwcjaa032.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-08_12-35-07.png</strong> (1.26 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-8 12:36 上传
+
+       [https://weibo.com/6596632265/RuYs5s7hE](https://weibo.com/6596632265/RuYs5s7hE)
+
+       重庆：[https://show.bilibili.com/platform/detail.html?id=1008637](https://show.bilibili.com/platform/detail.html?id=1008637)
+
+       武汉：[https://show.bilibili.com/platform/detail.html?id=1008639](https://show.bilibili.com/platform/detail.html?id=1008639)
+
+       深圳：[https://show.bilibili.com/platform/detail.html?id=1008636](https://show.bilibili.com/platform/detail.html?id=1008636)
+
+       北京：[https://show.bilibili.com/platform/detail.html?id=1008573](https://show.bilibili.com/platform/detail.html?id=1008573)
+
+       广州：[https://show.bilibili.com/platform/detail.html?id=1008635](https://show.bilibili.com/platform/detail.html?id=1008635)
+
+*****
+
+####  堀内爱里衣  
+##### 42258#       发表于 2026-12-10 12:24
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/10/122453f8uqp6s83qsmqv8u.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-10_12-22-47.png</strong> (834.63 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-10 12:24 上传
+
+       [https://x.com/comic_growl/status/2130860912429215851](https://x.com/comic_growl/status/2130860912429215851)
+
+       [https://comic-growl.com/episodes/881e0a1af01a7](https://comic-growl.com/episodes/881e0a1af01a7)
+
+*****
+
+####  堀内爱里衣  
+##### 42259#       发表于 2026-12-11 05:41
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/11/054059wnrtxtr7s0bswzbu.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-11_02-27-40.png</strong> (1.07 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-11 05:40 上传
+
+       [https://x.com/bang_dream_info/status/2131017324404896013](https://x.com/bang_dream_info/status/2131017324404896013)
+
+       [https://anime.bang-dream.com/mygo-avemujica/news/post-8](https://anime.bang-dream.com/mygo-avemujica/news/post-8)
+
+*****
+
+####  堀内爱里衣  
+##### 42260#       发表于 2026-12-12 22:23
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/12/222340dnnpl22nph8xztls.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-12_22-21-45.png</strong> (1.31 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-12 22:23 上传
+
+       [https://x.com/bang_dream_info/status/2131743603278156204](https://x.com/bang_dream_info/status/2131743603278156204)
+
+       [https://x.com/_agson_/status/2131736343126622361](https://x.com/_agson_/status/2131736343126622361)
+
+       [https://www.joqr.co.jp/qr/program/agson](https://www.joqr.co.jp/qr/program/agson)
+
+*****
+
+####  堀内爱里衣  
+##### 42261#       发表于 2026-12-17 12:20
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/17/122016m8izmbgwg07b7m7g.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-17_12-18-47.png</strong> (1.09 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-17 12:20 上传
+
+       [https://x.com/bang_dream_info/status/2133109885726339507](https://x.com/bang_dream_info/status/2133109885726339507)
+
+       [https://bang-dream.com/news/2485](https://bang-dream.com/news/2485)
+
+*****
+
+####  堀内爱里衣  
+##### 42262#       发表于 2026-12-17 17:11
+
+ 本帖最后由 堀内爱里衣 于 2026-12-17 17:14 编辑 
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/17/171113x45wcogo7339b5s7.jpg" referrerpolicy="no-referrer">
+
+<strong>2026-12-17_17-08-44.jpg</strong> (217.24 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-17 17:11 上传
+
+       [https://x.com/bang_dream_info/status/2133487454003044812](https://x.com/bang_dream_info/status/2133487454003044812)
+
+       [https://www.youtube.com/watch?v=95Xa2W6uq8E](https://www.youtube.com/watch?v=95Xa2W6uq8E)
+
+       <[strong>TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」主PV</strong>](https://www.bilibili.com/video/BV1HhmozNESH) <blockquote>
+
+<img src="https://img.stage1st.com/forum/202612/17/171114imb0zwp9wnwgwg0y.jpg" referrerpolicy="no-referrer">
+
+<strong>b51542b5a007c40c95fdb48525cf95b1a5015123.jpg</strong> (191.94 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-17 17:11 上传
+
+•✦•━━━━━━━━━━━━━━━━━━━━•✦•
+
+迷い、抗い、それでも巡る
+
+•✦•━━━━━━━━━━━━━━━━━━━━•✦•
+
+TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」主PV正式公开。
+
+片头曲
+
+MyGO!!!!!「いじわる（Ijiwaru）」
+
+作词：藤原優樹(SUPA LOVE)
+
+作曲・编曲：長谷川大介(SUPA LOVE)
+
+歌：MyGO!!!!!
+
+Ave Mujica「Vertigo」
+
+Produced by Diggy-MO'
+
+作词：Diggy-MO'
+
+作曲・编曲：Diggy-MO'
+
+歌：Ave Mujica
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」
+
+日本电视台「FRIDAY ANIME NIGHT（フラアニ）」时段
+
+2027年1月8日(周五) 日本时间24:15正式播出
+
+详情：[https://anime.bang-dream.com/mygo-avemujica/](https://anime.bang-dream.com/mygo-avemujica/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+MyGO!!!!! 10th LIVE「僕たちのいまを越えて」
+
+2027年4月29日(周四)･30日(周五)＠Kアリーナ横浜
+
+MyGO!!!!!5周年的纪念日，2DAYS单独LIVE将于Kアリーナ横浜举行。
+
+最速先行抽选
+
+抽选期间：2026年11月15日(周日) 19:00 ～ 12月20日(周日) 22:59 （※北京时间）
+
+详情：[https://bang-dream.com/events/mygo_10th/](https://bang-dream.com/events/mygo_10th/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+2027年5月29日(周六)・30日(周日)
+
+Ave Mujica 8th LIVE「Discrimen Fati」
+
+Kアリーナ横浜 
+
+至今为止最大规模的单独公演2DAYS。
+
+详情：[https://bang-dream.com/events/avemujica_8th/](https://bang-dream.com/events/avemujica_8th/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+Ave Mujica 4th Single「Vertigo」
+
+2027年1月27日(周三)正式发售
+
+详情：[https://bang-dream.com/discographies/4295/](https://bang-dream.com/discographies/4295/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+MyGO!!!!! 9th Single「世点彩」
+
+好评发售中
+
+「Blu-ray付生産限定盤」收录了2026年7月举行的MyGO!!!!! 9th LIVE「つなぎ目の向こうに」两日的影像。
+
+详情：[https://bang-dream.com/discographies/4236/](https://bang-dream.com/discographies/4236/)
+
+MyGO!!!!!「世点彩」
+
+Official Music Video公开中！
+
+[https://www.bilibili.com/video/BV1vWs36XEtm](https://www.bilibili.com/video/BV1vWs36XEtm)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+剧场版「BanG Dream! Ave Mujica prima aurora」Blu-ray
+
+2026年12月23日(周三)正式发售
+
+详情：[https://bang-dream.com/discographies/4287/](https://bang-dream.com/discographies/4287/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+新手游「BanG Dream! Our Notes」
+
+正式上线！
+
+详情：[https://bdon.biligames.com/?lang=zh-cn](https://bdon.biligames.com/?lang=zh-cn)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+✦・━━━━━━━━━━━━━━━ ・✦
+
+◇BanG Dream!
+
+官方网站：[https://bang-dream.com/](https://bang-dream.com/)
+
+BanGDream! bilibili官方：@BanGDream_CN
+
+✦・━━━━━━━━━━━━━━━ ・✦</blockquote>
+      [https://www.bilibili.com/video/BV1HhmozNESH](https://www.bilibili.com/video/BV1HhmozNESH)
+
+*****
+
+####  堀内爱里衣  
+##### 42263#       发表于 2026-12-17 17:18
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/17/171822tc3dlahl9gcgc2ca.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-17_17-17-19.png</strong> (1.38 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-17 17:18 上传
+
+       [https://x.com/bang_dream_info/status/2133490361549062567/history](https://x.com/bang_dream_info/status/2133490361549062567/history)
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/17/171821wcs7b5z1gvb5o58g.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-17_17-17-48.png</strong> (624.24 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-17 17:18 上传
+
+       [https://t.bilibili.com/1282733996370821171](https://t.bilibili.com/1282733996370821171)
+
+*****
+
+####  堀内爱里衣  
+##### 42264#       发表于 2026-12-17 17:22
+
+ 本帖最后由 堀内爱里衣 于 2026-12-17 17:28 编辑 
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/17/172250zibou2ccc22tub3b.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-17_17-20-42.png</strong> (1.05 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-17 17:22 上传
+
+       [https://x.com/bang_dream_info/status/2133488741608276028](https://x.com/bang_dream_info/status/2133488741608276028)
+
+       [https://www.youtube.com/watch?v=MCodPnPq4Vs](https://www.youtube.com/watch?v=MCodPnPq4Vs)
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/17/172845zh2n82ns0l5nshdq.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-17_17-27-23.png</strong> (1.12 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-17 17:28 上传
+
+       [https://x.com/bang_dream_info/status/2133489321881804838](https://x.com/bang_dream_info/status/2133489321881804838)
+
+       [https://www.youtube.com/watch?v=CU5bdmRgp0o](https://www.youtube.com/watch?v=CU5bdmRgp0o)
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/17/172239h3mkxlarfm33qs3f.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-17_17-21-29.png</strong> (329.03 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-17 17:22 上传
+
+       [https://t.bilibili.com/1282735125949317120](https://t.bilibili.com/1282735125949317120)
+
+*****
+
+####  堀内爱里衣  
+##### 42265#       发表于 2026-12-17 17:26
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/17/172638q5535p7oo9j835ii.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-17_17-25-41.png</strong> (852.32 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-17 17:26 上传
+
+       [https://x.com/bang_dream_info/status/2133488370269475150](https://x.com/bang_dream_info/status/2133488370269475150)
+
+       [https://bang-dream.com/discographies/4295](https://bang-dream.com/discographies/4295)
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/17/172638h7mme6h8eteo7iis.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-17_17-24-30.png</strong> (523.5 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-17 17:26 上传
+
+       [https://t.bilibili.com/1282735018535288839](https://t.bilibili.com/1282735018535288839)
+
+*****
+
+####  堀内爱里衣  
+##### 42266#       发表于 2026-12-17 17:31
+
+ 本帖最后由 堀内爱里衣 于 2026-12-17 18:31 编辑 
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/17/173109i0rnuodozm6edd4x.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-17_17-30-14.png</strong> (1.23 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-17 17:31 上传
+
+       [https://x.com/bang_dream_info/status/2133489799025848339/history](https://x.com/bang_dream_info/status/2133489799025848339/history)
+
+       [https://anime.bang-dream.com/mygo-avemujica](https://anime.bang-dream.com/mygo-avemujica)
+
+       <img src="https://img.stage1st.com/forum/202612/17/181536ingpwuw67y26c0ii.png" referrerpolicy="no-referrer">
+
+       Story
+
+       故事
+
+       BanG Dream! MyGO!!!!! // Ave Mujica
+
+       Introduction
+
+       <strong>剧情简介</strong>
+
+       結成から1年、夏のライブを終えたMyGO!!!!!。
+
+       <strong>结成乐队一年后，MyGO!!!!!结束了夏季演出。</strong>
+
+       言いたいことを言い合える仲間との日々は、いつの間にか当たり前になっていた。
+
+       <strong>与能够彼此坦率表达心声的伙伴们共度的每一天，不知不觉间已经成为了理所当然的日常。</strong>
+
+       卒業まで、あと1年半。進路を考える時期を迎え、5人はバンドとそれぞれの「これから」に向き合うことになる。
+
+       <strong>距离毕业还有一年半。随着考虑未来升学和出路的时期到来，五人将不得不面对乐队，以及各自的「未来」。</strong>
+
+       事務所から独立したAve Mujica。
+
+       <strong>另一方面，Ave Mujica脱离事务所，独立发展。</strong>
+
+       後ろ盾を失いながらも、5人は次のマスカレードの舞台を探しはじめる。
+
+       <strong>尽管失去了事务所的支持，五人仍开始寻找下一场假面舞会的演出舞台。</strong>
+
+       ふたつのバンドの、それぞれの物語が動き出す。
+
+       <strong>两支乐队各自的故事，就此拉开序幕。</strong>
+
+*****
+
+####  堀内爱里衣  
+##### 42267#       发表于 2026-12-18 02:40
+
+       <img src="https://img.stage1st.com/forum/202612/18/023906i8yuv0q9r01uv0wv.png" referrerpolicy="no-referrer">
+
+       [https://x.com/bang_dream_info/status/2133554681842725189](https://x.com/bang_dream_info/status/2133554681842725189)
+
+       [https://anime.bang-dream.com/mygo-avemujica/character](https://anime.bang-dream.com/mygo-avemujica/character)
+
+*****
+
+####  堀内爱里衣  
+##### 42268#       发表于 2026-12-18 18:18
+
+       <img src="https://img.stage1st.com/forum/202612/18/181759kvjt63is2ri1sizo.png" referrerpolicy="no-referrer">
+
+       [https://x.com/bang_dream_info/status/2133866109132792115](https://x.com/bang_dream_info/status/2133866109132792115)
+
+       [https://www.youtube.com/watch?v=CU5bdmRgp0o](https://www.youtube.com/watch?v=CU5bdmRgp0o)
+
+       <[strong>TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」无印OP影像「Vertigo」</strong>](https://www.bilibili.com/video/BV1GQUhzUEHm) <blockquote><img src="https://img.stage1st.com/forum/202612/18/181758sf33fzqbbad1b38o.jpg" referrerpolicy="no-referrer">
+
+•✦•━━━━━━━━━━━━━━━━━━━━•✦•
+
+　　この道しか、わたしたちは選べなかった
+
+•✦•━━━━━━━━━━━━━━━━━━━━•✦•
+
+TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」无印OP影像正式公开。
+
+Ave Mujica「Vertigo」
+
+Produced by Diggy-MO'
+
+作词：Diggy-MO'
+
+作曲・编曲：Diggy-MO'
+
+歌：Ave Mujica
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」
+
+日本电视台「FRIDAY ANIME NIGHT（フラアニ）」时段
+
+2027年1月8日(周五) 日本时间24:15正式播出
+
+详情：[https://anime.bang-dream.com/mygo-avemujica/](https://anime.bang-dream.com/mygo-avemujica/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+MyGO!!!!! 10th LIVE「僕たちのいまを越えて」
+
+2027年4月29日(周四)･30日(周五)＠Kアリーナ横浜
+
+MyGO!!!!!5周年的纪念日，2DAYS单独LIVE将于Kアリーナ横浜举行。
+
+最速先行抽选
+
+抽选期间：2026年11月15日(周日) 19:00 ～ 12月20日(周日) 22:59 （※北京时间）
+
+详情：[https://bang-dream.com/events/mygo_10th/](https://bang-dream.com/events/mygo_10th/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+2027年5月29日(周六)・30日(周日)
+
+Ave Mujica 8th LIVE「Discrimen Fati」
+
+Kアリーナ横浜 
+
+至今为止最大规模的单独公演2DAYS。
+
+详情：[https://bang-dream.com/events/avemujica_8th/](https://bang-dream.com/events/avemujica_8th/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+Ave Mujica 4th Single「Vertigo」
+
+2027年1月27日(周三)正式发售
+
+详情：[https://bang-dream.com/discographies/4295/](https://bang-dream.com/discographies/4295/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+MyGO!!!!! 9th Single「世点彩」
+
+好评发售中
+
+「Blu-ray付生産限定盤」收录了2026年7月举行的MyGO!!!!! 9th LIVE「つなぎ目の向こうに」两日的影像。
+
+详情：[https://bang-dream.com/discographies/4236/](https://bang-dream.com/discographies/4236/)
+
+MyGO!!!!!「世点彩」
+
+Official Music Video公开中！
+
+[https://www.bilibili.com/video/BV1vWs36XEtm](https://www.bilibili.com/video/BV1vWs36XEtm)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+剧场版「BanG Dream! Ave Mujica prima aurora」Blu-ray
+
+2026年12月23日(周三)正式发售
+
+详情：[https://bang-dream.com/discographies/4287/](https://bang-dream.com/discographies/4287/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+新手游「BanG Dream! Our Notes」
+
+正式上线！
+
+详情：[https://bdon.biligames.com/?lang=zh-cn](https://bdon.biligames.com/?lang=zh-cn)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+✦・━━━━━━━━━━━━━━━ ・✦
+
+◇BanG Dream!
+
+官方网站：[https://bang-dream.com/](https://bang-dream.com/)
+
+BanGDream! bilibili官方：@BanGDream_CN
+
+✦・━━━━━━━━━━━━━━━ ・✦</blockquote>
+       [https://www.bilibili.com/video/BV1GQUhzUEHm](https://www.bilibili.com/video/BV1GQUhzUEHm)
+
+*****
+
+####  堀内爱里衣  
+##### 42269#       发表于 2026-12-22 23:16
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/22/231640qi7rwdskkpryxkwk.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-22_23-14-19.png</strong> (1.03 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-22 23:16 上传
+
+       [https://x.com/bang_dream_info/status/2135314403901722692](https://x.com/bang_dream_info/status/2135314403901722692)
+
+       [https://bang-dream.com/discographies/4287](https://bang-dream.com/discographies/4287)
+
+*****
+
+####  堀内爱里衣  
+##### 42270#       发表于 2026-12-23 13:41
+
+ 本帖最后由 堀内爱里衣 于 2026-12-23 21:10 编辑 
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/23/134113papqvfw79la2yy7l.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-23_13-38-37.png</strong> (1.02 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-23 13:41 上传
+
+       [https://x.com/bang_dream_info/status/2135555998018318826](https://x.com/bang_dream_info/status/2135555998018318826)
+
+       [https://bang-dream.com/discographies/4287](https://bang-dream.com/discographies/4287)
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/23/211035a80rc7rvlq0t9xtd.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-23_20-48-56.png</strong> (424.3 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-23 21:10 上传
+
+       [https://t.bilibili.com/1284944023325245445](https://t.bilibili.com/1284944023325245445)
+
+*****
+
+####  堀内爱里衣  
+##### 42271#       发表于 2026-12-23 13:44
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/23/134403vzrvn05r53zm9cnr.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-23_13-42-48.png</strong> (1.08 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-23 13:44 上传
+
+       [https://x.com/bang_dream_info/status/2135556245474181505](https://x.com/bang_dream_info/status/2135556245474181505)
+
+       [https://bang-dream.com/news/2485](https://bang-dream.com/news/2485)
+
+*****
+
+####  堀内爱里衣  
+##### 42272#       发表于 2026-12-24 20:01
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/24/200156dfzdfk6k06jbadad.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-24_20-00-26.png</strong> (833.64 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-24 20:01 上传
+
+       [https://x.com/comic_growl/status/2135935016433750093](https://x.com/comic_growl/status/2135935016433750093)
+
+       [https://comic-growl.com/episodes/881e0a1af01a7](https://comic-growl.com/episodes/881e0a1af01a7)
+
+       Miss Sakiko Struggles to Live -BanG Dream! Ave Mujica Spinoff- 003 (2026)
+
+       [https://nyaa.si/view/2200631](https://nyaa.si/view/2200631)
+
+*****
+
+####  堀内爱里衣  
+##### 42273#       发表于 2026-12-25 22:13
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/25/221338ztrkvt2te2tbptz2.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-25_22-12-20.png</strong> (655.91 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-25 22:13 上传
+
+       [https://x.com/comic_growl/status/2135934444762767757](https://x.com/comic_growl/status/2135934444762767757)
+
+       [https://comic-growl.com/episodes/137382bffb1a0](https://comic-growl.com/episodes/137382bffb1a0)
+
+*****
+
+####  堀内爱里衣  
+##### 42274#       发表于 2026-12-25 22:14
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/25/221454cu86bpreosrjrsx5.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-25_22-14-12.png</strong> (1.42 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-25 22:14 上传
+
+       [https://x.com/bang_dream_info/status/2136386476032057672](https://x.com/bang_dream_info/status/2136386476032057672)
+
+*****
+
+####  堀内爱里衣  
+##### 42275#       发表于 2026-12-28 18:49
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/28/184914ont1r1zbrq0z0go1.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-28_18-47-39.png</strong> (1.95 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-28 18:49 上传
+
+       [https://x.com/bang_dream_info/status/2137471172241736083](https://x.com/bang_dream_info/status/2137471172241736083)
+
+*****
+
+####  堀内爱里衣  
+##### 42276#       发表于 2026-12-29 01:33
+
+       <[strong>モエチャッカファイア（Game Ver.） - Ave Mujica</strong>](https://www.bilibili.com/video/BV1SA1fz5Eoc) <blockquote>
+
+<img src="https://img.stage1st.com/forum/202612/29/013450jjmvmmfimfejhevf.jpg" referrerpolicy="no-referrer">
+
+<strong>a07cba687835671f2e1b87c6dc35f3b52813db23.jpg</strong> (233.72 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-29 01:34 上传
+
+-</blockquote>
+      [https://www.bilibili.com/video/BV1SA1fz5Eoc](https://www.bilibili.com/video/BV1SA1fz5Eoc)
+
+*****
+
+####  堀内爱里衣  
+##### 42277#       发表于 2026-12-29 01:36
+
+       <[strong>潜在表明（Ave Mujica ver.）</strong>](https://www.bilibili.com/video/BV1Bm2FzPEL9) <blockquote>
+
+<img src="https://img.stage1st.com/forum/202612/29/013603hg7lr3wf70y7r7f3.jpg" referrerpolicy="no-referrer">
+
+<strong>1029af156cfe02dd47b485defc9ad0f58b912fd8.jpg</strong> (30.18 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-29 01:36 上传
+
+-</blockquote>
+       [https://www.bilibili.com/video/BV1Bm2FzPEL9](https://www.bilibili.com/video/BV1Bm2FzPEL9)
+
+
+*****
+
+####  堀内爱里衣  
+##### 42247#       发表于 2026-12-1 02:22
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/01/022217zzynyduijznniucb.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-01_02-19-46.png</strong> (357.32 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-1 02:22 上传
+
+       [https://x.com/bang_dream_info/status/2127358614235189267](https://x.com/bang_dream_info/status/2127358614235189267)
+
+       [https://x.com/MegamiMAGAZINE/status/2126247156185219136](https://x.com/MegamiMAGAZINE/status/2126247156185219136)
+
+*****
+
+####  堀内爱里衣  
+##### 42248#       发表于 2026-12-1 23:20
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/01/232046raigwl2oljoggoet.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-01_23-17-17.png</strong> (1.01 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-1 23:20 上传
+
+       [https://x.com/bang_dream_info/status/2127750396265500862](https://x.com/bang_dream_info/status/2127750396265500862)
+
+       [https://creativeman.co.jp/artist/2026/12evanescence](https://creativeman.co.jp/artist/2026/12evanescence)
+
+*****
+
+####  堀内爱里衣  
+##### 42249#       发表于 2026-12-2 08:15
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/02/081500c4jx7l44ht77ufpj.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-02_08-13-46.png</strong> (818.51 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-2 08:15 上传
+
+       [https://x.com/bang_dream_info/status/2127811211622559826](https://x.com/bang_dream_info/status/2127811211622559826)
+
+*****
+
+####  堀内爱里衣  
+##### 42250#       发表于 2026-12-2 23:14
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/02/231428yuhwe6y665hcqusc.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-02_23-11-32.png</strong> (1.06 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-2 23:14 上传
+
+       [https://x.com/bang_dream_info/status/2128114770650054838](https://x.com/bang_dream_info/status/2128114770650054838)
+
+       [https://creativeman.co.jp/artist/2026/12evanescence](https://creativeman.co.jp/artist/2026/12evanescence)
+
+*****
+
+####  堀内爱里衣  
+##### 42251#       发表于 2026-12-4 04:22
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/04/042240m7zgzdeuze3jdldw.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-04_01-20-16.png</strong> (1.66 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-4 04:22 上传
+
+       [https://x.com/bang_dream_info/status/2128444872453669337](https://x.com/bang_dream_info/status/2128444872453669337)
+
+       [https://x.com/bang_dream_info/status/2128444143479492609](https://x.com/bang_dream_info/status/2128444143479492609)
+
+       [https://www.youtube.com/shorts/MlY4RYx3ztA](https://www.youtube.com/shorts/MlY4RYx3ztA)
+
+*****
+
+####  不会起名  
+##### 42252#       发表于 2026-12-4 09:27
+
+最近怎么好像突然在推特欧美区火起来了？
+
+*****
+
+####  堀内爱里衣  
+##### 42253#       发表于 2026-12-4 14:24
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/04/142402jhpdgi7jh4zhidgo.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-04_14-22-21.png</strong> (1.76 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-4 14:24 上传
+
+       [https://x.com/bang_dream_info/status/2128712147949752556](https://x.com/bang_dream_info/status/2128712147949752556)
+
+       [https://creativeman.co.jp/artist/2026/12evanescence](https://creativeman.co.jp/artist/2026/12evanescence)
+
+*****
+
+####  堀内爱里衣  
+##### 42254#       发表于 2026-12-5 00:54
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/05/005429ysg1tlttgolqoo21.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-05_00-52-11.png</strong> (1.47 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-5 00:54 上传
+
+       [https://x.com/bang_dream_info/status/2128844541809840138](https://x.com/bang_dream_info/status/2128844541809840138)
+
+       [https://bang-dream.com/events/avemujica-8th](https://bang-dream.com/events/avemujica-8th)
+
+*****
+
+####  堀内爱里衣  
+##### 42255#       发表于 2026-12-8 11:54
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/08/115401m9lhth2qajdqsz53.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-08_11-49-01.png</strong> (500.24 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-8 11:54 上传
+
+       [https://x.com/bang_dream_info/status/2130143622700093918](https://x.com/bang_dream_info/status/2130143622700093918)
+
+       [https://x.com/comiketofficial/status/2130140360806723898](https://x.com/comiketofficial/status/2130140360806723898)
+
+       [https://www.c-agent.net/kenketsu](https://www.c-agent.net/kenketsu)
+
+*****
+
+####  堀内爱里衣  
+##### 42256#       发表于 2026-12-8 12:34
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/08/123420y5uin3wfw4lvudvr.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-08_12-33-01.png</strong> (1.22 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-8 12:34 上传
+
+       [https://weibo.com/6596632265/RuYrhwUOo](https://weibo.com/6596632265/RuYrhwUOo)
+
+       [https://show.bilibili.com/platform/detail.html?id=1008641](https://show.bilibili.com/platform/detail.html?id=1008641)
+
+*****
+
+####  堀内爱里衣  
+##### 42257#       发表于 2026-12-8 12:36
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/08/123637qwx0201qwcjaa032.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-08_12-35-07.png</strong> (1.26 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-8 12:36 上传
+
+       [https://weibo.com/6596632265/RuYs5s7hE](https://weibo.com/6596632265/RuYs5s7hE)
+
+       重庆：[https://show.bilibili.com/platform/detail.html?id=1008637](https://show.bilibili.com/platform/detail.html?id=1008637)
+
+       武汉：[https://show.bilibili.com/platform/detail.html?id=1008639](https://show.bilibili.com/platform/detail.html?id=1008639)
+
+       深圳：[https://show.bilibili.com/platform/detail.html?id=1008636](https://show.bilibili.com/platform/detail.html?id=1008636)
+
+       北京：[https://show.bilibili.com/platform/detail.html?id=1008573](https://show.bilibili.com/platform/detail.html?id=1008573)
+
+       广州：[https://show.bilibili.com/platform/detail.html?id=1008635](https://show.bilibili.com/platform/detail.html?id=1008635)
+
+*****
+
+####  堀内爱里衣  
+##### 42258#       发表于 2026-12-10 12:24
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/10/122453f8uqp6s83qsmqv8u.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-10_12-22-47.png</strong> (834.63 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-10 12:24 上传
+
+       [https://x.com/comic_growl/status/2130860912429215851](https://x.com/comic_growl/status/2130860912429215851)
+
+       [https://comic-growl.com/episodes/881e0a1af01a7](https://comic-growl.com/episodes/881e0a1af01a7)
+
+*****
+
+####  堀内爱里衣  
+##### 42259#       发表于 2026-12-11 05:41
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/11/054059wnrtxtr7s0bswzbu.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-11_02-27-40.png</strong> (1.07 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-11 05:40 上传
+
+       [https://x.com/bang_dream_info/status/2131017324404896013](https://x.com/bang_dream_info/status/2131017324404896013)
+
+       [https://anime.bang-dream.com/mygo-avemujica/news/post-8](https://anime.bang-dream.com/mygo-avemujica/news/post-8)
+
+*****
+
+####  堀内爱里衣  
+##### 42260#       发表于 2026-12-12 22:23
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/12/222340dnnpl22nph8xztls.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-12_22-21-45.png</strong> (1.31 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-12 22:23 上传
+
+       [https://x.com/bang_dream_info/status/2131743603278156204](https://x.com/bang_dream_info/status/2131743603278156204)
+
+       [https://x.com/_agson_/status/2131736343126622361](https://x.com/_agson_/status/2131736343126622361)
+
+       [https://www.joqr.co.jp/qr/program/agson](https://www.joqr.co.jp/qr/program/agson)
+
+*****
+
+####  堀内爱里衣  
+##### 42261#       发表于 2026-12-17 12:20
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/17/122016m8izmbgwg07b7m7g.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-17_12-18-47.png</strong> (1.09 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-17 12:20 上传
+
+       [https://x.com/bang_dream_info/status/2133109885726339507](https://x.com/bang_dream_info/status/2133109885726339507)
+
+       [https://bang-dream.com/news/2485](https://bang-dream.com/news/2485)
+
+*****
+
+####  堀内爱里衣  
+##### 42262#       发表于 2026-12-17 17:11
+
+ 本帖最后由 堀内爱里衣 于 2026-12-17 17:14 编辑 
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/17/171113x45wcogo7339b5s7.jpg" referrerpolicy="no-referrer">
+
+<strong>2026-12-17_17-08-44.jpg</strong> (217.24 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-17 17:11 上传
+
+       [https://x.com/bang_dream_info/status/2133487454003044812](https://x.com/bang_dream_info/status/2133487454003044812)
+
+       [https://www.youtube.com/watch?v=95Xa2W6uq8E](https://www.youtube.com/watch?v=95Xa2W6uq8E)
+
+       <[strong>TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」主PV</strong>](https://www.bilibili.com/video/BV1HhmozNESH) <blockquote>
+
+<img src="https://img.stage1st.com/forum/202612/17/171114imb0zwp9wnwgwg0y.jpg" referrerpolicy="no-referrer">
+
+<strong>b51542b5a007c40c95fdb48525cf95b1a5015123.jpg</strong> (191.94 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-17 17:11 上传
+
+•✦•━━━━━━━━━━━━━━━━━━━━•✦•
+
+迷い、抗い、それでも巡る
+
+•✦•━━━━━━━━━━━━━━━━━━━━•✦•
+
+TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」主PV正式公开。
+
+片头曲
+
+MyGO!!!!!「いじわる（Ijiwaru）」
+
+作词：藤原優樹(SUPA LOVE)
+
+作曲・编曲：長谷川大介(SUPA LOVE)
+
+歌：MyGO!!!!!
+
+Ave Mujica「Vertigo」
+
+Produced by Diggy-MO'
+
+作词：Diggy-MO'
+
+作曲・编曲：Diggy-MO'
+
+歌：Ave Mujica
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」
+
+日本电视台「FRIDAY ANIME NIGHT（フラアニ）」时段
+
+2027年1月8日(周五) 日本时间24:15正式播出
+
+详情：[https://anime.bang-dream.com/mygo-avemujica/](https://anime.bang-dream.com/mygo-avemujica/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+MyGO!!!!! 10th LIVE「僕たちのいまを越えて」
+
+2027年4月29日(周四)･30日(周五)＠Kアリーナ横浜
+
+MyGO!!!!!5周年的纪念日，2DAYS单独LIVE将于Kアリーナ横浜举行。
+
+最速先行抽选
+
+抽选期间：2026年11月15日(周日) 19:00 ～ 12月20日(周日) 22:59 （※北京时间）
+
+详情：[https://bang-dream.com/events/mygo_10th/](https://bang-dream.com/events/mygo_10th/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+2027年5月29日(周六)・30日(周日)
+
+Ave Mujica 8th LIVE「Discrimen Fati」
+
+Kアリーナ横浜 
+
+至今为止最大规模的单独公演2DAYS。
+
+详情：[https://bang-dream.com/events/avemujica_8th/](https://bang-dream.com/events/avemujica_8th/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+Ave Mujica 4th Single「Vertigo」
+
+2027年1月27日(周三)正式发售
+
+详情：[https://bang-dream.com/discographies/4295/](https://bang-dream.com/discographies/4295/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+MyGO!!!!! 9th Single「世点彩」
+
+好评发售中
+
+「Blu-ray付生産限定盤」收录了2026年7月举行的MyGO!!!!! 9th LIVE「つなぎ目の向こうに」两日的影像。
+
+详情：[https://bang-dream.com/discographies/4236/](https://bang-dream.com/discographies/4236/)
+
+MyGO!!!!!「世点彩」
+
+Official Music Video公开中！
+
+[https://www.bilibili.com/video/BV1vWs36XEtm](https://www.bilibili.com/video/BV1vWs36XEtm)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+剧场版「BanG Dream! Ave Mujica prima aurora」Blu-ray
+
+2026年12月23日(周三)正式发售
+
+详情：[https://bang-dream.com/discographies/4287/](https://bang-dream.com/discographies/4287/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+新手游「BanG Dream! Our Notes」
+
+正式上线！
+
+详情：[https://bdon.biligames.com/?lang=zh-cn](https://bdon.biligames.com/?lang=zh-cn)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+✦・━━━━━━━━━━━━━━━ ・✦
+
+◇BanG Dream!
+
+官方网站：[https://bang-dream.com/](https://bang-dream.com/)
+
+BanGDream! bilibili官方：@BanGDream_CN
+
+✦・━━━━━━━━━━━━━━━ ・✦</blockquote>
+      [https://www.bilibili.com/video/BV1HhmozNESH](https://www.bilibili.com/video/BV1HhmozNESH)
+
+*****
+
+####  堀内爱里衣  
+##### 42263#       发表于 2026-12-17 17:18
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/17/171822tc3dlahl9gcgc2ca.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-17_17-17-19.png</strong> (1.38 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-17 17:18 上传
+
+       [https://x.com/bang_dream_info/status/2133490361549062567/history](https://x.com/bang_dream_info/status/2133490361549062567/history)
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/17/171821wcs7b5z1gvb5o58g.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-17_17-17-48.png</strong> (624.24 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-17 17:18 上传
+
+       [https://t.bilibili.com/1282733996370821171](https://t.bilibili.com/1282733996370821171)
+
+*****
+
+####  堀内爱里衣  
+##### 42264#       发表于 2026-12-17 17:22
+
+ 本帖最后由 堀内爱里衣 于 2026-12-17 17:28 编辑 
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/17/172250zibou2ccc22tub3b.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-17_17-20-42.png</strong> (1.05 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-17 17:22 上传
+
+       [https://x.com/bang_dream_info/status/2133488741608276028](https://x.com/bang_dream_info/status/2133488741608276028)
+
+       [https://www.youtube.com/watch?v=MCodPnPq4Vs](https://www.youtube.com/watch?v=MCodPnPq4Vs)
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/17/172845zh2n82ns0l5nshdq.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-17_17-27-23.png</strong> (1.12 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-17 17:28 上传
+
+       [https://x.com/bang_dream_info/status/2133489321881804838](https://x.com/bang_dream_info/status/2133489321881804838)
+
+       [https://www.youtube.com/watch?v=CU5bdmRgp0o](https://www.youtube.com/watch?v=CU5bdmRgp0o)
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/17/172239h3mkxlarfm33qs3f.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-17_17-21-29.png</strong> (329.03 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-17 17:22 上传
+
+       [https://t.bilibili.com/1282735125949317120](https://t.bilibili.com/1282735125949317120)
+
+*****
+
+####  堀内爱里衣  
+##### 42265#       发表于 2026-12-17 17:26
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/17/172638q5535p7oo9j835ii.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-17_17-25-41.png</strong> (852.32 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-17 17:26 上传
+
+       [https://x.com/bang_dream_info/status/2133488370269475150](https://x.com/bang_dream_info/status/2133488370269475150)
+
+       [https://bang-dream.com/discographies/4295](https://bang-dream.com/discographies/4295)
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/17/172638h7mme6h8eteo7iis.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-17_17-24-30.png</strong> (523.5 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-17 17:26 上传
+
+       [https://t.bilibili.com/1282735018535288839](https://t.bilibili.com/1282735018535288839)
+
+*****
+
+####  堀内爱里衣  
+##### 42266#       发表于 2026-12-17 17:31
+
+ 本帖最后由 堀内爱里衣 于 2026-12-17 18:31 编辑 
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/17/173109i0rnuodozm6edd4x.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-17_17-30-14.png</strong> (1.23 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-17 17:31 上传
+
+       [https://x.com/bang_dream_info/status/2133489799025848339/history](https://x.com/bang_dream_info/status/2133489799025848339/history)
+
+       [https://anime.bang-dream.com/mygo-avemujica](https://anime.bang-dream.com/mygo-avemujica)
+
+       <img src="https://img.stage1st.com/forum/202612/17/181536ingpwuw67y26c0ii.png" referrerpolicy="no-referrer">
+
+       Story
+
+       故事
+
+       BanG Dream! MyGO!!!!! // Ave Mujica
+
+       Introduction
+
+       <strong>剧情简介</strong>
+
+       結成から1年、夏のライブを終えたMyGO!!!!!。
+
+       <strong>结成乐队一年后，MyGO!!!!!结束了夏季演出。</strong>
+
+       言いたいことを言い合える仲間との日々は、いつの間にか当たり前になっていた。
+
+       <strong>与能够彼此坦率表达心声的伙伴们共度的每一天，不知不觉间已经成为了理所当然的日常。</strong>
+
+       卒業まで、あと1年半。進路を考える時期を迎え、5人はバンドとそれぞれの「これから」に向き合うことになる。
+
+       <strong>距离毕业还有一年半。随着考虑未来升学和出路的时期到来，五人将不得不面对乐队，以及各自的「未来」。</strong>
+
+       事務所から独立したAve Mujica。
+
+       <strong>另一方面，Ave Mujica脱离事务所，独立发展。</strong>
+
+       後ろ盾を失いながらも、5人は次のマスカレードの舞台を探しはじめる。
+
+       <strong>尽管失去了事务所的支持，五人仍开始寻找下一场假面舞会的演出舞台。</strong>
+
+       ふたつのバンドの、それぞれの物語が動き出す。
+
+       <strong>两支乐队各自的故事，就此拉开序幕。</strong>
+
+*****
+
+####  堀内爱里衣  
+##### 42267#       发表于 2026-12-18 02:40
+
+       <img src="https://img.stage1st.com/forum/202612/18/023906i8yuv0q9r01uv0wv.png" referrerpolicy="no-referrer">
+
+       [https://x.com/bang_dream_info/status/2133554681842725189](https://x.com/bang_dream_info/status/2133554681842725189)
+
+       [https://anime.bang-dream.com/mygo-avemujica/character](https://anime.bang-dream.com/mygo-avemujica/character)
+
+*****
+
+####  堀内爱里衣  
+##### 42268#       发表于 2026-12-18 18:18
+
+       <img src="https://img.stage1st.com/forum/202612/18/181759kvjt63is2ri1sizo.png" referrerpolicy="no-referrer">
+
+       [https://x.com/bang_dream_info/status/2133866109132792115](https://x.com/bang_dream_info/status/2133866109132792115)
+
+       [https://www.youtube.com/watch?v=CU5bdmRgp0o](https://www.youtube.com/watch?v=CU5bdmRgp0o)
+
+       <[strong>TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」无印OP影像「Vertigo」</strong>](https://www.bilibili.com/video/BV1GQUhzUEHm) <blockquote><img src="https://img.stage1st.com/forum/202612/18/181758sf33fzqbbad1b38o.jpg" referrerpolicy="no-referrer">
+
+•✦•━━━━━━━━━━━━━━━━━━━━•✦•
+
+　　この道しか、わたしたちは選べなかった
+
+•✦•━━━━━━━━━━━━━━━━━━━━•✦•
+
+TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」无印OP影像正式公开。
+
+Ave Mujica「Vertigo」
+
+Produced by Diggy-MO'
+
+作词：Diggy-MO'
+
+作曲・编曲：Diggy-MO'
+
+歌：Ave Mujica
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」
+
+日本电视台「FRIDAY ANIME NIGHT（フラアニ）」时段
+
+2027年1月8日(周五) 日本时间24:15正式播出
+
+详情：[https://anime.bang-dream.com/mygo-avemujica/](https://anime.bang-dream.com/mygo-avemujica/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+MyGO!!!!! 10th LIVE「僕たちのいまを越えて」
+
+2027年4月29日(周四)･30日(周五)＠Kアリーナ横浜
+
+MyGO!!!!!5周年的纪念日，2DAYS单独LIVE将于Kアリーナ横浜举行。
+
+最速先行抽选
+
+抽选期间：2026年11月15日(周日) 19:00 ～ 12月20日(周日) 22:59 （※北京时间）
+
+详情：[https://bang-dream.com/events/mygo_10th/](https://bang-dream.com/events/mygo_10th/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+2027年5月29日(周六)・30日(周日)
+
+Ave Mujica 8th LIVE「Discrimen Fati」
+
+Kアリーナ横浜 
+
+至今为止最大规模的单独公演2DAYS。
+
+详情：[https://bang-dream.com/events/avemujica_8th/](https://bang-dream.com/events/avemujica_8th/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+Ave Mujica 4th Single「Vertigo」
+
+2027年1月27日(周三)正式发售
+
+详情：[https://bang-dream.com/discographies/4295/](https://bang-dream.com/discographies/4295/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+MyGO!!!!! 9th Single「世点彩」
+
+好评发售中
+
+「Blu-ray付生産限定盤」收录了2026年7月举行的MyGO!!!!! 9th LIVE「つなぎ目の向こうに」两日的影像。
+
+详情：[https://bang-dream.com/discographies/4236/](https://bang-dream.com/discographies/4236/)
+
+MyGO!!!!!「世点彩」
+
+Official Music Video公开中！
+
+[https://www.bilibili.com/video/BV1vWs36XEtm](https://www.bilibili.com/video/BV1vWs36XEtm)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+剧场版「BanG Dream! Ave Mujica prima aurora」Blu-ray
+
+2026年12月23日(周三)正式发售
+
+详情：[https://bang-dream.com/discographies/4287/](https://bang-dream.com/discographies/4287/)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+新手游「BanG Dream! Our Notes」
+
+正式上线！
+
+详情：[https://bdon.biligames.com/?lang=zh-cn](https://bdon.biligames.com/?lang=zh-cn)
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+✦・━━━━━━━━━━━━━━━ ・✦
+
+◇BanG Dream!
+
+官方网站：[https://bang-dream.com/](https://bang-dream.com/)
+
+BanGDream! bilibili官方：@BanGDream_CN
+
+✦・━━━━━━━━━━━━━━━ ・✦</blockquote>
+       [https://www.bilibili.com/video/BV1GQUhzUEHm](https://www.bilibili.com/video/BV1GQUhzUEHm)
+
+*****
+
+####  堀内爱里衣  
+##### 42269#       发表于 2026-12-22 23:16
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/22/231640qi7rwdskkpryxkwk.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-22_23-14-19.png</strong> (1.03 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-22 23:16 上传
+
+       [https://x.com/bang_dream_info/status/2135314403901722692](https://x.com/bang_dream_info/status/2135314403901722692)
+
+       [https://bang-dream.com/discographies/4287](https://bang-dream.com/discographies/4287)
+
+*****
+
+####  堀内爱里衣  
+##### 42270#       发表于 2026-12-23 13:41
+
+ 本帖最后由 堀内爱里衣 于 2026-12-23 21:10 编辑 
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/23/134113papqvfw79la2yy7l.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-23_13-38-37.png</strong> (1.02 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-23 13:41 上传
+
+       [https://x.com/bang_dream_info/status/2135555998018318826](https://x.com/bang_dream_info/status/2135555998018318826)
+
+       [https://bang-dream.com/discographies/4287](https://bang-dream.com/discographies/4287)
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/23/211035a80rc7rvlq0t9xtd.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-23_20-48-56.png</strong> (424.3 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-23 21:10 上传
+
+       [https://t.bilibili.com/1284944023325245445](https://t.bilibili.com/1284944023325245445)
+
+*****
+
+####  堀内爱里衣  
+##### 42271#       发表于 2026-12-23 13:44
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/23/134403vzrvn05r53zm9cnr.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-23_13-42-48.png</strong> (1.08 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-23 13:44 上传
+
+       [https://x.com/bang_dream_info/status/2135556245474181505](https://x.com/bang_dream_info/status/2135556245474181505)
+
+       [https://bang-dream.com/news/2485](https://bang-dream.com/news/2485)
+
+*****
+
+####  堀内爱里衣  
+##### 42272#       发表于 2026-12-24 20:01
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/24/200156dfzdfk6k06jbadad.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-24_20-00-26.png</strong> (833.64 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-24 20:01 上传
+
+       [https://x.com/comic_growl/status/2135935016433750093](https://x.com/comic_growl/status/2135935016433750093)
+
+       [https://comic-growl.com/episodes/881e0a1af01a7](https://comic-growl.com/episodes/881e0a1af01a7)
+
+       Miss Sakiko Struggles to Live -BanG Dream! Ave Mujica Spinoff- 003 (2026)
+
+       [https://nyaa.si/view/2200631](https://nyaa.si/view/2200631)
+
+*****
+
+####  堀内爱里衣  
+##### 42273#       发表于 2026-12-25 22:13
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/25/221338ztrkvt2te2tbptz2.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-25_22-12-20.png</strong> (655.91 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-25 22:13 上传
+
+       [https://x.com/comic_growl/status/2135934444762767757](https://x.com/comic_growl/status/2135934444762767757)
+
+       [https://comic-growl.com/episodes/137382bffb1a0](https://comic-growl.com/episodes/137382bffb1a0)
+
+*****
+
+####  堀内爱里衣  
+##### 42274#       发表于 2026-12-25 22:14
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/25/221454cu86bpreosrjrsx5.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-25_22-14-12.png</strong> (1.42 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-25 22:14 上传
+
+       [https://x.com/bang_dream_info/status/2136386476032057672](https://x.com/bang_dream_info/status/2136386476032057672)
+
+*****
+
+####  堀内爱里衣  
+##### 42275#       发表于 2026-12-28 18:49
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/28/184914ont1r1zbrq0z0go1.png" referrerpolicy="no-referrer">
+
+<strong>2026-12-28_18-47-39.png</strong> (1.95 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-28 18:49 上传
+
+       [https://x.com/bang_dream_info/status/2137471172241736083](https://x.com/bang_dream_info/status/2137471172241736083)
+
+*****
+
+####  堀内爱里衣  
+##### 42276#       发表于 2026-12-29 01:33
+
+       <[strong>モエチャッカファイア（Game Ver.） - Ave Mujica</strong>](https://www.bilibili.com/video/BV1SA1fz5Eoc) <blockquote>
+
+<img src="https://img.stage1st.com/forum/202612/29/013450jjmvmmfimfejhevf.jpg" referrerpolicy="no-referrer">
+
+<strong>a07cba687835671f2e1b87c6dc35f3b52813db23.jpg</strong> (233.72 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-29 01:34 上传
+
+-</blockquote>
+      [https://www.bilibili.com/video/BV1SA1fz5Eoc](https://www.bilibili.com/video/BV1SA1fz5Eoc)
+
+*****
+
+####  堀内爱里衣  
+##### 42277#       发表于 2026-12-29 01:36
+
+       <[strong>潜在表明（Ave Mujica ver.）</strong>](https://www.bilibili.com/video/BV1Bm2FzPEL9) <blockquote>
+
+<img src="https://img.stage1st.com/forum/202612/29/013603hg7lr3wf70y7r7f3.jpg" referrerpolicy="no-referrer">
+
+<strong>1029af156cfe02dd47b485defc9ad0f58b912fd8.jpg</strong> (30.18 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-29 01:36 上传
+
+-</blockquote>
+       [https://www.bilibili.com/video/BV1Bm2FzPEL9](https://www.bilibili.com/video/BV1Bm2FzPEL9)
+
