@@ -1450,3 +1450,60 @@ Magnet
 
 BD和B站版有区别吗？
 
+
+*****
+
+####  须贺兰  
+##### 65#       发表于 2026-12-30 03:47
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70674475&amp;ptid=2291880" target="_blank">凉良 发表于 2026-12-29 23:47</a>
+
+BD和B站版有区别吗？</blockquote>
+有区别，而且不小。
+
+B站充电版 整片只有667MB：1080p/30fps，视频码率约1.65Mbps，只有一条 AAC 立体声音轨（约122kbps）。画面自带水印和硬字幕，硬字幕无法关闭。
+
+BD Remux 为 1080p/23.976fps，视频码率约29.5Mbps（约B站的18倍）；含 FLAC 5.1 与 FLAC 立体声两条无损音轨，内封多条字幕，画面无水印。如果选择内封字幕的资源，字幕可以在播放器里关闭。
+
+对比图如下（同一时间点，左 B站、右 BD；BD 端已关闭字幕）：
+
+<img src="https://img.stage1st.com/forum/202612/30/034338nziqbxmmb00iiquz.jpg" referrerpolicy="no-referrer">
+
+<strong>AveMujica_BD对比图01_00-15-45.jpg</strong> (134.94 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-30 03:43 上传
+
+<img src="https://img.stage1st.com/forum/202612/30/034338htuavtivxvroro7i.jpg" referrerpolicy="no-referrer">
+
+<strong>AveMujica_BD对比图02_00-23-44.jpg</strong> (193.97 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-30 03:43 上传
+
+<img src="https://img.stage1st.com/forum/202612/30/034337suekh1k1ch5pcpbi.jpg" referrerpolicy="no-referrer">
+
+<strong>AveMujica_BD对比图04_00-38-55.jpg</strong> (308.68 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-30 03:43 上传
+
+<img src="https://img.stage1st.com/forum/202612/30/034336ubcicilcs8yb621t.jpg" referrerpolicy="no-referrer">
+
+<strong>AveMujica_BD对比图05_00-42-33.jpg</strong> (210.03 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-30 03:43 上传
+
+<img src="https://img.stage1st.com/forum/202612/30/034336e7vb72uh7r94ujug.jpg" referrerpolicy="no-referrer">
+
+<strong>AveMujica_BD对比图03_00-34-36.jpg</strong> (159.09 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-30 03:43 上传
+
