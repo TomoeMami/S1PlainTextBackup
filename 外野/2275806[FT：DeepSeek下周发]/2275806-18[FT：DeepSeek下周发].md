@@ -3929,3 +3929,45 @@ rc2不绑定新模型，新模型绑定rc2(
 
 这个rc2看起来没啥内容，只是修复了一些小bug
 
+
+*****
+
+####  passgan  
+##### 25501#       发表于 2026-12-29 19:59
+
+magpie真是好东西,都不怕api暴露,反正只有自己能用
+
+*****
+
+####  qz66618  
+##### 25502#       发表于 2026-12-29 20:01
+
+应该就是跳票了，老老实实等春节前吧<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+—— 来自 HUAWEI HBP-AL00, Android 12, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
+*****
+
+####  D.C.alFine  
+##### 25503#       发表于 2026-12-29 20:02
+
+说完ds又炸了
+
+*****
+
+####  kakul  
+##### 25504#       发表于 2026-12-29 20:05
+
+下午deepseek崩溃的时候codex好几个对话都同时失去连接了，O畜该不会看我是国内IP直接连的deepseek代打吧……
+
+*****
+
+####  木水风铃  
+##### 25505#       发表于 2026-12-29 20:06
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70673599&amp;ptid=2275806" target="_blank">kakul 发表于 2026-12-29 20:05</a>
+下午deepseek崩溃的时候codex好几个对话都同时失去连接了，O畜该不会看我是国内IP直接连的deepseek代打吧… ...</blockquote>
+据说下午很多大模型出问题了
+
+—— 来自 HUAWEI OCE-AN50, Android 12, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
