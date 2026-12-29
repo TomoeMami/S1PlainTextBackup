@@ -1212,3 +1212,18 @@ MuMu-20261228-000827-547.jpg
 
 出去玩导致终章一点没打，只能抽个冠呆参与下了
 
+
+*****
+
+####  qixinno1  
+##### 48483#       发表于 2026-12-29 19:23
+
+<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">各种四星大点兵 怀疑被锁卡池了
+
+*****
+
+####  纯白花火  
+##### 48484#       发表于 2026-12-29 19:24
+
+<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">840石头满宝，还new个项羽
+
