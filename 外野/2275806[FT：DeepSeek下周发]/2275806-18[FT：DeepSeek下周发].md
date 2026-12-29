@@ -3971,3 +3971,14 @@ magpie真是好东西,都不怕api暴露,反正只有自己能用
 
 —— 来自 HUAWEI OCE-AN50, Android 12, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
 
+
+*****
+
+####  zerona  
+##### 25506#       发表于 2026-12-29 20:10
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70672743&amp;ptid=2275806" target="_blank">1096beam 发表于 2026-12-29 16:29</a>
+
+我看的版本可是开源AI沦为黑客攻击的工具</blockquote>
+美国那些闭源的不早被美国军方用上了吗？
+
