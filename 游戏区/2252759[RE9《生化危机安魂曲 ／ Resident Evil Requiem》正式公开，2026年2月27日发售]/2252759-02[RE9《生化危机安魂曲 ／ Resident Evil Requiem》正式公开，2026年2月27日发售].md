@@ -194,3 +194,11 @@ leon那架跑車就這樣泊在市外的牆外被遺忘嗎...
 
 卧槽，AI同人剧出官方版了，真顶号啊<img src="static/image/smiley/face2017/066.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  otakun  
+##### 2403#       发表于 2026-12-29 23:34
+
+本来看到但丁皮肤想买DLC豪华版的，但想到DLC不是用里昂啊就不干了，已经全成就不太想回头打一把看皮肤，而且还要玩格蕾丝<img src="static/image/smiley/face2017/028.png" referrerpolicy="no-referrer">
+
