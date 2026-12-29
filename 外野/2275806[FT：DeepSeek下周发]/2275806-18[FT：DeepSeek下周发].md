@@ -3847,3 +3847,35 @@ bili_poster-1798544274420.png
 
 <img src="https://img.stage1st.com/forum/202612/29/193811k488rku98jjc7t8r.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  飞剪号  
+##### 25492#       发表于 2026-12-29 19:39
+
+rc2出了，火鸡科学家全体起立！
+
+*****
+
+####  火箭助推电锯  
+##### 25493#       发表于 2026-12-29 19:39
+
+看数学不如看今天dsh刚刚更新RC2了，再见了0813，也许我会很快忘了你吧<img src="static/image/smiley/face2017/066.png" referrerpolicy="no-referrer">
+
+*****
+
+####  D.C.alFine  
+##### 25494#       发表于 2026-12-29 19:40
+
+rc2出了但是没更新模型(
+
+*****
+
+####  qqwliao  
+##### 25495#       发表于 2026-12-29 19:42
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70673391&amp;ptid=2275806" target="_blank">神手之兔 发表于 2026-12-29 19:14</a>
+
+嗷，谢谢。另外问下大家都用的是什么？我GPT,WORKBUDDY,COMMAND CODE,DEEPSEEK HARNESS开了四个用，感觉 ...</blockquote>
+直接API调用就行了
+

@@ -1227,3 +1227,11 @@ MuMu-20261228-000827-547.jpg
 
 <img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">840石头满宝，还new个项羽
 
+
+*****
+
+####  qixinno1  
+##### 48485#       发表于 2026-12-29 19:47
+
+<img src="static/image/smiley/face2017/046.png" referrerpolicy="no-referrer">突然一发十连出俩 紧接着下一发十连又出一个满宝了 1110石满宝 还凑合吧
+

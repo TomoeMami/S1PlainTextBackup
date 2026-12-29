@@ -1412,3 +1412,33 @@ TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」1月开始放送！</blockquote
 哦对了，sumimi那段，我只能说：
 <img src="https://lsky.ry.mk/i/2026/12/29/0a635b774b6c6.webp" referrerpolicy="no-referrer">
 
+
+*****
+
+####  须贺兰  
+##### 63#       发表于 2026-12-29 19:38
+
+Mujica剧场版本质上就是明年TV动画的第0话。
+
+BD 已经流出了。
+
+<strong>BanG Dream! Ave Mujica prima aurora (2026) 1080p Blu-ray Remux AVC FLAC 5.1-MORTiS【内封日英韩简中繁中字幕】【12.7 GB】</strong>
+[https://nyaa.si/view/2201436](https://nyaa.si/view/2201436)
+Magnet
+
+<strong>[MORTiS] BanG Dream! Ave Mujica prima aurora (2026) 1080p Blu-ray Remux AVC FLAC 5.1【内封简日双语特效字幕＋原盘日简繁字幕】.mkv【12.8 GB】</strong>
+
+链接：[https://pan.quark.cn/s/d69838db7afb](https://pan.quark.cn/s/d69838db7afb)
+
+<strong>[MORTiS] BanG Dream! Ave Mujica prima aurora (2026) 1080p Blu-ray Remux AVC CRF10 FLAC 5.1【内嵌简日双语特效字幕】.mkv【12.8 GB】</strong>
+
+链接：[https://pan.quark.cn/s/5184765126b1](https://pan.quark.cn/s/5184765126b1)
+
+<strong>[MORTiS] BanG Dream! Ave Mujica prima aurora (2026) 1080p Blu-ray Remux AVC CRF12 FLAC 5.1【内嵌简日双语特效字幕】.mkv【9.6 GB】</strong>
+
+链接：[https://pan.quark.cn/s/a426f22e9aad](https://pan.quark.cn/s/a426f22e9aad)
+
+<strong>[MORTiS] BanG Dream! Ave Mujica prima aurora (2026) 1080p Blu-ray Remux AVC CRF15 FLAC 5.1【内嵌简日双语特效字幕】.mkv【5.4 GB】</strong>
+
+链接：[https://pan.quark.cn/s/9a72318318be](https://pan.quark.cn/s/9a72318318be)
+
