@@ -2898,3 +2898,41 @@ status上显示对话、api都性能下降。
 看别人说的 在 o 内部 ada 比 6.3 还要早。真的假的</blockquote>
 那这么说6.3就是ada的阉割版？<img src="static/image/smiley/face2017/002.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  mrkikokiko  
+##### 25429#       发表于 2026-12-29 15:50
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70672508&amp;ptid=2275806" target="_blank">zypyong 发表于 2026-12-29 15:47</a>
+
+看别人说的 在 o 内部 ada 比 6.3 还要早。真的假的</blockquote>
+那就是说ada参数规模更大呗
+
+*****
+
+####  lilisipis  
+##### 25430#       发表于 2026-12-29 15:51
+
+<blockquote>四氧化三铅 发表于 2026-12-29 15:48
+那这么说6.3就是ada的阉割版？</blockquote>
+据说是ada在6astra上自己后训练优化出来的，oai自己也说了ai基本能在后训练阶段完成rsi，自己定框架，算子，训练集。但预训练还不行
+
+*****
+
+####  colice  
+##### 25431#       发表于 2026-12-29 15:54
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70672498&amp;ptid=2275806" target="_blank">猫🐱 发表于 2026-12-29 15:45</a>
+据腾讯科技，中芯国际联合创始人谢志峰近日在一次专访中给出一个判断：国产芯片制造与台积电的差距不在缩小 ...</blockquote>
+台积电就算能打到1nm，那能用上的用户也没多少，我觉得国产只要在成熟制程上面稳步推进就行了，把量搞起来，用量去堆算力咯。别的没有，电和地方总是管够的<img src="static/image/smiley/face2017/033.png" referrerpolicy="no-referrer">
+
+—— 来自 HUAWEI HBN-AL00, Android 16, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  Yeelolo  
+##### 25432#       发表于 2026-12-29 15:56
+
+网页端恢复了
+
