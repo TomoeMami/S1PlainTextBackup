@@ -3805,3 +3805,14 @@ kimi 是国模读图里输入分辨率压缩最少的，ds 还是压缩太狠了
  ...</blockquote>
 小大=minimax
 
+
+*****
+
+####  神手之兔  
+##### 25489#       发表于 2026-12-29 19:14
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70673378&amp;ptid=2275806" target="_blank">serj005 发表于 2026-12-29 19:08</a>
+
+小大=minimax</blockquote>
+嗷，谢谢。另外问下大家都用的是什么？我GPT,WORKBUDDY,COMMAND CODE,DEEPSEEK HARNESS开了四个用，感觉有点折腾不过来了。
+
