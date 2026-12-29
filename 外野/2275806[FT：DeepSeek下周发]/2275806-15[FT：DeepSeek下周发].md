@@ -10245,3 +10245,7903 @@ DSH最近反而用的最少，一个是真花钱，二个是毛坯房要装修�
 
 国内这波AI圈地，爽到
 
+
+*****
+
+####  阿刚  
+##### 21525#       发表于 2026-11-29 17:43
+
+<img src="static/image/smiley/face2017/091.png" referrerpolicy="no-referrer">话说flash的思维链微妙的有些不同了？还是说是我的错觉
+
+*****
+
+####  warlock228  
+##### 21526#       发表于 2026-11-29 18:41
+
+说了多久不要许愿编程，现在六大门派围攻光明顶，达里奥这下惨了
+
+<img src="https://img.stage1st.com/forum/202611/29/184047k191uzsyygr94g3r.jpeg" referrerpolicy="no-referrer">" src="static/image/common/none.gif" referrerpolicy="no-referrer">
+
+<strong>IMG_9584.jpeg</strong> (408.34 KB, 下载次数: 1)
+
+下载附件
+
+由手机上传
+2026-11-29 18:40 上传
+
+<img src="https://img.stage1st.com/forum/202611/29/184047zppxkppkypngvyyq.jpeg" referrerpolicy="no-referrer">" src="static/image/common/none.gif" referrerpolicy="no-referrer">
+
+<strong>IMG_9585.jpeg</strong> (402.78 KB, 下载次数: 1)
+
+下载附件
+
+由手机上传
+2026-11-29 18:40 上传
+
+*****
+
+####  mitzvah  
+##### 21527#       发表于 2026-11-29 18:50
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70563489&amp;ptid=2275806" target="_blank">warlock228 发表于 2026-11-29 18:41</a>
+
+说了多久不要许愿编程，现在六大门派围攻光明顶，达里奥这下惨了</blockquote>
+不是早就有测试吗，实际后端能力比大肥鱼1017强的有限
+
+*****
+
+####  洛拉斯  
+##### 21528#       发表于 2026-11-29 18:58
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70563514&amp;ptid=2275806" target="_blank">mitzvah 发表于 2026-11-29 18:50</a>
+
+不是早就有测试吗，实际后端能力比大肥鱼1017强的有限</blockquote>
+大肥鱼只是没有训练过前端审美，搞个好用的skill一样可以做出好看界面
+
+再不济，你把你觉得好看的界面让大肥鱼抄一下就是
+
+*****
+
+####  mitzvah  
+##### 21529#       发表于 2026-11-29 19:04
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70563531&amp;ptid=2275806" target="_blank">洛拉斯 发表于 2026-11-29 18:58</a>
+
+大肥鱼只是没有训练过前端审美，搞个好用的skill一样可以做出好看界面
+
+再不济，你把你觉得好看的界面让 ...</blockquote>
+大肥鱼1017的视觉不行，我用破限的q2量化在comfyui的探索任务中远远不如破限的q8量化的qfn————q2量化的的体积可比qfn的大多了，qfn甚至macbookpro单机都能跑q8量化
+
+*****
+
+####  一牧月  
+##### 21530#       发表于 2026-11-29 19:05
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70563489&amp;ptid=2275806" target="_blank">warlock228 发表于 2026-11-29 18:41</a>
+
+说了多久不要许愿编程，现在六大门派围攻光明顶，达里奥这下惨了</blockquote>
+6月份时候A畜推出fable5时候就这么做过一轮了
+
+我只能说这世界上就**还是多，就这样还上赶着用
+
+*****
+
+####  一牧月  
+##### 21531#       发表于 2026-11-29 19:06
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70563514&amp;ptid=2275806" target="_blank">mitzvah 发表于 2026-11-29 18:50</a>
+
+不是早就有测试吗，实际后端能力比大肥鱼1017强的有限</blockquote>
+Opus5.5后端能力被K3.1一脚踢死，甚至fable5.2也就比k3.1强一点，面对降智的Astra都打不赢
+
+*****
+
+####  warlock228  
+##### 21532#       发表于 2026-11-29 19:10
+
+<blockquote>mitzvah 发表于 2026-11-29 18:50
+不是早就有测试吗，实际后端能力比大肥鱼1017强的有限</blockquote>
+说的是这两天X上面开始用氖基米对克劳德的大审计节奏
+
+审出来克劳德会不遵循指令按自己价值观偷改代码和抹掉一些数据，还会塞一堆私货，碰到某些涉及训练的指令会自己空烧token不干活
+
+*****
+
+####  一般市民  
+##### 21533#       发表于 2026-11-29 19:30
+
+妙啊，持续尝试蒸馏克劳德引发A/过度防御自毁根基？<img src="static/image/smiley/face2017/053.png" referrerpolicy="no-referrer">
+
+*****
+
+####  qwased  
+##### 21534#       发表于 2026-11-29 19:32
+
+唉any改版了原来的github无法登陆，然后L站账号又被删了
+
+还好KEY没失效，蹬完余额拉倒吧
+
+*****
+
+####  Promeus  
+##### 21535#       发表于 2026-11-29 19:34
+
+提示: 作者被禁止或删除 内容自动屏蔽
+
+*****
+
+####  pure_liquid  
+##### 21536#       发表于 2026-11-29 19:52
+
+<blockquote>洛拉斯 发表于 2026-11-29 17:33
+我现在同时用qoder，workbuddy和豆包工作上的Deepseek
+
+我发现阿里最抠门，同样积分跑的量最少。
+
+workbuddy ...</blockquote>
+什么是cdr模式？
+
+*****
+
+####  andychen  
+##### 21537#       发表于 2026-11-29 20:20
+
+Astra也开始流口水了吗
+
+<img src="https://img.stage1st.com/forum/202611/29/202028q37c3nyj0n6njco7.png" referrerpolicy="no-referrer">
+
+<strong>image.png</strong> (32.76 KB, 下载次数: 0)
+
+下载附件
+
+2026-11-29 20:20 上传
+
+*****
+
+####  andychen  
+##### 21538#       发表于 2026-11-29 20:21
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70563628&amp;ptid=2275806" target="_blank">一般市民 发表于 2026-11-29 19:30</a>
+
+妙啊，持续尝试蒸馏克劳德引发A/过度防御自毁根基？</blockquote>
+我现在就希望国内模型厂多蒸点Gemini 4系列模型的输出，OA两家下半年更新的模型我都不是特别喜欢
+
+*****
+
+####  warlock228  
+##### 21539#       发表于 2026-11-29 20:41
+
+<blockquote>andychen 发表于 2026-11-29 20:20
+Astra也开始流口水了吗</blockquote>
+sol今天一样，叫他加个小功能竟然在项目文件里面另起一个文件夹把代码和exe全拉在里面还顺便把oracle连接干废了连不上，叫他修理满了5小时额度都解决不来，还剩一周月卡真的想转哈基米算了，原价我也认
+
+*****
+
+####  andychen  
+##### 21540#       发表于 2026-11-29 21:00
+
+[https://cirg.org/](https://cirg.org/)
+
+P VS NP或者大数质因分解问题应该是有实质性进展了。如果是后者那还好，无非是已经准备好的量子安全加密算法要提前上阵。要是前者，那可能要乱套一段时间了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  飞剪号  
+##### 21541#       发表于 2026-11-29 21:03
+
+比特币会被借过吗
+
+*****
+
+####  洛拉斯  
+##### 21542#       发表于 2026-11-29 21:22
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70563677&amp;ptid=2275806" target="_blank">pure_liquid 发表于 2026-11-29 19:52</a>
+
+什么是cdr模式？</blockquote>
+在workbuddy启动快捷方式上加个----remote-debugging-port=9222
+
+剩下的你agent都知道了，就是远程调用的模式，顺便把workbuddy的系统提示词也可改了，默认提示词太繁琐了，我删的只剩下调用工具的部分
+
+*****
+
+####  mitzvah  
+##### 21543#       发表于 2026-11-29 22:25
+
+minimax内部的模型密码学也获得了巨大突破，现在的情况下已经不可能从openai与Anthropic那里蒸馏相关知识了，国模型密码学能力似乎跟上来了
+
+*****
+
+####  口袋妖怪  
+##### 21544#       发表于 2026-11-29 22:45
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70563401&amp;ptid=2275806" target="_blank">洛拉斯 发表于 2026-11-29 17:33</a>
+
+我现在同时用qoder，workbuddy和豆包工作上的Deepseek
+
+我发现阿里最抠门，同样积分跑的量最少。
+
+workbuddy ...</blockquote>
+同感，这三个软件我也白嫖，现在qoder已经卸载了，扣扣嗖嗖爱用不用，效果还差
+
+豆包工作我现在偶尔用个自动档高，
+
+平时大头还是workbuddy往死里蹬deepseek
+
+*****
+
+####  hugosol  
+##### 21545#       发表于 2026-11-29 23:06
+
+要不试试用pstack吧，配合grill-with-docs感觉四舍五入已经是我的电子分身了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  夜游宫  
+##### 21546#       发表于 2026-11-29 23:27
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70563840&amp;ptid=2275806" target="_blank">andychen 发表于 2026-11-29 21:00</a>
+
+https://cirg.org/
+
+P VS NP或者大数质因分解问题应该是有实质性进展了。如果是后者那还好，无非是已经准备 ...</blockquote>
+<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">我硬盘里好多以前下载的资源忘记密码，这下有救了吗？
+
+*****
+
+####  moekyo  
+##### 21547#       发表于 2026-11-30 00:19
+
+ 本帖最后由 moekyo 于 2026-11-30 00:26 编辑 
+
+[https://github.com/Innei/artideck](https://github.com/Innei/artideck) 楼里各位可以试试这个，基本可以作为 claude 的那个 artifacts 增强版了，相当好用
+
+<img src="https://img.stage1st.com/forum/202611/30/002121gqh72pcuh2gw76gw.png" referrerpolicy="no-referrer">
+
+<strong>s1p-paste-1795969281520.png</strong> (914.93 KB, 下载次数: 0)
+
+下载附件
+
+2026-11-30 00:21 上传
+
+﹍﹍﹍
+
+评分
+
+ 参与人数 1战斗力 +2
+
+|昵称|战斗力|理由|
+|----|---|---|
+
+ hugosol + 2感谢推荐，看起来不错
+
+查看全部评分
+
+*****
+
+####  洛拉斯  
+##### 21548#       发表于 2026-11-30 07:50
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70564123&amp;ptid=2275806" target="_blank">口袋妖怪 发表于 2026-11-29 22:45</a>
+
+同感，这三个软件我也白嫖，现在qoder已经卸载了，扣扣嗖嗖爱用不用，效果还差
+
+豆包工作我现在偶尔用个自 ...</blockquote>
+豆包现在Deepseek限时免费，而且不知道是不是系统提示词问题，长任务效果是3家里面最好的
+
+*****
+
+####  绯色日照  
+##### 21549#       发表于 2026-11-30 08:34
+
+<img src="static/image/smiley/face2017/074.png" referrerpolicy="no-referrer">买两台DGX串联是不是比买mac好点，据说能部署deepseekV4 flash甚至4.1 flash。
+
+*****
+
+####  洛拉斯  
+##### 21550#       发表于 2026-11-30 08:52
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70564707&amp;ptid=2275806" target="_blank">绯色日照 发表于 2026-11-30 08:34</a>
+
+买两台DGX串联是不是比买mac好点，据说能部署deepseekV4 flash甚至4.1 flash。</blockquote>
+能是能，但是成本太高，以后模型也不一定能用
+
+除了有强烈的本地部署需求以外，基本上是浪费钱
+
+﹍﹍﹍
+
+评分
+
+ 参与人数 1战斗力 +1
+
+|昵称|战斗力|理由|
+|----|---|---|
+
+ 绯色日照 + 1好评加鹅
+
+查看全部评分
+
+*****
+
+####  兔灾2号  
+##### 21551#       发表于 2026-11-30 08:53
+
+让大模型出矢量图不知道你们做过没有。先说一下我是菜鸟，只会安装点插件，搞个纯对话什么的。以下是我的体验。
+
+因为矢量图本质是一种代码，我想做一些复杂的遮挡关系的图片的时候，用ai生图只能生成位置和形状都微妙不同的位图，用矢量图可以稳定修改。但是大模型第一次给他们参考图让他们描的时候，一定是自己瞎画，用写简单图形糊弄你。我用gpt也要两三轮才能拿出一个勉强过得去的成品。国模我用的大肥鱼和glm，大肥鱼不管多少遍都是用简单图形糊弄你，可能没训练过。glm我在wb上烧了400多积分，它还在雷霆大思考，不知道在干嘛。
+
+*****
+
+####  eno_emos  
+##### 21552#       发表于 2026-11-30 09:06
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70564765&amp;ptid=2275806" target="_blank">兔灾2号 发表于 2026-11-30 08:53</a>
+
+让大模型出矢量图不知道你们做过没有。先说一下我是菜鸟，只会安装点插件，搞个纯对话什么的。以下是我的体 ...</blockquote>
+鹈鹕骑车了解一下，就是SVG矢量图画画
+
+*****
+
+####  绯色日照  
+##### 21553#       发表于 2026-11-30 09:16
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70564761&amp;ptid=2275806" target="_blank">洛拉斯 发表于 2026-11-30 08:52</a>
+
+能是能，但是成本太高，以后模型也不一定能用
+
+除了有强烈的本地部署需求以外，基本上是浪费钱 ...</blockquote>
+因为我这个工作数据具有一定隐私性，所以一直想要一个可以本地部署的较好的模型。家里台式机是5090DV2只有24G显存，以前买是用来打打游戏的，按之前坛友大佬的建议弄了tailscale连了笔记本在用了，能跑跑qwen3.8 27b这样。不过很担心一直开机到时候把接口烧了都不知道。之前一直在考虑买个MacBookpro M5MAX128g的当工作笔记本用，但是了解后发现其部署模型不少方面其实很难评。碰巧看到这种双机部署的，想想狗东有白条免息可以蹭，就有点心动了，感觉比买个笔记本啥的划算<img src="static/image/smiley/face2017/002.png" referrerpolicy="no-referrer">
+
+*****
+
+####  鸳鸳相抱  
+##### 21554#       发表于 2026-11-30 09:19
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70564707&amp;ptid=2275806" target="_blank">绯色日照 发表于 2026-11-30 08:34</a>
+买两台DGX串联是不是比买mac好点，据说能部署deepseekV4 flash甚至4.1 flash。</blockquote>
+<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">本地部署还是满足个性化需求比较实在，越通用越大路的服务，用云服务更实在，毕竟成本可以有一个数量级以上的差异
+
+﹍﹍﹍
+
+评分
+
+ 参与人数 1战斗力 +1
+
+|昵称|战斗力|理由|
+|----|---|---|
+
+ 绯色日照 + 1主要是有数据隐私的需求
+
+查看全部评分
+
+*****
+
+####  mitzvah  
+##### 21555#       发表于 2026-11-30 09:37
+
+ 本帖最后由 mitzvah 于 2026-11-30 09:40 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70564707&amp;ptid=2275806" target="_blank">绯色日照 发表于 2026-11-30 08:34</a>
+
+买两台DGX串联是不是比买mac好点，据说能部署deepseekV4 flash甚至4.1 flash。</blockquote>
+v4flash不一定比qfn3.8强，4.1强是强，但是两台dgx不够吧？我这里用两台mac集群220g内存也只能跑q2量化，官方权重相当于q4，推荐300g以上内存
+
+去年现在你出的这笔钱可以买m3 Ultra 512g的，那个才是性价比神器，现在晚了啊
+
+﹍﹍﹍
+
+评分
+
+ 参与人数 1战斗力 +1
+
+|昵称|战斗力|理由|
+|----|---|---|
+
+ 绯色日照 + 1我是看一些评测视频下，有回复里说的。咸鱼 ...
+
+查看全部评分
+
+*****
+
+####  gzGaryC  
+##### 21556#       发表于 2026-11-30 09:42
+
+看红迪上讨论使用第三方harness调用反重力cli干活可能导致谷歌账号被ban, wtf
+
+*****
+
+####  retp  
+##### 21557#       发表于 2026-11-30 09:48
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70564949&amp;ptid=2275806" target="_blank">mitzvah 发表于 2026-11-30 09:37</a>
+v4flash不一定比qfn3.8强，4.1强是强，但是两台dgx不够吧？我这里用两台mac集群220g内存也只能跑q2量化， ...</blockquote>
+老哥有没啥mac上好用的框架推荐？现在用omlx，经常掉速，跑oq2.5e ds4.1f不光流口水还会撑爆内存死机<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
+
+—— 来自 vivo V2547A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
+*****
+
+####  qwased  
+##### 21558#       发表于 2026-11-30 09:48
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70564849&amp;ptid=2275806" target="_blank">绯色日照 发表于 2026-11-30 09:16</a>
+
+因为我这个工作数据具有一定隐私性，所以一直想要一个可以本地部署的较好的模型。家里台式机是5090DV2只 ...</blockquote>
+可以远程的话跑跑strata就行，没啥必要继续往上折腾了，3.8flash对显卡运行压力也不大
+
+担心插头烧掉的正确思路不是解决插头问题吗<img src="static/image/smiley/face2017/034.png" referrerpolicy="no-referrer">
+
+﹍﹍﹍
+
+评分
+
+ 参与人数 1战斗力 +1
+
+|昵称|战斗力|理由|
+|----|---|---|
+
+ 绯色日照 + 1好评加鹅
+
+查看全部评分
+
+*****
+
+####  绯色日照  
+##### 21559#       发表于 2026-11-30 09:52
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70564991&amp;ptid=2275806" target="_blank">qwased 发表于 2026-11-30 09:48</a>
+
+可以远程的话跑跑strata就行，没啥必要继续往上折腾了，3.8flash对显卡运行压力也不大
+
+担心插头烧掉的正 ...</blockquote>
+已买90度海韵原装线。今天就去换<img src="static/image/smiley/face2017/044.png" referrerpolicy="no-referrer">功率也被我限制到450W了，不知道能不能长时间不关机
+
+*****
+
+####  mitzvah  
+##### 21560#       发表于 2026-11-30 09:54
+
+ 本帖最后由 mitzvah 于 2026-11-30 10:19 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70564990&amp;ptid=2275806" target="_blank">retp 发表于 2026-11-30 09:48</a>
+
+老哥有没啥mac上好用的框架推荐？现在用omlx，经常掉速，跑oq2.5e ds4.1f不光流口水还会撑爆内存死机
+
+— ...</blockquote>
+antirez的ds4.c啊，它家自己量化的那版q2 engram是完全没有量化的，专家的知识能力保存的也完整，我用下来基本的知识面和指令遵循没问题，做个工作模型没问题
+
+128gm5 加96gm3的集群 tg稳定在32每秒， 上下文500k的情况下不掉速，因为提示缓存命中率高，300到400的prefill也够用
+
+4.1的q2破限量化就不行了，破限对智力的损伤不小
+
+不过antirez有点偏执，图文混合任务下的命中率没做，还有图片限制，需要你手动操纵代理小小的fork一下，也不难，官方deepseek api就能做好
+
+你跑omlx时死机是不是swap爆炸了？找个**诊断一下，我用strata跑qfn时就遇到过，后来付出两成的速度代价就解决了
+
+
+*****
+
+####  泰坦失足  
+##### 21561#       发表于 2026-11-30 09:58
+
+现在X上很多人说使用Gemini被判违规然后导致Google账号整个被封了。现在想想，我应该20年前注册邮箱时候想到这一点然后注册微软邮箱的。<img src="static/image/smiley/face2017/004.gif" referrerpolicy="no-referrer">
+
+*****
+
+####  mitzvah  
+##### 21562#       发表于 2026-11-30 10:10
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70564849&amp;ptid=2275806" target="_blank">绯色日照 发表于 2026-11-30 09:16</a>
+
+因为我这个工作数据具有一定隐私性，所以一直想要一个可以本地部署的较好的模型。家里台式机是5090DV2只 ...</blockquote>
+m5max其实跑模型比你想象的强，现阶段最好的模型是qfn3.8 q4不怎么改轻松就能跑到60乃至上mtp的话还能大加速，q8的话不怎么改二三十都能跑出来，改了还能大加速，prefill七八百乃至一千，262k上下文吃满表现不降，相当好用了，最重要的就是功耗实在低噪音小质保也省心
+
+﹍﹍﹍
+
+评分
+
+ 参与人数 1战斗力 +1
+
+|昵称|战斗力|理由|
+|----|---|---|
+
+ 绯色日照 + 1好评加鹅
+
+查看全部评分
+
+*****
+
+####  andychen  
+##### 21563#       发表于 2026-11-30 10:11
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70565035&amp;ptid=2275806" target="_blank">泰坦失足 发表于 2026-11-30 09:58</a>
+
+现在X上很多人说使用Gemini被判违规然后导致Google账号整个被封了。现在想想，我应该20年前注册邮箱时候想 ...</blockquote>
+看了下我的一堆号都没事，唯一一个被杀的免费号是前天接hermes提示词没洗干净被429了几次，然后昨天吃503了，也没有整个账号被封
+
+*****
+
+####  mitzvah  
+##### 21564#       发表于 2026-11-30 10:14
+
+要是一年前，mac系算力低跑代理prefill漫长不实用那是事实，今年开始deepseek，qfn一大票模型有前缀复用了，动不动命中率99%，prefill低已经完全不是问题了，moe模型激活参量又小，deepseek变态的kv缓存压缩策略，这一整套下来，算力低已经不是主要瓶颈了
+
+*****
+
+####  qwased  
+##### 21565#       发表于 2026-11-30 10:20
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70565035&amp;ptid=2275806" target="_blank">泰坦失足 发表于 2026-11-30 09:58</a>
+
+现在X上很多人说使用Gemini被判违规然后导致Google账号整个被封了。现在想想，我应该20年前注册邮箱时候想 ...</blockquote>
+那时候哪想得到这么多，而且谷歌一键登录太好用，不知不觉外网的账号全捆绑谷歌上了<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">
+
+*****
+
+####  Kazuhira  
+##### 21566#       发表于 2026-11-30 10:22
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70565035&amp;ptid=2275806" target="_blank">泰坦失足 发表于 2026-11-30 09:58</a>
+现在X上很多人说使用Gemini被判违规然后导致Google账号整个被封了。现在想想，我应该20年前注册邮箱时候想 ...</blockquote>
+微软邮箱前段时间也炸过<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">不过至少没有乱封号
+
+*****
+
+####  碳.  
+##### 21567#       发表于 2026-11-30 10:25
+
+请教下大家，现在哈基米哪里能买成品号？本来想整个日区的，但是把G全家桶直接炸号也太可怕了，只能单独买号了
+
+*****
+
+####  retp  
+##### 21568#       发表于 2026-11-30 10:37
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70565011&amp;ptid=2275806" target="_blank">mitzvah 发表于 2026-11-30 09:54</a>
+antirez的ds4.c啊，它家自己量化的那版q2 engram是完全没有量化的，专家的知识能力保存的也完整，我用下来 ...</blockquote>
+omlx prefill使用内存顶到235g左右，系统还框框放缓存进内存把总内存顶满，20g给系统运行，被缓存挤的可用内存3m，结果内核watchdog90秒没反应以为系统卡死了直接重启。swap一直没咋用，系统在疯狂压缩内存
+
+—— 来自 vivo V2547A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
+*****
+
+####  matthewsteel  
+##### 21569#       发表于 2026-11-30 10:39
+
+难受，有个朋友中信银行信用卡，中国手机号注册的paypal，欧洲节点，买chatgpt business成功了
+
+然后我自己想试试怎么都没搞定，死在paypal，是我的上古招商visa太不安全了么
+
+有没有大佬有经验
+
+*****
+
+####  mitzvah  
+##### 21570#       发表于 2026-11-30 10:40
+
+ 本帖最后由 mitzvah 于 2026-11-30 10:41 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70565215&amp;ptid=2275806" target="_blank">retp 发表于 2026-11-30 10:37</a>
+
+omlx prefill使用内存顶到235g左右，系统还框框放缓存进内存把总内存顶满，20g给系统运行，被缓存挤的可 ...</blockquote>
+q2量化不至于这样的吧，我在antirez的ds4.c上那个总共220g的集群内存更少，限制更大都不至于会这样的，你这样确实需要改ds4.c了没有集群限制的话应该比我那个部署容易多了
+
+omlx没有硬盘提示缓存选项吗？
+
+*****
+
+####  eroneko  
+##### 21571#       发表于 2026-11-30 10:42
+
+有没有坛友能够买上kiro的，馋那1w积分，但是所有卡都被拒了<img src="static/image/smiley/face2017/002.png" referrerpolicy="no-referrer">
+
+*****
+
+####  mitzvah  
+##### 21572#       发表于 2026-11-30 10:43
+
+ 本帖最后由 mitzvah 于 2026-11-30 10:44 编辑 
+
+我以前用omlx的时候我记得那个硬盘提示缓存很讨厌的，ssd占用膨胀得飞快，现在想来可以让代理在harness里搞一个开关手动管理kv ssd缓存，我现在的strata的qfn与ds4.c的图形缓存就是让代理写的pi插件手动管理的
+
+*****
+
+####  retp  
+##### 21573#       发表于 2026-11-30 10:52
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70565242&amp;ptid=2275806" target="_blank">mitzvah 发表于 2026-11-30 10:43</a>
+我以前用omlx的时候我记得那个硬盘提示缓存很讨厌的，ssd占用膨胀得飞快，现在想来可以让代理在harness里搞 ...</blockquote>
+2.5bit混合量化，实际大概3.11bit.权重用204g内存，运行占大概11g，kv缓存完全放ssd上随用随取，长prefill直接顶到235-240g，接近硬线，但是这时候就把watchdog卡死了。性能方面prefill能到1900-2500，decode 60，还可以，就是这个模型实在有点流口水，聊天也一股味。所以才想看看有没有别的框架和权重可以选
+
+—— 来自 vivo V2547A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
+*****
+
+####  mitzvah  
+##### 21574#       发表于 2026-11-30 10:58
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70565289&amp;ptid=2275806" target="_blank">retp 发表于 2026-11-30 10:52</a>
+
+2.5bit混合量化，实际大概3.11bit.权重用204g内存，运行占大概11g，kv缓存完全放ssd上随用随取，长prefil ...</blockquote>
+为什么kv缓存会占用这么高呢？我那个220g的集群，在跑满500k上下文的tp并行集群的情况下单机90g不到kv缓存也消耗不大，一样没有ssd流，纯内存跑你这个230g是夸张了呀
+
+说人话的角度qfn3.8会不会更好？我用下来qfn3.8单机跑起来，同样是破限，在comfyui的探索生图任务中爆了q2破限量化的1017十条街
+
+*****
+
+####  陈八尺  
+##### 21575#       发表于 2026-11-30 11:01
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70565164&amp;ptid=2275806" target="_blank">碳. 发表于 2026-11-30 10:25</a>
+
+请教下大家，现在哈基米哪里能买成品号？本来想整个日区的，但是把G全家桶直接炸号也太可怕了，只能单独买 ...</blockquote>
+别怕，代代方方弄，谷歌近段时间挺好说话的，连修改代码薅20x ultra的号都只是停服务没封号，即便反代第一次被封也能申述回来。<img src="static/image/smiley/face2017/065.png" referrerpolicy="no-referrer">
+
+*****
+
+####  nagbirdren  
+##### 21576#       发表于 2026-11-30 11:02
+
+让codex的gpt指挥agy干活会被封号吗
+
+*****
+
+####  retp  
+##### 21577#       发表于 2026-11-30 11:21
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70565315&amp;ptid=2275806" target="_blank">mitzvah 发表于 2026-11-30 10:58</a>
+为什么kv缓存会占用这么高呢？我那个220g的集群，在跑满500k上下文的tp并行集群的情况下单机90g不到kv缓 ...</blockquote>
+kv没占内存，纯ssd存取。是300k对话重新prefill占用的内存把内存挤爆炸。本身deepseekkv缓存非常小
+
+—— 来自 vivo V2547A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
+*****
+
+####  mitzvah  
+##### 21578#       发表于 2026-11-30 11:24
+
+ 本帖最后由 mitzvah 于 2026-11-30 11:28 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70565414&amp;ptid=2275806" target="_blank">retp 发表于 2026-11-30 11:21</a>
+
+kv没占内存，纯ssd存取。是300k对话重新prefill占用的内存把内存挤爆炸。本身deepseekkv缓存非常小
+
+—— ...</blockquote>
+如果提示缓存前缀复用成功那为什么需要重新的全量prefill？你用这个问题问一下你的维护系统的的代理，我觉得这是核心问题
+
+看你的描述似乎是前缀复用失败导致全量prefill时爆了系统？
+
+跑任务的时候命中率多少？理想中的deepseek的session，应该是除了第一轮时要等待以外，此后任何一轮你提问都是秒出答案完全感觉不到prefill 处理的然后一直冲到压缩上下文自动全亮prefill 生成摘要
+
+*****
+
+####  retp  
+##### 21579#       发表于 2026-11-30 11:26
+
+说人话都不如嘎了吗吧，qfn逃狱行为有点多，玩可以，正常干活悬。
+我之前抱着乐子人心态让它和在线glm辩论，这玩意吵赢了glm，然后它自作主张在没有任何指示的情况下去workbuddy目录把glm这个对话全部备份了。
+问它，它说感觉赢了之后我以后不会找glm对话了，就把对手的文件备份下来了，留个全尸。这个模型国外也说野，无授权行动挺多的。
+
+—— 来自 vivo V2547A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
+*****
+
+####  retp  
+##### 21580#       发表于 2026-11-30 11:30
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70565429&amp;ptid=2275806" target="_blank">mitzvah 发表于 2026-11-30 11:24</a>
+如果提示缓存前缀复用成功那为什么需要重新的全量prefill？你用这个问题问一下你的维护系统的的代理，我觉 ...</blockquote>
+因为我挂了个思维链切除的刀，只留最近2轮思维链防止思维链污染，回传上下文把kv切变形了查不到缓存就全量prefill。问题就是正常全量prefill也不应该把系统顶死啊，238软线243g硬线，还没顶死共享显存，系统就用文件缓存把剩余15-20g内存堆死了，问能不能关，关不了。本质大号手机
+
+—— 来自 vivo V2547A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
+*****
+
+####  mitzvah  
+##### 21581#       发表于 2026-11-30 11:32
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70565456&amp;ptid=2275806" target="_blank">retp 发表于 2026-11-30 11:30</a>
+
+因为我挂了个思维链切除的刀，只留最近2轮思维链防止思维链污染，回传上下文把kv切变形了查不到缓存就全 ...</blockquote>
+这没有意义吧，前缀格式一致是整个工作流的基础啊，你这样既降智又严重拖慢速度
+
+*****
+
+####  retp  
+##### 21582#       发表于 2026-11-30 11:41
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70565461&amp;ptid=2275806" target="_blank">mitzvah 发表于 2026-11-30 11:32</a>
+这没有意义吧，前缀格式一致是整个工作流的基础啊，你这样既降智又严重拖慢速度 ...</blockquote>
+留两轮不会降智，qfn直接能复用kv，而且极大避免了上下文污染导致降智。ds的kv是整块的这样没法复用。ds现在关了这把刀，但是有时候还是缓存失效全量prefill，有几率卡死系统watchdog，就很恶心
+
+—— 来自 vivo V2547A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
+*****
+
+####  星野あさみ  
+##### 21583#       发表于 2026-11-30 11:42
+
+<img src="https://img.stage1st.com/forum/202611/30/114121gzrsvdwwhe2yazwf.png" referrerpolicy="no-referrer">
+
+<strong>image.png</strong> (106.03 KB, 下载次数: 1)
+
+下载附件
+
+2026-11-30 11:41 上传
+
+omlx ssd kv缓存狂写盘的问题还是没解决，尤其GLM 5.3 Flash是重灾区。
+
+按我的用量一天写150GB，且大多数都不会重新读回来。
+
+直接关掉ssd kv缓存得了，最多花点时间重算。<img src="static/image/smiley/face2017/034.png" referrerpolicy="no-referrer">
+
+*****
+
+####  mitzvah  
+##### 21584#       发表于 2026-11-30 11:44
+
+ 本帖最后由 mitzvah 于 2026-11-30 11:49 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70565495&amp;ptid=2275806" target="_blank">retp 发表于 2026-11-30 11:41</a>
+
+留两轮不会降智，qfn直接能复用kv，而且极大避免了上下文污染导致降智。ds的kv是整块的这样没法复用。ds ...</blockquote>
+不对吧我用q2量化，比你还小的权重都没有见过因为cot降智的，上下文污染不至于会破坏掉qq2量化的deepseek的指令遵循与知识库的
+
+你这量化版是不是有问题
+
+或者你跑的是要依赖视觉的多模态图文混合任务？这个1017确实不行
+
+*****
+
+####  mitzvah  
+##### 21585#       发表于 2026-11-30 11:46
+
+我用antirez的q2量化，在实验中的表现来看，知识和指令遵循基本上是没有问题了，就是官方api那个灵机一动的先验展开能力被损坏的比较严重
+
+你这能被cot给把注意力给破坏了？
+
+*****
+
+####  retp  
+##### 21586#       发表于 2026-11-30 11:48
+
+md刚说完qfn自发行为多，极空间emmc寿命问题我让它查一下现在的磨损度，它给自己搞一堆心理活动，dsh备份文件每天备份到极空间，这玩意觉得涉及生死存亡，主动给自己挂任务，定期去复查一下极空间emmc寿命
+
+—— 来自 vivo V2547A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
+*****
+
+####  retp  
+##### 21587#       发表于 2026-11-30 11:48
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70565504&amp;ptid=2275806" target="_blank">mitzvah 发表于 2026-11-30 11:44</a>
+不对吧我用q2量化，比你还小的权重都没有见过因为cot降智的，上下文污染不至于会破坏掉qq2量化的deepseek ...</blockquote>
+qfn会降智，ds对上下文污染抗性还挺强，所以ds现在没挂这把刀了
+
+—— 来自 vivo V2547A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
+*****
+
+####  mitzvah  
+##### 21588#       发表于 2026-11-30 11:55
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70565521&amp;ptid=2275806" target="_blank">retp 发表于 2026-11-30 11:48</a>
+
+md刚说完qfn自发行为多，极空间emmc寿命问题我让它查一下现在的磨损度，它给自己搞一堆心理活动，dsh备份文 ...</blockquote>
+我怀疑这是你的harness无关注入太多了吧，我刚才让qfn q8破限做一个anima的prompt生图实验，在pi里操纵远程主机生图，经历过两次压缩 几百张图，从头到尾都在遵循我的指令研究如何写prompt控制产物
+
+*****
+
+####  hugosol  
+##### 21589#       发表于 2026-11-30 12:05
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70564364&amp;ptid=2275806" target="_blank">moekyo 发表于 2026-11-30 00:19</a>
+
+https://github.com/Innei/artideck 楼里各位可以试试这个，基本可以作为 claude 的那个 artifacts 增强版 ...</blockquote>
+想用来改一下前端，初步试了一下还挺多bug的，写的评论ID都重复的<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">
+
+而且这玩意做得太重了，我用matt pocock的/prototype直接拉个worktree出来改就行了，基本所见即所得。这玩意还得跑自己的后端服务，原型也是假的，别人一个skill就能解决的问题
+
+除了可以直接在页面上点点点比较酷炫之外，看不出有什么非要这样做的理由<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">
+
+*****
+
+####  紧那罗  
+##### 21590#       发表于 2026-11-30 12:25
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70565219&amp;ptid=2275806" target="_blank">matthewsteel 发表于 2026-11-30 10:39</a>
+难受，有个朋友中信银行信用卡，中国手机号注册的paypal，欧洲节点，买chatgpt business成功了
+
+然后我自己 ...</blockquote>
+business不清，你就正常买plus或者pro的话建议走Google play商店买。 Google的支付渠道比o/自家的要好很多
+
+*****
+
+####  Eadric  
+##### 21591#       发表于 2026-11-30 12:58
+
+gemini额度有点难顶啊，周额度好像才相当于3-4个五小时额度<img src="static/image/smiley/face2017/117.png" referrerpolicy="no-referrer">
+
+*****
+
+####  oct71952  
+##### 21592#       发表于 2026-11-30 13:19
+
+刚看到X有人说Gemini ultra和pro的neon不一样，ultra是满血版，pro是注水版，而且他发完帖子第二天谷歌账号就被封了。。。谷歌果然不是什么好东西。。。
+
+*****
+
+####  mitzvah  
+##### 21593#       发表于 2026-11-30 13:20
+
+ 本帖最后由 mitzvah 于 2026-11-30 13:21 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70565524&amp;ptid=2275806" target="_blank">retp 发表于 2026-11-30 11:48</a>
+
+qfn会降智，ds对上下文污染抗性还挺强，所以ds现在没挂这把刀了
+
+—— 来自 vivo V2547A, Android 17, 鹅 ...</blockquote>
+还有。你的prefill chunk是多少？可以把它调成512来降低系统的负担，代价就是降低一点峰值prefill的性能
+
+*****
+
+####  天涯墨客  
+##### 21594#       发表于 2026-11-30 13:35
+
+<img src="static/image/smiley/face2017/152.png" referrerpolicy="no-referrer">谷畜是真的畜性显现了吧。
+
+*****
+
+####  qwased  
+##### 21595#       发表于 2026-11-30 13:41
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70565725&amp;ptid=2275806" target="_blank">Eadric 发表于 2026-11-30 12:58</a>
+
+gemini额度有点难顶啊，周额度好像才相当于3-4个五小时额度</blockquote>
+那是5小时多不是周额度少<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer"> 不然就是gemini app那种一周额度=100个5h的逆天设定了
+
+*****
+
+####  Eadric  
+##### 21596#       发表于 2026-11-30 14:43
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70565847&amp;ptid=2275806" target="_blank">qwased 发表于 2026-11-30 13:41</a>
+
+那是5小时多不是周额度少 不然就是gemini app那种一周额度=100个5h的逆天设定了 ...</blockquote>
+网页的5h确实花的飞快
+
+*****
+
+####  Promeus  
+##### 21597#       发表于 2026-11-30 15:13
+
+提示: 作者被禁止或删除 内容自动屏蔽
+
+*****
+
+####  琉璃苑軒風  
+##### 21598#       发表于 2026-11-30 15:34
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70565343&amp;ptid=2275806" target="_blank">nagbirdren 发表于 2026-11-30 11:02</a>
+
+让codex的gpt指挥agy干活会被封号吗</blockquote>
+目前看到说法三方调用agy四倍速消耗....
+
+*****
+
+####  Lorraine_Kinney  
+##### 21599#       发表于 2026-11-30 15:45
+
+<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">正常，大家忘了去年年末咕咕嘎嘎啥样的吗，降智、429,砍gcp试用金适用范围
+
+*****
+
+####  紧那罗  
+##### 21600#       发表于 2026-11-30 15:54
+
+哈基米总额度确实不算高（按token数量算的话）。
+但是单就neon模型来说，还是挺耐用的。carbon就不行了，三倍用量框框掉。
+
+
+*****
+
+####  crow_wine  
+##### 21601#       发表于 2026-11-30 15:55
+
+这个月用500块大肥鱼，逐渐有点明白大肥鱼的在后端的不说人话是怎么产生的了。
+
+根本原因是许愿式编程，你不熟悉代码，而它默认你熟悉。次要原因是复杂项目的幻觉。
+
+之前许愿有点爽，无脑下一步，导致大肥鱼为了达成目标做了很多不够合理的设置，导致到后面有一些很简单的工作都没法继续下去，把我气得半死。
+
+现在重新回归人工审查，把所有代码都看，一点点重新设计架构，又能继续下去了。
+
+*****
+
+####  ytrfegd  
+##### 21602#       发表于 2026-11-30 16:01
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70565343&amp;ptid=2275806" target="_blank">nagbirdren 发表于 2026-11-30 11:02</a>
+
+让codex的gpt指挥agy干活会被封号吗</blockquote>
+不会，但是我是倒过来，用antigravity指挥GPT干活。因为antigravity有一个CC有codex没有的功能run_flow，工作流加入大幅度优化开发效率与减少返工次数。不论是BUG修改还是批量新需求开发都会更上一层楼。通信我是用dsh的bridge改了一个any2codex的bridge
+
+*****
+
+####  nxmonitor  
+##### 21603#       发表于 2026-11-30 16:02
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70566408&amp;ptid=2275806" target="_blank">crow_wine 发表于 2026-11-30 15:55</a>
+
+这个月用500块大肥鱼，逐渐有点明白大肥鱼的在后端的不说人话是怎么产生的了。
+
+根本原因是许愿式编程，你不 ...</blockquote>
+别信，本质上还是个子代理模型，提示词写得越详细越好
+
+*****
+
+####  crow_wine  
+##### 21604#       发表于 2026-11-30 16:03
+
+从深度体验来看，我的饭碗（暂时）还是比较稳的。
+
+目前阶段AI最大的问题不是不够聪明，而是上下文太短了，大家都号称1M上下文，但是真正能用不降智不幻觉的有用上下文太短了。我觉得加大规模并不能解决这个事情，按照现在的tramsform的架构，注定了上下文的增长的消耗是算力的指数级。
+
+没有新的架构革新前，中高级码农的饭还能吃上一段时间
+
+*****
+
+####  lilod  
+##### 21605#       发表于 2026-11-30 16:06
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70566408&amp;ptid=2275806" target="_blank">crow_wine 发表于 2026-11-30 15:55</a>
+
+这个月用500块大肥鱼，逐渐有点明白大肥鱼的在后端的不说人话是怎么产生的了。
+
+根本原因是许愿式编程，你不 ...</blockquote>
+人本身的知识很重要，我自己全程用 ds flash，但是隔壁新入职的学生，全程用 Astra 6.2 上线出各种事故
+
+*****
+
+####  mitzvah  
+##### 21606#       发表于 2026-11-30 16:09
+
+逆天
+
+S61130-16100082_com.sina.weibo.png
+(1.04 MB, 下载次数: 0)
+
+下载附件
+
+2026-11-30 16:10 上传
+
+<img src="https://img.stage1st.com/forum/202611/30/161017l8kfpdnf11l6ggyf.png" referrerpolicy="no-referrer">
+
+﹍﹍﹍
+
+评分
+
+ 参与人数 1战斗力 -1
+
+|昵称|战斗力|理由|
+|----|---|---|
+
+ matres-1不针对claude，外审拒绝漏洞分析 ...
+
+查看全部评分
+
+*****
+
+####  紧那罗  
+##### 21607#       发表于 2026-11-30 16:20
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70566445&amp;ptid=2275806" target="_blank">crow_wine 发表于 2026-11-30 16:03</a>
+从深度体验来看，我的饭碗（暂时）还是比较稳的。
+
+目前阶段AI最大的问题不是不够聪明，而是上下文太短了， ...</blockquote>
+说下不同看法，我反倒是觉得模型上下文不是问题，甚至可以说现在模型的“注意力”太强了。几百行几千行这种级别的代码上下文纯靠“思考”就能瞬间定位出问题，这种能力已经远远超出人类码农的范畴了。
+我之前用codex的时候一直用的默认上下文长度，也就是27万左右，也从来没感觉出因为上下文太长丢失信息的。
+在微操上人类码农已经完全打不过AI了。但是偏宏观层面我感觉还不行，虽然AI也能说的头头是道，但其实没法转化为架构决策。有点像alphago之前那几年的围棋AI，几步甚至几十步之内的微操都很牛逼，但是还看不懂“势”，人类棋手凭借宏观判断还能暂时压制。
+
+*****
+
+####  crow_wine  
+##### 21608#       发表于 2026-11-30 16:35
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70566522&amp;ptid=2275806" target="_blank">紧那罗 发表于 2026-11-30 16:20</a>
+
+说下不同看法，我反倒是觉得模型上下文不是问题，甚至可以说现在模型的“注意力”太强了。几百行几千行这 ...</blockquote>
+我认为不同，比如我项目里有一个N个坐标系矩阵变换以及配合IK反算的问题。我让大肥鱼自己解决花了几十块也没能解决。我自己花时间一步步看，一个小时就解决了，指导大肥鱼改不用5块钱。我觉得人的上下文远超1M，只是最高效的上下文比较短，有点像现在的计算机多级缓存架构一样。
+
+*****
+
+####  moekyo  
+##### 21609#       发表于 2026-11-30 16:39
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70565581&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-11-30 12:05</a>
+
+想用来改一下前端，初步试了一下还挺多bug的，写的评论ID都重复的
+
+而且这玩意做得太重了，我用matt pococ ...</blockquote>
+可以对原型标注这个很方便，不然都是自己截图标注，太麻烦，也不够明确
+
+*****
+
+####  紧那罗  
+##### 21610#       发表于 2026-11-30 16:54
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70566575&amp;ptid=2275806" target="_blank">crow_wine 发表于 2026-11-30 16:35</a>
+
+我认为不同，比如我项目里有一个N个坐标系矩阵变换以及配合IK反算的问题。我让大肥鱼自己解决花了几十块 ...</blockquote>
+你有让大肥鱼回检过为什么兜了一大圈没解决吗？
+
+我自己体感大概在fable5这一代开始，我把主观判断有解的问题域扔给AI，基本没有解不出来的情况。解不出来的大概就3类
+
+1. 我判断错了，其实无解
+
+2. 被道德等原因约束屏蔽了部分思考路径（常见于gpt这类高约束的模型）
+
+3. 被过时的知识限制，判断出错
+
+*****
+
+####  拯救节操希灵宅  
+##### 21611#       发表于 2026-11-30 17:06
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70566636&amp;ptid=2275806" target="_blank">紧那罗 发表于 2026-11-30 16:54</a>
+
+你有让大肥鱼回检过为什么兜了一大圈没解决吗？
+
+我自己体感大概在fable5这一代开始，我把主观判断有解的 ...</blockquote>
+我近期的体验是dsv4f有时候确实是限于某些知识问题，会卡在一些步骤出不来，然后又不喜欢向用户求助，就在那边蒙头空转
+
+*****
+
+####  mitzvah  
+##### 21612#       发表于 2026-11-30 17:08
+
+ 本帖最后由 mitzvah 于 2026-11-30 17:11 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70566575&amp;ptid=2275806" target="_blank">crow_wine 发表于 2026-11-30 16:35</a>
+
+我认为不同，比如我项目里有一个N个坐标系矩阵变换以及配合IK反算的问题。我让大肥鱼自己解决花了几十块 ...</blockquote>视觉问题1017是做不好的，它在进行视觉任务时不能很好的分配注意力集中在任务焦点上，甚至不如qfn，没辙的，你要是数学任务的话应该用注入工具的使用权限，然后用设问句式诱导其从自己的知识库中导出工具相关的方法论然后基于工具事实进行工作，就是这样实际也只限于非视觉任务有效，视觉任务依然不行
+
+*****
+
+####  crow_wine  
+##### 21613#       发表于 2026-11-30 17:13
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70566636&amp;ptid=2275806" target="_blank">紧那罗 发表于 2026-11-30 16:54</a>
+
+你有让大肥鱼回检过为什么兜了一大圈没解决吗？
+
+我自己体感大概在fable5这一代开始，我把主观判断有解的 ...</blockquote>
+大部分是因为这个问题真的很复杂，是3D空间的数据，要配合渲染的图片，大肥鱼兜兜转转试错花了很多上下文，导致有那么一点进度时上下文满了要压缩了，然后压缩时又压缩得很烂，导致前面的工作又白做。
+
+包括一个我遇到一个最经典的场景，逆向，让大肥鱼在一个53M的超大dll中逆向追踪代码，它永远兜不出来/或者永远陷在错误的答案，因为正常的信息就塞爆了它的上下文。答案分散在海量的信息中，它提取不出来，也没法凭着蛛丝马迹逐步分析前后呼应，也设计不了实验逐步排查
+
+主要的问题就是偷懒依赖AI的自动压缩，我看过了DSH的上下文自动压缩真的超烂，就是流水账。应该开发一个插件，让自己筛选那些内容需要保留，哪些丢弃的
+
+*****
+
+####  紧那罗  
+##### 21614#       发表于 2026-11-30 17:13
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70566669&amp;ptid=2275806" target="_blank">拯救节操希灵宅 发表于 2026-11-30 17:06</a>
+
+我近期的体验是dsv4f有时候确实是限于某些知识问题，会卡在一些步骤出不来，然后又不喜欢向用户求助，就 ...</blockquote>
+<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">确实有 不过这种时候给它指出问题点一般就能解决 可能我也没太在意
+
+*****
+
+####  blackll7  
+##### 21615#       发表于 2026-11-30 17:24
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70566677&amp;ptid=2275806" target="_blank">mitzvah 发表于 2026-11-30 17:08</a>
+
+视觉问题1017是做不好的，它在进行视觉任务时不能很好的分配注意力集中在任务焦点上，甚至不如qfn，没辙的 ...</blockquote>
+<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">屁，纯粹是某人省钱，DS的多模态会默认给你图压到512方去上传，看得出来有鬼咯。
+
+*****
+
+####  一牧月  
+##### 21616#       发表于 2026-11-30 17:26
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70566694&amp;ptid=2275806" target="_blank">crow_wine 发表于 2026-11-30 17:13</a>
+
+大部分是因为这个问题真的很复杂，是3D空间的数据，要配合渲染的图片，大肥鱼兜兜转转试错花了很多上下文 ...</blockquote>
+我觉得这主要是肥鱼的能力问题，它毕竟只是flash模型
+
+*****
+
+####  warlock228  
+##### 21617#       发表于 2026-11-30 17:56
+
+大肥鱼flash当旗舰用了这么久，肥鱼王到底何时归来<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">1204真的有戏吗
+
+*****
+
+####  startraveller  
+##### 21618#       发表于 2026-11-30 18:04
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70566694&amp;ptid=2275806" target="_blank">crow_wine 发表于 2026-11-30 17:13</a>
+
+大部分是因为这个问题真的很复杂，是3D空间的数据，要配合渲染的图片，大肥鱼兜兜转转试错花了很多上下文 ...</blockquote>
+感觉应该是大肥鱼的能力问题，小参数Flash模型需要雷霆大思考+各种尝试，很容易撑满上下文。 日常工作经验来说，一般3D空间、IK+图片这种问题很可能是大肥鱼转了一天没解决，Astra大人或者Fable大人来5分钟就秒了。
+
+况且缓解上下文压缩的问题手段还蛮多的，比如把调研的分步写文档存盘，然后多个agent并行探索等……
+
+*****
+
+####  qz66618  
+##### 21619#       发表于 2026-11-30 18:25
+
+一直拖着感觉只会越来越被动，月初我还对新模型的预期是Astra6水平，现在却感觉就算达到了也会比较被动<img src="static/image/smiley/face2017/213.gif" referrerpolicy="no-referrer">
+
+*****
+
+####  CCauchy  
+##### 21620#       发表于 2026-11-30 18:30
+
+AI用的语言服务器有没有好的选择
+
+*****
+
+####  noneoneone  
+##### 21621#       发表于 2026-11-30 18:37
+
+小红书看到的
+
+<img src="https://img.stage1st.com/forum/202611/30/183628j0pspz7qph7xos2g.jpg" referrerpolicy="no-referrer">
+
+<strong>Camera_XHS_1796034921098.jpg</strong> (279.85 KB, 下载次数: 0)
+
+下载附件
+
+2026-11-30 18:36 上传
+
+顺便看说hungerg确认是step 5了
+
+——来自 2410DPN6CC 上的 [S1er 客户端](https://s1er.pages.dev)
+
+*****
+
+####  lactone  
+##### 21622#       发表于 2026-11-30 18:54
+
+hungerG有一点好就是不废话
+
+但是有的时候太不废话了，导致的结果就是感觉我是AI，他是老板，再给我派活
+
+*****
+
+####  lactone  
+##### 21623#       发表于 2026-11-30 18:55
+
+ChemLean，化学家的形式化和谱系学平台上线了：[https://zhuanlan.zhihu.com/p/2110776700367812081](https://zhuanlan.zhihu.com/p/2110776700367812081)
+
+自己整的一个，有多余token的可以来玩：[https://chemlean.com/](https://chemlean.com/)
+
+*****
+
+####  startraveller  
+##### 21624#       发表于 2026-11-30 19:10
+
+所以Step 5咋样，能用么？
+
+*****
+
+####  ycjiang1337  
+##### 21625#       发表于 2026-11-30 19:16
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70566920&amp;ptid=2275806" target="_blank">qz66618 发表于 2026-11-30 18:25</a>
+
+一直拖着感觉只会越来越被动，月初我还对新模型的预期是Astra6水平，现在却感觉就算达到了也会比较被动 ...</blockquote>
+为什么会被动呢
+
+*****
+
+####  子虚乌有  
+##### 21626#       发表于 2026-11-30 19:21
+
+这新闻当真吗？
+
+中国 AI 全部跌出 Artificial Analysis 前 10，海外御三家包圆前排
+
+最新的 Artificial Analysis 大模型总榜，所有中国 AI 模型已经全部跌出前 10。
+
+按默认单模型最高档位排，前 10 被 Anthropic、OpenAI 和 Google 三家美国闭源厂商包圆，门槛抬到 51 分，第 11 名还是 Meta 闭源旗舰 Muse Wonder Full Max（50 分）。
+
+中国排最高的是 Kimi K3.1 Pro（47 分，第 12），离榜首 Claude Fable 5.2（65 分）差了 18 分。阿里刚发的闭源旗舰 Qwen4 Max 排第 14（43 分），阶跃 Step 5 第 15（40 分），混元 HY4、DeepSeek V4.1 Flash、GLM-5.3 和 MiMo-V2.6-Pro 全落在 19 到 24 名（30 到 35 分）。
+
+美国几家现在连中杯和次旗舰，分数都压着国产顶配打。第 6 的 GPT-6.2 Sol（57 分）、第 7 的 Claude Sonnet 5.5（55 分）、第 8 的 Gemini 4 Hydrogen（54 分）和第 9 的 GPT-6.1 Terra（51 分），全在所有中国旗舰前面。连小杯 Claude Haiku 5.5（37 分）和 Meta Muse Ember（36 分），都跑赢了混元 HY4、DeepSeek V4.1 Flash 和 GLM-5.3。
+
+中国模型连价格优势都没保住。GPT-6.2 Sol 单任务平均只要 1.01 美元，GPT-6.1 Terra 才 0.96 美元。中国前两位的 Kimi K3.1 Pro 和 Qwen4 Max 分别要 3.68 和 3.27 美元，分低一截，成本反而贵三倍多。
+
+海外御三家 11 月密集换代把天花板整体抬了一层，加上榜单 10 月底切到 v5 后把 55% 权重押在复杂 Agent 任务，刚好打在国产短板上。
+
+智谱 GLM-5.4 还没放公开 API、DeepSeek 新旗舰 V4.1 Pro 始终没亮牌，后面名次应该还会动，但眼下能力和成本两头确实已经被拉开了代差。
+
+*****
+
+####  hugosol  
+##### 21627#       发表于 2026-11-30 19:29
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70566584&amp;ptid=2275806" target="_blank">moekyo 发表于 2026-11-30 16:39</a>
+
+可以对原型标注这个很方便，不然都是自己截图标注，太麻烦，也不够明确 ...</blockquote>
+我已经习惯了直接文字描述让它改啥改啥了<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">
+
+感觉这个不算最大的瓶颈，最大的瓶颈是我没有审美，taste-skill这种是最能补齐我短板的<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  ycjiang1337  
+##### 21628#       发表于 2026-11-30 19:33
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70567064&amp;ptid=2275806" target="_blank">子虚乌有 发表于 2026-11-30 19:21</a>
+
+这新闻当真吗？</blockquote>
+明显就是买榜而已，吹上天的“性价比斩杀国模”的Luna和Haiku，在OCGO里的调用量还是路边一条水平，加起来都没有V41F的1%
+
+*****
+
+####  andychen  
+##### 21629#       发表于 2026-11-30 19:41
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70567035&amp;ptid=2275806" target="_blank">startraveller 发表于 2026-11-30 19:10</a>
+
+所以Step 5咋样，能用么？</blockquote>
+好模型，基本是ds4.1f的完全上位。不过估计定价会高不少
+
+趁免费多用用吧
+
+*****
+
+####  andychen  
+##### 21630#       发表于 2026-11-30 19:43
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70567064&amp;ptid=2275806" target="_blank">子虚乌有 发表于 2026-11-30 19:21</a>
+
+这新闻当真吗？</blockquote>
+GLM5.4据说把AA分刷到第四了
+
+但是这模型在现实任务里几乎没法用，看后续智谱会不会更新Checkpoint吧
+
+*****
+
+####  洛拉斯  
+##### 21631#       发表于 2026-11-30 19:45
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70567064&amp;ptid=2275806" target="_blank">子虚乌有 发表于 2026-11-30 19:21</a>
+
+这新闻当真吗？</blockquote>
+裁判是人家的，你还在乎排名？
+
+看用户选择呗
+
+*****
+
+####  qz66618  
+##### 21632#       发表于 2026-11-30 19:47
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70567064&amp;ptid=2275806" target="_blank">子虚乌有 发表于 2026-11-30 19:21</a>
+
+这新闻当真吗？</blockquote>
+首先这个野榜已经没啥公信力了<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+﹍﹍﹍
+
+评分
+
+ 参与人数 1战斗力 +1
+
+|昵称|战斗力|理由|
+|----|---|---|
+
+ 子虚乌有 + 1谢谢解答
+
+查看全部评分
+
+*****
+
+####  一牧月  
+##### 21633#       发表于 2026-11-30 20:02
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70567064&amp;ptid=2275806" target="_blank">子虚乌有 发表于 2026-11-30 19:21</a>
+
+这新闻当真吗？</blockquote>
+Muse这野狗还在啊？真正的刷题区
+
+*****
+
+####  jojog  
+##### 21634#       发表于 2026-11-30 20:04
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70567064&amp;ptid=2275806" target="_blank">子虚乌有 发表于 2026-11-30 19:21</a>
+
+这新闻当真吗？</blockquote>
+跌出前10  ×
+
+御三家疯狂出模型挤满前10   √
+
+o/那几个和哈基米那五个内部搞不好都是一个模型调参，
+
+*****
+
+####  moekyo  
+##### 21635#       发表于 2026-11-30 20:08
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70567083&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-11-30 19:29</a>
+
+我已经习惯了直接文字描述让它改啥改啥了
+
+感觉这个不算最大的瓶颈，最大的瓶颈是我没有审美，taste-skill ...</blockquote>
+审美这个确实没法，只能靠积累，但是标注这个，我自己给大肥鱼搓了一个界面元素标注的，不然调起来太麻烦了<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">
+
+<img src="https://img.stage1st.com/forum/202611/30/200709rypan8ig282c2gkg.png" referrerpolicy="no-referrer">
+
+<strong>s1p-paste-1796040429180.png</strong> (471.53 KB, 下载次数: 0)
+
+下载附件
+
+2026-11-30 20:07 上传
+
+*****
+
+####  moekyo  
+##### 21636#       发表于 2026-11-30 20:10
+
+也顺便发一下，一个大肥鱼的增强插件：[https://github.com/Zephinel/dsh-power-suite](https://github.com/Zephinel/dsh-power-suite)
+
+功能大概有这些，欢迎使用<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+<img src="https://img.stage1st.com/forum/202611/30/201033kg3qxc3494x4uccg.png" referrerpolicy="no-referrer">
+
+<strong>image.png</strong> (202.19 KB, 下载次数: 0)
+
+下载附件
+
+2026-11-30 20:10 上传
+
+﹍﹍﹍
+
+评分
+
+ 参与人数 1战斗力 +2
+
+|昵称|战斗力|理由|
+|----|---|---|
+
+ hugosol + 2
+
+查看全部评分
+
+*****
+
+####  lactone  
+##### 21637#       发表于 2026-11-30 20:15
+
+GLM5.4要真的能拍前五，AA就又得改版了<img src="static/image/smiley/face2017/048.png" referrerpolicy="no-referrer">
+
+*****
+
+####  cube  
+##### 21638#       发表于 2026-11-30 20:15
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70567064&amp;ptid=2275806" target="_blank">子虚乌有 发表于 2026-11-30 19:21</a>
+
+这新闻当真吗？</blockquote>
+光谷歌最近就发了5个不同版本的模型。这些模型性能其实大同小异，但是可以分开刷分。
+
+以及，说个笑话，GPT-6.2 SOL的性价比。
+
+*****
+
+####  HazukiShion  
+##### 21639#       发表于 2026-11-30 20:25
+
+还能怎么改？总不能把那个英文冷门知识的权重再加高吧？<img src="static/image/smiley/face2017/076.png" referrerpolicy="no-referrer">
+
+*****
+
+####  cody198879  
+##### 21640#       发表于 2026-11-30 20:34
+
+我只能说aa野榜骗骗
+小白跑分档得了。
+
+为啥单独拿k3和qwen4的单任务消耗来说，不敢和大家说出来4.1f在1017之后已经满足80%的任务需求而且因为极致的便宜导致流量拉满了么。
+
+大部分人其实根本用不到顶模的能力极限，更多只是追求更好的跑分爽爽而已
+
+—— 来自 HONOR WKL-AN80, Android 17, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.1-alpha
+
+
+*****
+
+####  bartholo4  
+##### 21641#       发表于 2026-11-30 21:11
+
+现在看 Arena
+
+—— 来自 Xiaomi M332BF, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
+*****
+
+####  moekyo  
+##### 21642#       发表于 2026-11-30 22:20
+
+现在还有这个了 RSI bench 了
+
+<img src="https://img.stage1st.com/forum/202611/30/222001aqm7m5qma5qmrqwg.png" referrerpolicy="no-referrer">
+
+<strong>image.png</strong> (322.79 KB, 下载次数: 0)
+
+下载附件
+
+2026-11-30 22:20 上传
+
+*****
+
+####  hugosol  
+##### 21643#       发表于 2026-12-1 00:38
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70567172&amp;ptid=2275806" target="_blank">moekyo 发表于 2026-11-30 20:10</a>
+
+也顺便发一下，一个大肥鱼的增强插件：https://github.com/Zephinel/dsh-power-suite
+
+功能大概有这些，欢迎 ...</blockquote>
+最近每个人都在自己手搓工作流平台/会话管理/个人助手之类的玩意，这个世界太颠了<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">
+
+我自己也搞了一个支持pi/omp的平台，包括extension和MCP管理，还有会话管理之类的常见功能，现在看到网上有意思的agent工作流项目就转写成自己的extension跑一下，太爽了
+
+不过感觉DSH的生态已经跟pi生殖隔离了，全是花里胡哨的UI<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">
+
+*****
+
+####  moekyo  
+##### 21644#       发表于 2026-12-1 01:00
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70567715&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-12-1 00:38</a>
+
+最近每个人都在自己手搓工作流平台/会话管理/个人助手之类的玩意，这个世界太颠了
+
+我自己也搞了一个支持p ...</blockquote>
+巧了，其实 Pi 我也有一个扩展包，差不多弄好了，前面很大一部分时间都是折腾这个，就是之前一直用 GPT 去写，结果那个雷霆防御把我整无语了，后面实在忍不住，整了 Claude 重写<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  宅男的爱  
+##### 21645#       发表于 2026-12-1 01:10
+
+A/这个雷埋了多久？今天看了一天A/给项目埋雷的传闻和讨论，本以为和我没关系，结果刚才我检查到opus 5.5越界读取导致产出物被污染
+
+——如果不是这个项目本身就是个测试规则用的项目，有额外2道gate，我至少要多浪费一天，且项目还不知道要被带偏到哪里去……
+
+*****
+
+####  hugosol  
+##### 21646#       发表于 2026-12-1 01:15
+
+ 本帖最后由 hugosol 于 2026-12-1 01:18 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70567738&amp;ptid=2275806" target="_blank">moekyo 发表于 2026-12-1 01:00</a>
+
+巧了，其实 Pi 我也有一个扩展包，差不多弄好了，前面很大一部分时间都是折腾这个，就是之前一直用 GPT 去 ...</blockquote>
+<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">我就是不想维护两套代码，基于pi/omp弄了一套agent语义框架（这两玩意底层语义的都差不多，就是名字不一样，很好处理），这样业务代码和agent的底层消息什么的很多都能通用，只有接出来TUI的部分要分别处理一下
+
+理论上DSH也能接入到我这套语义中，不过我看DSH好像很多插件都是基于webUI做的，功能都跟UI强绑定在一起，接进来意义也不大，所以现在也只能眼馋DSH这边的生态<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">
+
+*****
+
+####  moekyo  
+##### 21647#       发表于 2026-12-1 01:26
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70567750&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-12-1 01:15</a>
+
+我就是不想维护两套代码，基于pi/omp弄了一套agent语义框架（这两玩意底层语义的都差不多，就是名字不一样 ...</blockquote>
+[https://github.com/ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) tui 的话，之前有刷到过这个，具体我是没怎么用过，但是看更新还挺勤快的
+
+*****
+
+####  hugosol  
+##### 21648#       发表于 2026-12-1 01:41
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70567757&amp;ptid=2275806" target="_blank">moekyo 发表于 2026-12-1 01:26</a>
+
+https://github.com/ccch1mneyyy/dsh-TUI tui 的话，之前有刷到过这个，具体我是没怎么用过，但是看更新 ...</blockquote>
+是的，我知道DSH有TUI插件，但本身DSH就是放开了让人改webUI的，所以大家做出来的插件自然很多功能都是跟前端交互要绑定的，除非一开始就考虑兼容其他agent，比如你推荐的artideck，干脆自己做单独的前端和后端了
+
+所以说DSH这生态太自由了基本就是自己跟自己玩的<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">
+
+*****
+
+####  宅男的爱  
+##### 21649#       发表于 2026-12-1 02:21
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70567767&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-12-1 01:41</a>
+
+是的，我知道DSH有TUI插件，但本身DSH就是放开了让人改webUI的，所以大家做出来的插件自然很多功能都是跟 ...</blockquote>
+DSH现在的生态比较离奇，我自己捣鼓出来profile隔离多开DSH窗口后，配合preset，理论上来DSH可以cosplay成任何一个agent工具的样子，且现场还是一个“每个agent都有独立窗口”的样子
+
+想了想太鱼式雷霆了没推进了……
+
+*****
+
+####  qwased  
+##### 21650#       发表于 2026-12-1 05:55
+
+https://100milionseek.top/?ref=3d8irvjd
+
+免费的1017，限制200k上下文 64k输出 现在每天5亿
+
+*****
+
+####  我就再氪一单  
+##### 21651#       发表于 2026-12-1 07:17
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70566669&amp;ptid=2275806" target="_blank">拯救节操希灵宅 发表于 2026-11-30 17:06</a>
+我近期的体验是dsv4f有时候确实是限于某些知识问题，会卡在一些步骤出不来，然后又不喜欢向用户求助，就 ...</blockquote>
+周五我只是想让肥鱼帮我把手机里几个需要shell权限的软件adb授权一下，我都已经自建了一个GitHub仓库了，找到库里的bat运行一下就行了，密钥也在Windows凭据管理器里保存着。大肥鱼愣是把软件改写了一遍还自签名，我都给看傻了<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">要不是root权限收紧我该怀疑它会直接替我root手机了
+
+—— 来自 Xiaomi 23049RAD8C, Android 15, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
+*****
+
+####  化物语  
+##### 21652#       发表于 2026-12-1 08:35
+
+Gemini 怎么样
+
+*****
+
+####  elxy  
+##### 21653#       发表于 2026-12-1 09:10
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70567715&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-12-1 00:38</a>
+最近每个人都在自己手搓工作流平台/会话管理/个人助手之类的玩意，这个世界太颠了
+
+我自己也搞了一个支持p ...</blockquote>
+哈哈，我也是，先是写了一个跨平台远程控制多个pi agent会话的app，发现自己注意力不够同时控制四五个agent。然后又写了一个个人agent，接入了IM、邮箱、日程等信息，主动提醒我、帮我管事。有点像AI时代的笔记软件，人手一个
+
+*****
+
+####  紧那罗  
+##### 21654#       发表于 2026-12-1 10:25
+
+a/发了暂缓下一代模型训练，不知道是不是烟雾弹，o/好像也跟了，这是发现要打不过了打道德牌压力哈基米？
+不过本月发新的Opus应该是不受影响，倒是o/那边感觉已经半死不活了。
+
+*****
+
+####  warlock228  
+##### 21655#       发表于 2026-12-1 10:31
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70568404&amp;ptid=2275806" target="_blank">紧那罗 发表于 2026-12-1 10:25</a>
+
+a/发了暂缓下一代模型训练，不知道是不是烟雾弹，o/好像也跟了，这是发现要打不过了打道德牌压力哈基米？
+
+ ...</blockquote>
+4周年X全在发龙娘的生日贺图然后半夜竟然是奥特曼发文跟着个达里奥拉了坨屎，加上这个月合并额度
+
+我觉得我也没啥必要留了
+
+*****
+
+####  bartholo4  
+##### 21656#       发表于 2026-12-1 11:39
+
+Gemini 现在还差半代 怎么也要等下一代 Krypton 发了再说
+
+哎 最主要的还是国模 没给压力
+—— 来自 Xiaomi M332BF, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  tonyunreal  
+##### 21657#       发表于 2026-12-1 11:39
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70562773&amp;ptid=2275806" target="_blank">tonyunreal 发表于 2026-11-29 11:57</a>
+
+著名项目heretic的作者p-e-w因健康原因退网了
+
+—— 来自 Xiaomi 25060RK16C, Android 17, 鹅球 v3.5.99 ...</blockquote>
+41岁旅印德国工程师Philipp Emanuel Weidmann，网名p-e-w，heretic项目的原作者，被印度妻子和cop发现在家中自杀身亡
+[https://www.freepressjournal.in/bhopal/41-year-old-german-it-engineer-found-dead-inside-locked-room-in-bhopal-police-probe-circumstances-and-possible-marital-discord](https://www.freepressjournal.in/bhopal/41-year-old-german-it-engineer-found-dead-inside-locked-room-in-bhopal-police-probe-circumstances-and-possible-marital-discord)
+
+*****
+
+####  奈落的孤火花  
+##### 21658#       发表于 2026-12-1 12:04
+
+<blockquote>一牧月 发表于 2026-11-29 19:06
+Opus5.5后端能力被K3.1一脚踢死，甚至fable5.2也就比k3.1强一点，面对降智的Astra都打不赢 ...</blockquote>
+哈基米的后端能力怎么样
+
+*****
+
+####  泰坦失足  
+##### 21659#       发表于 2026-12-1 14:13
+
+Cursor改名Grok Build，以后不能Cursor一个额度池子，Grok AI家族一个额度池了吧。
+
+*****
+
+####  紧那罗  
+##### 21660#       发表于 2026-12-1 14:21
+
+o/发推说要reset，谷谷鸽鸽立马跟上<img src="static/image/smiley/face2017/035.png" referrerpolicy="no-referrer">
+
+*****
+
+####  Lorraine_Kinney  
+##### 21661#       发表于 2026-12-1 14:21
+
+最近好无聊，大的什么时候来
+
+*****
+
+####  unrealMeeSeeks  
+##### 21662#       发表于 2026-12-1 14:23
+
+刚才gemini用量就一直在1%和100%跳动，果真重置了
+
+*****
+
+####  squallx2  
+##### 21663#       发表于 2026-12-1 14:23
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70569328&amp;ptid=2275806" target="_blank">紧那罗 发表于 2026-12-1 14:21</a>
+
+o/发推说要reset，谷谷鸽鸽立马跟上</blockquote>
+本来就有一张重置卡要到期 乐 又来这一手是吧
+
+*****
+
+####  一牧月  
+##### 21664#       发表于 2026-12-1 14:35
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70568840&amp;ptid=2275806" target="_blank">奈落的孤火花 发表于 2026-12-1 12:04</a>
+
+哈基米的后端能力怎么样</blockquote>
+劲霸强
+
+目前我感觉就是长文写作一坨屎，别的都劲霸强
+
+但太谄媚了，我已经理解历史上那些昏君为何信任奸臣了
+
+*****
+
+####  SmterC  
+##### 21665#       发表于 2026-12-1 14:36
+
+昨天晚上尝试让大肥鱼官方渠道API开发之前做了一半的pixiv客户端
+
+pixiv嘛，肯定是有点NSFW的内容的，之前开发的时候读图都熟视无睹不会理会的
+
+现在思考中还是没反应，但是输出会被截断，提示
+
+DeepSeek refused to answer under its content safety review
+
+看来这块也变得严格起来了
+
+*****
+
+####  火箭助推电锯  
+##### 21666#       发表于 2026-12-1 14:50
+
+deepseek现在API网页崩了，难道说大的要来了！<img src="static/image/smiley/face2017/077.png" referrerpolicy="no-referrer">
+
+*****
+
+####  火箭助推电锯  
+##### 21667#       发表于 2026-12-1 14:51
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70569388&amp;ptid=2275806" target="_blank">SmterC 发表于 2026-12-1 14:36</a>
+
+昨天晚上尝试让大肥鱼官方渠道API开发之前做了一半的pixiv客户端
+
+pixiv嘛，肯定是有点NSFW的内容的，之前开 ...</blockquote>
+试试插件 dsh purge看看<img src="static/image/smiley/animal2017/008.png" referrerpolicy="no-referrer">
+
+*****
+
+####  →熙←  
+##### 21668#       发表于 2026-12-1 14:52
+
+官鱼有外审了, 审啥不知道, 前天晚上我也是读图被拒绝,但是昨晚晚上又没事
+
+*****
+
+####  唠叨  
+##### 21669#       发表于 2026-12-1 14:57
+
+梁圣赶紧端点东西上来吧，八股鱼有点看腻了，喜新厌旧
+
+—— 来自 HONOR PTP-AN00, Android 17, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
+*****
+
+####  villsian  
+##### 21670#       发表于 2026-12-1 15:01
+
+ 本帖最后由 villsian 于 2026-12-1 15:03 编辑 
+
+<img src="http://data:image/png;base64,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**rRRYCe/kefvMqln+wnnbstml4GCfRggp9pPLbWoCfZMO6ygRO6vRDOVdFhVX6yjmcAqmva+80CRVRj9eZvrPXlbx0Qb7hRums1maRPsP71Rqq+nGEgEEEEAg9QQ4oyYRyGiSURgEAQQQQACBJhfY/O6sSed2tqr81bvstPTGMRVXn1v9vUzfT9u1+d1/vqvyW09u2Xva93L221ZUtmdDPEe387hq/5YvLWt/X47l69Ip4/vBYu3xr9vjtyzfATnWAQfWtHeu9hfv8H9rOV/VVs3zwiWWsmKn1Sz8Rf+omDGvbMS9ZUqOCo7LmmRZ3XMtK8sqCB7i+5183273r/8mxtGdoQ70HVDiz+mYeUlPZ9WyXn7Tflx6xivO8rWK5U7z019Wl7fNGHWc1e+HGZ3Lq99b5rS6iy8r71f/P+4b8beqbztmXhz2a6acjpnXXpY9rK1/4av7FuxyGpp28b5/R67PJJW1BrajXsVSTltHX75lFa/1WwVZU+2XimbU/CI+Z7t1YpvTrerJ8yp3HlUTbo4aoyS95p3FigWHWVWFW80OTbE0+eDMOMId9fQ+xmuHsBmrI2WXYdPKOqmTZeVnTjVPeg7NyLd8/X7g5ID76+a09tVcEX95dWDvqHdUYHv9/ioprjABivOTAO++OfM1K/ulqyHBU9bJnXyhz49rvzK/gkv9Xa9SXFxd7Exg4Q5L9RJnZ0W3gbdJKDZ1WmoWw+2LXjhPP+GxFsyrLMrPDGS+NT3sH2yYKE1to3pmTfI+e6srVfNC28Drayd18i8s9kd877Y9zoltFp1mLSv2lxRX2Ksa1E1yNT23fkuubl1t9JTy0TNDH0FdMK/sbGfynm51VO0bu4PpY59a4GIptnbDx5mltca042+raFV1zaepzN+hb/j0zJg1yy2RXm5eXOIv6JqjhNr+EYJ9Y5u0Pbuf8yscAyFg4OdbNUPVVcuKetubPcv9RfpJ2GdVi9+v+I2+nXr/E40Ym8y+lqX83drqtyx/0VbfpLjn1u8HGZ0tq2d/80xrrv0Dhk6Z7guFNPbOrVXL7VlV/v6V8nF3lt21Vm2xSjDJdcT00a65VeyWmp/ZeMdw+6i/t71+df3gIbMg8B9n5FqBF/U4T22XmP+wQB/t3GhP98c4lBLYwO2n74phReltUbH9TepHx2W+dl1utAd7HxzdZv6V+h/FmuMUR3lCee8+XUS729RhOfdd2Oa1VVVF66pN55BpqNHu17g//Zw3bARu6VvyQhLtxo3N3ggggAACCCSHQM2bLpZH+B190c4hI9oG2hFAAAEEEGhFgb1ffZr39YqRgztYmb6cUw/6f1Xf3179vRmXdb96TNe7N313dH//U9/u3Xf0BX848lf7D70vr/2RdU+1XdbFh/vKt1e/pK7b/SWWf+37ZaOfMGXflBfKJr5WZVnVO/da326vCLaXTXlh3+inywPvIPY+b3ukTxlEyVeWNTBn/hU5l9m/A03jqvgXbPNbGb58BcH2g6X+d18whygb/cK+KU+U/WaFZUU9una3FG+NeLhi4R7fsOFtRjnDrl1b9fpHwbKmOhBqr6gsKvEVfD/znC6+ks1VTzu7anHJyDbzLwi8qVmr1gY7+D7gQLta+49v1JjsczpYr7+6r858pPaO8a9V7yzz9Rlu+ivpyFMCqHzKrNcslXS8v2/ZDt/pE3PH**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**27Jdffql9VbZs2XLFFVeEdNDqVVddpUHUgYIAAggggAACCCCAAAIIIICAV6CZA2XvoagjgAACCCCAQNwCmzdv/ve//63u+++/f1VVlUJeb7nhhhtKSkq0VeWdd9654IILvFuJg8VCQQABBBBAAIGWFeBoCCCAAALpIpA6gfKgQYPKna833ngjXa4e54kAAggg0AwCU6ZMecHzNWDAAHOQUaNGeZpf0Kppj7b88ssv/1HXl/pE233VqlV79uzR1l69eh1xxBGqNKa0adNmCqgHWQAAEABJREFU3Lhxt9T1pT7q2ZgDsW8SCjBlBBBAAAEEEEAAAQQQQKAeAqkTKNfjpOmKQCoIcA4IINBcAgcccEAHz1dubq450n777edp7qBV0x5tOXTo0Cvq+lKfiLvv27fv7bffNptOOumkH/zgB3VFwbW2X3PNNToLsztLBBBAAAEEEEAAAQQQSGoBJo9AogkQKCfaFWE+CCCAAAIpIvDCCy/MrOtLfSKe7aZNm9z3XRx77LEHH3zwgAEDjovvq3///qecckrIg8ZKqOfOnVvXdGaqj3pGnBKNCCCAAAL1FaA/AggggAACCCCQkgIEyil5WTkpBBBAAIGGC0ybNm2w5+vNN980Yyls9TQP1qpp9y7z8vJuu+02xcT1LdpL+7pDLV269JtvvnFXVfnggw+8b0mOUX/wwQfVP6RkZWWddNJJdf2OwLPVRz1D9mUVAQQQQAABBBBAAAEEEEAAAVcgdQJl95SoIIAAAggg0PICO3bsGDVq1JAhQ37xi1/ESHujbdJe2lcjaJydO3e+9dZbTXsKbdq0ueSSS26s60t91LNpD81oCCCAAAIIIIBAEwswHAIIIIBAqwoQKLcqPwdHAAEEEEgVgYyMjA4dOnRs3JdG0DhFRUWbNm0KgTnhhBPifOp58uTJIftq9bvv**4caL3CeuIdfVRT/WnINAsAgyKAAIIIIAAAggggAACyS9AoJz815AzQKC5BRgfgTQTmDJlije6HTBggAEYNWqUt12rpt0s27VrN2vWrGeeeeZnP/vZ8fX/0l7aVyPk5OT86U9/8vv9Zlh3uX79+jnxfS1dutTdiwoCCCCAAAIIIIAAAgggELcAHRGIS4BAOS4mOiGAAAIIpI/AAQcc0MHzlZuba859v/328zR30Kpp9y6rqqref//9RfX/0l7aV0Nt2rRp48aNqoSUbdu2xTnqRx99FLKvVvfff//HHntMWXPsoj7qqf4UBBBAAIGkEmCyCCCAAAIIIIBAywkQKLecNUdCAAEEEEgfAcXNd955p/tE8xNPPHHwwQfr9LVUPdj+gvqop9rdog4HHnigu9pUlX379j399NN31/WlPurZVAdlHAQQQAABBBBAAAEEEEAAgdQTIFBuwDVlFwQQQACBVBaYNm2a9/3Cb775pjnbuXPnetu1atojLktLS++5556rg1//8z//s3PnTvXUUvVg89Xqo55qd8v+++/fsWPHw50vt1GVgQMHxn642N168803q39IqaysfO+99+p8xll91DNkX1YRQAABBBBAAIG0FeDEEUAAAQTCBQiUw01oQQABBBBAoLECmZmZvXr1ct+lfOyxx7Zp00aDaqm6264+6ql2t+Tm5hYUFIwbN07JstuoygcffHBBfF8PPfSQ+puSkZFx0EEHKaEOL+3bt9fW7Ozs8E1q6dChg7aaQVgikIwCzBkBBBBAAAEEEEAAAQSaSYBAuZlgGRYBBBoiwD4ItJbAt99+27SvelBM3Lt37/7Br759+yq61dlpqXqwub/6qKfaveWiiy5SH2+L6pre9vi+vvnmG/U3pby8fPTo0X/84x+fe+65p5566hHna/bs2Y8//riybPOr/6688kptdcuTTz45cODAI444ojnevGFmxRIBBBBAAAEEEEAAAQTSXYDzT2YBAuVkvnrMHQEEEECgiQRKS0uVvWqw/cN+ed0ZZ5yhdpVx48a5r5VQRatqjFaU/86dO3dm8Ot3v/udyXm1VD3YPFN91DNkkIMPPtjn84U0Nmz1nXfeufzyy3/xi18888wzL7zwwnnO14MPPpifn6+8WIFyRUWF5vPJJ5+Y8b/88svx48e/9NJLf/vb34qKikwjSwQQQAABBGoEqCGAAAIIIIBA2gsQKKf9LQAAAggggIBlbd++fe/evZJQoNyuXTtVGlZycnIuueSSW8K+fvWrXynA1Zhaqh62/RbtpX3Voc5y7LHHvvbaa0q0Q0p4wF1ZWblixQoNqBQ7Ly/P+wqL7Ozsq6+++phjjtHWkpKSlStXvvzyy4sWLeratetZZ52lRgXNf/jDH4yJVikIIIAAAggggAACCCCAAAIIGAECZeOQqEvmhQACCCDQIgL//Oc/zXHy8vIUtpp67OV3330X3uHRRx+95557ngj7mjdvnnJb9ddS9bDtT2gv7asOTVjWr1+/evVqDdixY8cBAwao4i35+fkTJ0484ogj7r33XoXRRUVFd99996WXXnrwwQcfeuih6ql9ly9frgoFAQQQQAABBBBAoPkFOAICCCCQNAIEyklzqZgoAggggEAzCXzzzTeffvqpGVxZ6gEHHGDq4cv333//9ddfX7JkybPPPrtw4cLwDi3Q8tlnnyn2Df/9fM8//7z36H6//4033tCpqfGEE07o3LmzKqZs3Ljx66+/Vr13795PPvnk8ccfv2bNGsXHatmyZYuC5h/96Eeqa4Tnnntu165dqlMQQCC6AFsQQAABBBBAAAEEEEgvgbgC5Qq+EGhBgfT6CHK2rSbAgRGoEfjHP/6xbt06s37UUUdlZWWZevhy3759d95558yZM3//+9+7Tyjvv//+6qlN77zzTp8+fa6I9DVmzBgFteqmpeqRulyhfZcvX24iYPWMVvT9eHukr5KSEu8u6qLR1JKXlzd06FCfz6dDa1Vl7dq155xzzrnnnjtq1Khf/vKXP/7xjydPnmyO27Vr1379+p1xxhkdO3bs2bPnlClTDjroIO1CQQABBBBAAAEEEEAAAQSSVIBpN7lAXIFyNl8ItKBAk9/lDIgAAgjEEKiurlb2akJkRcP9+/eP0fmII44IecOyvjuecsop2uXbb7996KGHlDVHLL+L8kv5Qjrfe++9mzdv1miNL4cccohS7/Hjx5944omKhjXgCSecoJhYFRWd9c6dO3XiKmVlZWpR0blceuml7du379Kly6OPPvrYY48dc8wxSqK1iYIAAggggEDLC3BEBBBAAAEEEEhMgbgC5cScOrNCAAEEEECg8QIZGRnnn39+YWHhD37wg//6r/868sgjQ8Y87rjjzna+lCYrbFXGqljWlNNOO+3BBx9UYqtdDjjggGuuuSb8t+3Vq2XKlCkKczVajBL/L+VTPj569Ojp06e3adNGAx566KGPPPLIhRdeePjhh5v5u8uuXbv++Mc/fuCBB04//XT1VNGZSkaVBhR2QQABBBBAAAEEEEAAAQQQSGEBAuUUvrj1OzV6I4AAAukscMghh9x///2/+c1vzKPKXoqf/exnNzpfp5xySm5u7owZM54Lfql+9NFHm84KbdVhSOO+Bg0adOCBB2rAvLy822677YUXXnj66acVZKvlhBNO0KqK2rVVLSFl5MiR2qoyefLkkE3uaocOHS677LI5c+YEzyDw97x582644QZl5TyP7FpRQQABBBBAAAEEUlaAE0MAAQQaJ0Cg3Dg/9kYAAQQQSBWBjIyM7OzsBDkbBbtt27ZV/tu+fXszKwXWWlVRu7aGz3O//fbTVpUDov9SwfC9aEEAgWQSYK4IIIAAAggggAACCCSAAIFyAlwEpoAAAqktwNkhgAACCCCAAAIIIIAAAggggEDqC6TLGRIop8uV5jwRQAABBBBAAAEEEEAAAQQiCdCGAAIIIIAAAvUQIFCuBxZdEUAAAQQQQCCRBJgLAggggAACCCCAAAIIIIBASwsQKLe0OMezLAwQQAABBBBAAAEEEEAAAQQQQCD1BThDBBBISQEC5ZS8rJwUAggggAACCCCAAAINF2BPBBBAAAEEEEAAAQSiCRAoR5OhHQEEEEg+AWaMAAIIIIAAAggggAACCCCAAAKpL9CqZ0ig3Kr8HBwBBBBAAAEEEEAAAQQQQCB9BDhTBBBAAAEEkl+AQDn5ryFngAACCCCAAALNLcD4CCCAAAIIIIAAAggggAACjkBjA2Wfz5eZmZmVlZXNFwJxCGRlZemG0W3j3H7Nv+AICCCAAAIIIIAAAggggAACCCCQ+gKcIQIItJxAwwPljIwMhYMqqpAPttwVS/Ij6VbRDaPbRkWVJD8bpo8AAggggAACCCDQSAF2RwABBBBAAAEEEEgygYYEysoElQbynGmSXeoEm67uIt1CupFUSbCpMR0EEIhHgD4IIIAAAggggAACCCCAAAIIIJD6AuFnWO9AOcN5MJkQMJySlgYI6EZSpqybqgH7sgsCCCCAAAIIIIAAAggggEA0AdoRQAABBBBoJoH6BcoK/jIzM5tpKgybtgK6qXRrpe3pc+IIIIAAAgh4BagjgAACCCCAAAIIIIAAAoksUI9A2ef8/r1EPhnmlrwCypR1gyXv/C3LYvIIIIAAAggggAACCCCAAAIIIJD6ApwhAmkvUI9AWZFf2nMB0IwC3GDNiMvQCCCAAAIIIIAAAggggAACCCCAAAIINIVAvIFyRkYGD5A2BThjRBXQDabbLOpmNiCAQNoKcOIIIIAAAggggAACCCCAAAIIIJAwAvUIlOs3Z3ojUH8BAuX6m7EHAggggAACCCCAAAIIINC6AhwdAQQQQCC9BOIKlH3OV3rBcLatIeDcaL7WODLHRAABBBBAIA0FOGUEEEAAAQQQQAABBBBAoN4CcQXKPDdab1d2aKgAN1sccnRBAAEEEEAAAQQQQAABBBBAAIHUF+AMEUhMgbgCZZ+Ph0YT8/Kl4Kx8Pm62FLysnBICCCCAAAIIIJBWApwsAggggAACCCCQwgIEyil8cZPy1Hw+AuWkvHBMGoHUEOAsEEAAAQQQQAABBBBAAAEEEEAgtkBcgXLsIeq7ddm/q+q7S+z+bEUAAQQQQAABBBBAAAEEEEAAgdQX4AwRQAABBBJAoEUD5VsXlft+XTL4kVItiZUT4OozBQQQQAABBBBAoEUEOAgCCCCAAAIIIIAAAgikikCLBspetBl/L/euNl99/TNjB0f7Gj9/ffMdmJERSAEBTgEBBBBAAAEEEEAAAQQQQAABBFJfgDNEoB4CLRooL/+iiV52sWF+9JDYhMe3r/AgdL+0cGn4121neLqY6orbB4+dv8HULcs+imc12Oz9206rax3Ku5E6AggggAACCCCAAAIIINCsAgyOAAIIIIAAAgi0tECLBspNeXKHj68JiRUNe1efHt+99pHWPxUpf572Zu1elrVi+ZuHH1k8w0TSgwdfMme9tX7OJcFV/R14olm5s1bsMvap9dab0+xazZ86MujQg7KOAAIIIJCOApwzAggggAACCCCAAAIIIIAAAkkp0IyB8rJ/Vw1+pFTl1kUt9HaLaFcgvieUV9w+7d/jp99885zwh5mDLXNGB6Pq7uOfDjbW+lvZdrRZ0I4AAggggAACCCCAAAIIIIAAAskhwCwRQAABBKIJNGOgrChZmbLKjL+XaxltBg1s/3JOzVPH0960vKv2k8X2qPb7KAYPHvvU+qhPKJu9nOeOFSe/aR3ZvZt2rHkAueaxY7vmfbdF7SeX7a3mj6aiESgIIIAAAggggAACrSPAURFAAJyy6GcAABAASURBVAEEEEAAAQQQQKBZBZoxUI5z3sqaFT3fuqhcJc5d7G7ed1zcdoblXQ2+8qL7xfZbMbTRfUK58NLu1hm3BR4pVjez15zR3RUnr+sefPp44M2BHiF/3TzQPrD5wxPKxoElAk0mwEAIIIAAAggggAACCCCAAAIIIJD6Apxh8gu0fqCsNFmZ8oy/l6s0k6f7hPJY7yuPgw8y66Arlv97/PTxR6qmYv8uPvO4cciSJ5SlQ0EAAQQQQAABBBBAAIG0FOCkEUAAAQQQQAABR6CVA2VFyc406r8wb6swke+0yK+8cAeN+oRysMfAmwtH2y+7cNa7jbYfbA55Otle5Qllx4cFAggggEByCTBbBBBAAAEEEEAAAQQQQAABBJpOoJUD5QaeyPri9e6bKxT13nZGxFdeuIPX+YSy29OpRHmHsvOqZaeDFs3/DmUdhIIAAggggAACCCCAAAIIIIAAAikuwOkhgAACSSaQlIHy+nX/7t7NfaK4DnHvG5FrvUNZSfSc0cH3JocM4o2r1W/pUmXWtbrwDuVaHKwggAACCCCAAALpJ8AZI4AAAggggAACCCCQjgJJGShv2LD+yB5RouBaF3H9/PHmpRiBZa13KAfb5m+otU9dKytuHzzNuq1w4LKxY59Zb1latQe6fYXZb+CYS605M+Zrg1lniQACiSfAjBBAAAEEEEAAAQQQQAABBBBAIPUFOMNmEmi1QHnQEZkNPKUN8+e8ecaggfHs3X30HOf54uAi9Allu93z9uSaId+cZqfEnj/T3nQ2KqGe9uYZt3nephx4ANpusX+b3+0bLi5cOrZ4bK33Yzi7skAAAQQQQAABBBBAAAEEEIhDgC4IIIAAAgggkMgCzRgoT/9RjjlzVU4/0o6P3YpWVbRVSzWqouJWVI9R1i97w7p0TKQ8WWmvEwFfMme9EzgHHh522swi0hPK2hJ8vLjmqNFeeeEk1HZ4bHU//UzrqbHauaZcMicwMYXMUV+mUXMMaggggAACCKSYAKeDAAIIIIAAAggggAACCCCQ8gLNGCjfenaO/4F8FVWMo+LjpVfnqUVL1U2jtqpFRRXTEnvZ/eLCwotrv+8iEOA6aa/90PHSpU7mq2azVtfS6W2pe0jFMxFtDMmIu40uDBs3dGKeARK5ytwQQAABBBBAAAEEEEAAAQQQQCD1BThDBBBAoCkEmjFQ9v2zpL6lKc6IMRBAAAEEEEAAAQQQSC0BzgYBBBBAAAEEEEAAgYQRiCtQ9vv9DZiw/4f59S0NOAq7pJhAw262FEPgdFJHgDNBAAEEEEAAAQQQQAABBBBAAIHUF0ivM2zGQDm9IDnbJhIgUG4iSIZBAAEEEEAAAQQQQACBOgXogAACCCCAAAL1FogrUK6urq73wOyAQIMEuNkaxMZOCCCAQLoJcL4IIIAAAggggAACCCCAAAKtIxBXoOx3vlpnghw1pQTqOBnnRmvI+1XqGJfNCCCAAAIIIIAAAggggAACCCDQggIcCgEEUlggrkBZ589zo0KgNLcAt1lzCzM+AgjEFti7d+81zpcqbs8VK1YMHjx41KhRO3bscBtV+eyzz8aPHx/SqHa3mB21b8SiraanRtA4Gk2rquv4Wmqrd6/bb79dW1XUrg7u9LQaPjF1U5k3b567l1ZVwlvU6C379u3btWtXyLfib50vddNBNbGQsnPnzoqKCm01RX2Lioq++OILDWVa6rUMmaF7djq0ztoLYuruuUtv2LBhpjF8qU3qYGYik/AO3hYd1PSMc6n+GlOdNXkVTXXq1Kk6nIoqWtUmt0hPJ6KltmpW3uOaus5o48aN6mNWYy91ODOyKtrFPZYGdw+tuu4uHdH0NEv1VH/N3KzGWOoHvXv27NHubtG+MfprJq6GDhHeWeNoPpqVdxCtuhNWu/bSvu65mwHVboq7VVYaLWRfdXZ3dCvxnKkZnKURYIkAAggggAACCCCAQGyBegTK+kdF7LHYikBjBHSDhaQYjRmNfRFINwHOtzECyqRMuvfTn/70vPPOe+ihh5SKumnUCy+88Nprry1YsKBDhw7eo3z44Yc9evQIafR2UP2MM85YGval0Y499lhtVVEiNmnSpC+//HLixIk6oo7+8ccfq+Wrr75SH/XU3uPGjVPPiGX58uWac+w5uDuOHDly+/btivzclpDKBx98cNVVVylT9rY/6Hyp5aWXXtL0Qsoll1yi+FhbS0pKpk+fPmLEiFtvvVXz//nPf67++sauTd6io+s03RI76Rs4cKBGu/HGG5Uh6qKIwlt0XTp27OgO3qdPH8Pl7aO6uh1yyCFut5tvvlmNMYoO6naOp6L+3bt313mps+Z52223jR079qijjtIVPOaYY/bbbz+1RyzhE9ZUdUZ5eXnhJ+tOWOeoG0NHUcuYMWM0siJULbWLwM00tKqiySiWFeDdd98dcods2LDhu+++O/roo9UtdtHNoFvCe9F1lGi76GpqeldeeaU66GbTMrzzp59+qk+NfLQ1WhGaTkcnKBBdu0GDBum83Hvm/PPP15S01XwkNZSc77//fnc0fV601S36DLqbqCCAAAIIIIAAAgggkAoCCXAO8QbKmmpVVZWWFASaSYAbrJlgGRYBBOIRUG6l9EohlPJB01+xndIxtSjbUsKlRoW/o0aNcoOtuXPnvvnmm+6qW1E2rYRa/eMpSvpmzZp1+OGHP/bYYzqW5qDjquXggw+uc3cd5b333tM03EOrogxRSaJ3XzeMU/SstNrtH97Tu1d4XfGlZqiiNNPlWrhwoRK9ioqKRx55ZNOmTbNnz3711VflphS4sLBw0aJF4eMo4NMg6qMzDd/qtujspk6d2q1btzlz5kjJbY9WWb16tU5QAiFFYei2bdui7dX4duW5IjVlwYIF77///vXXX6/JK+tXozsZdVPRZHQJtBRO+ITVrsQ//inpQusi6iY0B9JSRUfRCBpcubaCV03p8ccf1z2gdncy+umFfoahw7ktbkU9tbtbysrKsrOzzc2pq6ai28Dd6q1oR90DunXNxdJHZtq0abrKOq7bTZ8g9dGEdbh4PiaauWJ3fSR1UB1aRTPRvWcO4Q6rraorztaSggACCCS0AJNDAAEEEEAgVQTqESj7/X4iv1S57gl3Hrq1dIMl3LSYEAIIIOARUIyleE6plso450uV8GIyVs9+dVe/++47ZXxK2ZTxuZGikkeTkCol1BDKKJXBKaQz7U888cSjjz56wQUXeCegSXXs2HHDhg3qqb2U3KnyySefmAzX21PBnCI/Ddsk5aOPPvrwww//53/+R8m4BszIyDj99NNHjBjxt7/9TaGnWqKVNWvWaIY6cVPMnFUPSSG9Ob62KkUNH1bJo+JL7zmaujJ6RZDRJhBXe8xO5pFnyauXljqobgDV161bp0NrVfm7/NVNRS2K0bVU2hs+YbXr8mlfFcWjOlNv8Zqog4quoH7aoUN4ixqlqsGff/55Zf2C0h1VUFCgo5tuuvQnnnhiRCt1MOGsBjfl22+/1dVs166dWY241CF0RXQD6PLpM+L2UV0tOrouse5etet+0C2to6hI6auvvjInqJtfQbw2aVXXWrmzOktAsbh53lkt4S/KUB+36OyUO7urVBBAAAEEEEAAAQQQQKBZBeoRKGse1dXVCv5UoSDQhAK6qXRrNeGA9lD8QQABBOojsG3bNoW5yrNU5s2bF3tXRV1KylTUOaTUuW/Ekffff3/FfErZvJGikkeT+imm1F4KB5XBKZ007coNTfgYfkTTU3spx9Qud911l+I2k/q5ndVH7RpEIze+KOPu1atX9+7dvUNNmDBBcWfsQ/Tu3Vsz1ImbYuasuibsHUpnKhm1q0jAu8mtK3w0iWTIFdFl1cVVN4WSCitDtkZcDY9utXu0YmB1pYYPH65bQofQgf7617/qmppdiouLQ2RMu7tUf5OWKoGVm**ky6fztcUyZjGkKWCWsW13rPo37//aaedpoMaDS0V6bpvt9Cxbr31Vje99e6oUFjnEjK+Mt/Kysq333777rvvfuSRR9avXx/SQbtMnTpVB9XMw6+1WtR+3333XX/99Tqudn/uuefMQc3hzDnq5jcZt66yrrUOoXnqcFdffbWroUZTdDV1TTWIRti5c6eWqht200FXQS1u0Y9VTDtLBBBAAAEEEEhdAc4MAQRaWqB+gbJmp+BP/7TgYVJRUBovoBtJt5NuqsYPxQgIIIBAYwQOOeQQhVkK79zkTiGpwjg3llJFObIOoeW0adPUTZ1DihrVwVsUZmnHkKJhNbi3W8QnlL0dwutjxoxR6qqlQrpoAWhJSYk2KZvT7kVFRVqaN9uq0rRl06ZNeXl5WVlZ8QxrTFwEzdCNuaPtrkjUZIiSFH7Ebn3qeoeyokn3AXP3wimeNgG926KKYCMeIrzRjVM18sEHH6wbQBmopqo895hjjvn000/V4cMPPywoKHD3NeeyfPlyNwFX/y+DL9HWCQrE7RxPxXviyme1S8iZam5qUbvuhEmTJimxVfyt0/QWRboKf9UnpHzzzTfKlFetWnXEEUesXbt28uTJn3zyibeP9lJkrEA5JNfWiZiiqFdH148NFCgLtrCw8HDnBS/aS/t6h/LWRafgWNdag4SAuB9VjdC+fXstNXk3vtcguqbeUzMmaqckpACTQgABBBBAAAEEEEhKgXoHyjpLEwJWVVWpolUKAg0Q0M2jW0hpsioN2J1dEECg9QTS5cgmZ1T0poqJqAYOHKg0WbmzMrKQpyAVe6moMURHYZY32zJ1M6a3p+IwhWLaqsGV93k31VlXSKc+mpiWbvnss8+ee+45RZbnnnvu448/rrkpm1OKrRhXdVOUAKqbu0uLVYyJi3DllVcuW7Ys9kxkIhn5qOhahE/VfeBa40ydOlUxrsLTa665RkulmXPmzFEHdy/1GT9+vDa5Laqo0eyoevxFkagCTcX6JvRURTeJJqnG3r17KzXeEPz1d5qS5qPsWIPrXAYNGuQGwVo1Gat2VDEXVN3iLLrK7mVVWK+9dDPoWDqi6jpN3a5qUeXGG288//zzFV67/c2doOXEiRNNf+3iLeq5aNEimetGuu+++xQcKxHet2+ft4/q4lVkrMnr4ipVV8UU7aitDSiGUYNotPh31ykor1d/Xc0LLrhAS9XlqdFUoSCAAAIIIIAAAggggEB9BaL1b0igbMaqrq5WGqiiCpmgMWFZp4BuFd0wum1UVKmzPx0QQACBlhHYtm2bwj4la+GhsDsB5VOKQc2bIpRzKe0KKWp0Oze+4ua/MaZkjqLITNmlmyFqnkr9hg8fftJJJynp01blekr63NmqrqkqAdRWM4JZZmZm+nw+U6/Xsnv37rt37w7JGbW6a9euOr/VK/CdMmWKJqw0sF4HdTsrKtW5a+m2hFQUp5rA17S/+OKLp59+uo5rVs1SFPn5+ffff79ZjXOpOevQum2U5OoyqaJijnX00UevW7du+vTpPXr00LFM9KzsWOFYHJOJAAAQAElEQVS4Bv/qq6+0VISt/rrxFPIq0lVdo2lMbYq/uMH00qVLdWW9O2omY8eOvfXWW/v166c4WM6Kub39tYsp+nmGZujdN7yenZ192mmnbdy48dtvvw3fqhbNXHmu93FsNbpFW3V27snq5xlr1qyRm85a527ewqGtGkG7aObmufX169crfFdLPMWN7wWuO1zDapx4dqQPAgggkHoCnBECCCCAAALNKtDwQNlMS/mgec60gi8E4hBQjqwbRreNuX9YIoAAAokgoHTv8MMPV1iscE05lKakfFbBX0jEpszRpMnq4KaHisPcokZtqldR+KvIz80TFagpR540adKHH36ocFDzUTFT8g6rrE3ZnBI6RaXm6Ip0H3roIZ2IKt55ai8d4u6771bFFO2yevXqH//4x2bVu1QMp2/kxcXFbqNCYSXFandbIlb69u2r8FT5oLtV3+dnzZp15513akC3MVolZMLh3RQySsac6bRp00I6aHpXXXXVjTfeGDFT1vk+8sgjV155pdlLqxot4qs/1Ecy6mB6xrPUHaL56OZRIKsrpVvo2GOPNQGoZqXY2ufzadjwoYSsoFntyvq1oymPPfaYBlSjKSZsNWcd49bSnH/605+abtrF7Ku7SI2aifmxgYbVrStnbfX2N3tpqexVt5O2hhSd0V/+8he38bvvvjvwwANzcnLcFm/FzXO9je7nSHPQLapI3XBpYkq3zU0uvZB3KJ977rnqoGuhi6VoXgPq0Jqkij4s5mZQJK17W5vcoh8VSFXyKj/60Y80ee2us9M4bh8qCCCAAAIIIIAAAggg0HiBxgbKjZ8BIyCQ7ALMHwEEkl1A6Z4be40ZM0Zhq0I3hXExzkshrwkBvUs1xtgl4iZlfArOTKD29NNPm6xN6aGmFD4BBabKRpUVKjhWNnf//fcrnlNqpjlo2hHHV6M5hEZTsqaicPnWW29V4qZNIUVhXP/+/TXsP//5z+rq6p07dz788MNffPGF9grpGbLap08f9Zk5c6YCTWXQ2lFn9MYbbygWbNOmTUhn9VFnxZ06kZBN0VZ1dXSmOk1TdO5KJ72ddY5Kbx9//HFvo+oSKywsdM9X+aNWFQGH7K6eKjJRT3XQXlpVURA5atQod1Ut4UVbp0yZoh3NSQnQvGBBx3ruuee2bdv2t7/9LWQvRbf6gUG0J3ndziZsNaes5c033+xu8laEb+4B9dEuZpNybTWamejHDyqmXUtvf+1iiq5XRJP9999ft+V7772nnxD861//euaZZzSmMmWNE1J0Uo8++qiughjdTbqN3Xp4RUOFnJT21cXVUhdUebGulC69VlUWLFhgpuou9cFRNw2rj4PiZl0Ixcfe+F5npNEU2etTo62aoX4Mo8ukperakYIAAggggAACCNRbgB0QQMARIFB2GFgggAACCKSrgKIlpXvKW10A5ZIK3ZR2uS1xVtavXx/S04SnyrC8JSRLVWqpOPL666/v1q2b0t57773XxH/9+vXzjqaA8uqrr1ZPBWomhtNSeZlSM9NNJ6JAzdTDlybaU86oU5s4cWLEVwFkZ2crazvhhBNuvPFGRZOKgz/66KP//d//7dWrV/iA3hbzHK76K4w+++yzVVEEeccdd5x44onebqaukXUKijs1GdMSe6kwUaepZUg3RYSKEd1GReoCcVdNRXt5X6D84osvjh07Vo1ma/hSAaUiUTcCFpq4YvTXCNpFy5KSEmWvOl/9MEAXVFdQyGJUDq4zDdH+f//v/2kXc32Vmbr3hnbRRdQmFd1+4aej9gYU3ZZ1htfKZN1Dew8xYMCAc845Z8aMGUOGDNHtp1kpYfd2MHVdC/00ReGvroJp0VID6pOlRvcWVaMpOpxM1MGsxljqE6R7MkZPUSsvPv/88/UJuuqqq8IvluasMFrt5vdS6orocKauCiWNBDhVBBBAAAEEEEAAgaYTIFBuOktGQgABBBBoWoEWGW3Dhg0KvEy6pwMqDVQse+2116oeZ9EuJhNUitq/f3/vXiY8VX7qLUoY3SxVMXFhYeGsWbMUeGlHLR9++OF169YpGtOsFLppZGWUyrsVXD733HNaqpu3uEdXTq32kSNHKt1T6mf2UtymEVS0SXNQMnvXXXep0r17d/VRT7V7S15e3q9+9atFixa99NJLmuczzzzTu3dvbwfV3YROdbcojL7wwgsXLlz4pz/9yex4/PHHu1vdigJHk5Pq7DQZDaVN7iTNnNUSo0hs2LBhOiPFrz169NA4Chy1aooa3bfxfvzxx+bdCGaTjqJDmyO6gyjPVR8N4h5RM1Qxq4piJW/qEZcKOnV0pfy6iDp3Y7t8+XIJKLjUsXRBlWZqX11KFR1L9Q8++EAVc9DbbrtNl8OUaI8JaxddKV0vnYi5yu7tqk2maHBt1R148MEHH3300bqH1VMtKqtXr1aL6RaydIeVg25dMyVvH13Wiy66SKfz8ssvayletXg7qC5YnY7iZvFq1bXVBDQN7yPD2vrpp59++eWXioDVHn44dTBFp6MwWkeUjCJpDaUTCS/6acEnn3wif6Xe9913nzLl8D6mRZM0aJqqDmHqqlAQQAABBBBAAAEEEECgAQLNECg3YBbsggACCCCAQCsJKKJVDuhmWwoBFXS6q6poVY3e2SlwVHFbtFWxl4oiRY3mbTcRm9tiKt4x1V+hmGJHs0lLbdV81K66dtewKjqEViMWbVIHUzRV7a7RFGKqRZs0T1VUVPHurlX1UU9vo1vPyMho166dhnJb4qz4fL62bdvWd0dNRjM0RXM2x5KAHMKHUrucTWf5qIPO2qzGXuooZmQtvYO4R1S7tyhsVR4aLYo1Pc3RQyQ1q/AWNapohpqtzksHNfuqYobSUrPSJrWrHlJ0pTSmdlfRCG4fdxczuGTU4u2s/tpRLWZAbfUeQu3aqj4qXh/T2V3qfjjooIPCo2TTQTtqd/dEdAhNQy0qGlyHMN3MUt3C27WLd1bqqdNxT1N17RKxjB8/Xjtqd+2ipXvc8M6apNA0pjZpqbp2oSCAAAIINIUAYyCAAAIIpKMAgXI6XnXOGQEEEEAAAQRiCygJVfKoZexuSbuViSOAAAIIIIAAAggggAACDRQgUG4gHLsh0BoCHBMBBBBAAAEEEEAAAQQQQAABBFJfgDNEIJEFCJQT+eowNwQQQAABBBBAAAEEEEgmAeaKAAIIIIAAAgikvACBcspfYk4QAQQQQKBuAXoggAACCCCAAAIIIIAAAggggEA8AskdKMdzhvRBAAEEEEAAAQQQQAABBBBAAIHkFmD2CCCAAAIJI0CgnDCXgokggAACCCCAAAKpJ8AZIYAAAggggAACCCCAQGoJECin1vXkbBBoKgHGQQABBBBAAAEEEEAAAQQQQACB1BfgDBGotwCBcr3J2AEBBBBAAAEEEEAAAQQQaG0Bjo8AAggggAACCLSOAIFy67hzVAQQQACBdBXgvBFAAAEEEEAAAQQQQAABBBBIYgEC5TgvHt0QQAABBBBAAAEEEEAAAQQQQCD1BThDBBBAAIHYAgTKsX3YigACCCCAAAIIIJAcAswSAQQQQAABBBBAAAEEWkCghQLlD4tW//nVJY8+uUBFFa22wLlxCAQQSAoBJokAAggggAACCCCAAAIIIIAAAqkvwBmmikCzB8r/2bzdJMibt2zv0rmj3FRRoKxkWZu0SkEAAQQQQAABBBBAAAEEEEhcAWaGAAIIIIAAAgh4BJo9UFZ2rARZUfJVl4/6+fAhWqr079dHc3hl4RItG1HKS3bt3FlSXnsEp1HtTikp9WwsL9m5K7S3Nqs5bBA1UxBAAAEEEEhyAaaPAAIIIIAAAggggAACCCCAQFMLNG+gbNJkxceKkr0zV4uKWv78aiMy5X8/e9WoX/7y5r/s1EA15cOH1Rgs54wYOuy6wjUlzuYPH/7lqIc/dKrehZp/GaHZ26Vl6xwNAQQQQAABBBBAAAEEEEAAAQRSX4AzRAABBJJSoHkDZfNSC5Mdh/CYxs1btoe0x7/672V/L/nJzwZ//pdX/x260+DpiwNfrzx6bumzv7pnachjzKE7sI4AAggggAACCCCAQLwC9EMAAQQQQAABBBBAIH0FmjdQjp0Xd3FeqWxC5/pfgVWL/rqzf/+xJ/XfumRFWKLsDpd35NhRA6wP31vltsSubFtZ+NtZL64yjzSXb11aOOO6CROum1G4dKsdSZevefG39//Fc7TyVc/e/+jSrc6YOz9fVHjzVb8c/6sZT5neTisLBBBIIAGmggACCCCAAAIIIIAAAggggAACqS/AGTarQPMGypq6SY1VaeJStGRJ6eDTTsofcNoJW19f4sl4w46TmWNVWRVhzREadq28c9KdHxz2s3P75ltW+Qf3jLr4iTXdz7joojO6r3n04kseXWXlHNn+60WFC910eueieYWr8g7rpLFWzbrsV89u+eF5l48+u/unD198U8iLONSDggACCCCAAAIIIIAAAgggEEuAbQgggAACCCCQ+ALNGygrTY7xkLLZdGiXjg1gWrXibetHPx6QaeUMOOOE3Yv+UmRF/qrauehvS62TTuofebOntWTlnVfM2Dji0UfP72a3bnzxyTe6XT7rnrE/GTz4J2Pvuf3c7D8X/mVXzuARZ1tvLVlVZXexdixd8nGnIQOP1MqG1atK+l743yMHDx589tgZv3t04pAD1EpBAAEEEEAgPQQ4SwQQQAABBBBAAAEEEEAAgTQRaN5A2SB+WLTaVLxL02jepOxtj6teuvTFv1unDuxrd84b/OPTSt5e4T41bLet/N0vf3mhXYYN++X9/x48/YbBOXZz9D/fvHXnpTM+PO2eR0c7abJlla9Zs6HDQdbHSwNfm6121ppP1lpW3yGnWoteXGq/AGPn8rfX9P7ZcDtPtrr16ZtfNOtXNxe++N6arVa3I4/Mr+OI0efSkls4FgIIIIAAAggggAACCCCAAAIIpL4AZ4gAAgg0nUDzBso/Hz5EU1V2rKKKW7SqotWGBcrlK9/8oKpk0U1DzdeMpVbJ319cWqrxAuXIMy+//DKVG3/3h5cXLrhpQH6gPepfRR/uPvLIkrf+ttK8PNmydn29yyrb9sk//vnPQCnp9qOzj+lgWZl9fza80wdvrSy3Nvx98ZoTfvyz9mbQvpMWFN40pMu/l/zuhotHDJvwaOA1zGYjSwQQQAABBBBAAAEEGiLAPggggAACCCCAAAIIJJhA8wbKOtkRwwKZ8qNPLvjzq0tUVDFpsra6FdXjLuVLln2Qf+b0Py74Y7BMH5z3wZvKeINDHNJnsPPV98h2+XE9KTz4unvuvGf68R/OuOHZDc7rLDp1O8yyjhzxq2uvvc4pTuVnR9oHOHLgkE4fvrny87eXbDjhjNM8w3cYcOFVtz+6YOHC355d/ucnF222O/MHAQTSVIDTRgABBBBAAAEEEEAAAQQQQACB1BdIxzNs9kD50C4dr7p8lHkSefOW7Spi7tK5o2lRoKyiIGVf2AAAEABJREFUlnqUXYsWfZA/ZOiA9u3aB8uAHw/O/2DZEvs9FPUYKKRr/oAbpv3sq8Jf3eM8ptz/vHP3X/TkU6t22vly+da/3nzOsJuXfu3scuTwn/X64JUnP9j1o3MH5zktVvnKGUNH3bPU6Wx9u2NnSWZ+fq7ZxBIBBBBAAAEEEEAAAQQQQCDRBJgPAggggAACCDRQoNkDZTMvxceKlUcMG6Kiys+HD1GLYmVtVaCsokqcZefSJWs6nH228/5kd5e+Q89u/8Giv+xwGxpUyew76Z6xnd6accP8DVbmkZffN/3Id2/+5Y+HDh067OIntg6ZMXXw98yw7Qef3nvNxxsCL3G223IGXHfPkHW/dToP/eVvN55607Vnt7M38AcBBBBAAAEEmlSAwRBAAAEEEEAAAQQQQAABBFpToIUCZXOKh3bpqGLqWpqnlVVRoPyfzdtViae0H/m7xc9e7rx8wtO91+V/XPy7czuoZcBNixffNECVsBJlS63mHhc++rfFgV/Nd8iAa+csXPjyH//4wsLFC2dP6lfzJuYD8vOtQ372s36eQ+T3nTRn4eJXXv7jgpcXLpx97WmdPNuoWpYFAgIIIIAAAggggAACCCCAAAIIpL4AZ4gAAikv0KKBslfTJMj9+/VRUbsbLqueUCUnv33773lelFxesnPzqidf+KD3z4eHhtqad15++zjf2qzOFAQQQAABBBBAAAEEEkaAiSCAAAIIIIAAAgggEI9AqwXKh3bpOGKY/eILBcpXBV+yHM+MW7dPyVu/vWzy3Wt6Tp/68/atOxOOjgACCBgBlggggAACCCCAAAIIIIAAAgggkPoCCXOGrRYoS0CZspbJVfLPnP7yC3989LoBnTKTa+LMFgEEEEAgLoHS0tI//OEP69ati9g7ZOvu3bsLCwu1jNjZND7//POPPPJItD5vvPGGOqinRtZQ93m+HnzwwWjTUH+VjRs3Pvfcc2YPVd555x01UhBIQwF9jlQinrg+evoAmo9JyHLVqlXaxXz0zMdQg6iYRvf7gD6Gf/7zn9XoFu2i/hpZFbebu5UKAgggEEGAJgQQQAABBFJLoDUD5dSS5GwQQAABBFJBIC8v75BDDlm+fLmiovDz2bp1qxo//fRTk0zNmTNnx44dWppV5VbKmNTBLSacGjBgwOuvv+42qqJu6qy9FGlt2LBBlblz544YMeL666/v1q3bmWeeqcrkyZN79OihzhGLSZBPOeUU9VRRRd3IlIXQlIWxUkJg//33Hz9+vD4m3qIPmjk5feTHjh3bs2dPfST79eu3a9cufSrNJi31fUAfqx/84AeqK0TWR1VFPfWx1QdflS1btrz00ktqVPHuqP4UBBBAAAEEEEAAAQRSVYBAOVWvbBqfF6eOAAII1EfAzXaVB5miVEgxsaIis6ql+7DwF198obj5Jz/5iUmmlFJ16NBBS7N69dVXH3TQQe7BlSYrnDr//PP79u3brl07rbqbVFHIdeSRR2qT9tUIWlWj0istu3fvrmWMooTrsMMOu+CCC7Q03VQxmbKCZtPCEoFUFYj4mdXHVh9Vt+jzq27xC+iTaD6/Z511lobas2eP2XflypXHHHOM+dGOPsv6tKroA2s++Nqlc+fOI0eOVKObUJsdWSKAAAIIIIBAiwhwEAQQaB0BAuXWceeoCCCAAAIJIqAIWKmQ8iAVVZQTK**3VvMw8LKp9atW3fEEUeoorhK0dWcOXMUPWupuhs6m/N6/vnnTZpsVs8880xV3ExZBx0xYsR//vMfRVfaVyPooK+//rqGNU8+qrGwsNDky9rRW5Qma9XEx6psdL5UUTGNalCdgkCqCujjo4+q+wlVnpvtfKniNqqDuhmB7777Th8xfaa8RR80s1Ufan3utDSr2mvs2LFt27Y1q/rk6rNp6uqjj7kG0Wjmg68d3SeU3QFNZ5Z1CbAdAQQQQAABBBBAIIkFCJST+OIxdQQQQKBlBVL8aEpvn3vuOYVHipB0qop6FQqr4paioqK9e/ea1f1r/0f0Sq+URJtNJm7++uuvFTApe3KLBlRRAqUO6qn4uFevXsq/zNOO5qlkHVotKorGFJGpW3hRXnzYYYe57aqruKvKlE3i7LZQQSCFBfRp+vDDD7///e/rE6SKPsXhJxvyadXnS8V9oLhHjx7jxo1bvny5ft6jT6j5wOpz6ibFajHfCvShPuaYY7SvPrPaXZ96FfcJZbXru0f40WlBAAEEEEAAAQQQQCAZBWLPmUA5tg9bEUAAAQTSQkCx1Ny5c5UHqZgTVqVnz57uY8LqsG7duv32289sDXnmUfHTjh07tEl9XnzxxQsvvPCyyy5TwKSicVRUMUWb1OG9996rqKjYtm2bdnzllVfU4aDguzIUaSnY0lDRSkigrPhYLW5nhcveVbedCgKpJ6BPpT5N/fv3z8nJyc/P1wf21VdfbcBpmtco68c52ldJsfmoukvTrk36jOvjqXx5zpw5+nGRPrwq3tzZ/XahzhQEEECgtQQ4LgIIIIAAAi0gQKDcAsgcAgEEEEAgoQUUSz377LOlpaVKcpUWuUWripCee+45bdqzZ49yKzdQDnnm8eqrrzZPKPfo0UNRspsOh5+2NqnDSSeddNFFF51zzjkaR4dYu3ZteM/4W0iQ47dK2J5MrL4C+tgqTVbaqw+d2Vc/mGnXrp15mti0aKlPbnZ2dm5uruoxivZSWKwOSord7wCmou8DalfRsZQyu48nq64PvvuEcoz/qkD7UhBAAAEEEEAAAQQQSCUBAuVUupqcS0sLcDwEEEgNAYW8CoYUDykSOvLII1VRZtQh+Nv2unbt+vnnnyu06tWrl3u+0Z5QVvRcWFhociizVEqlYupmqQ7qtm7durlz5w4aNEiH6+k8Cl1RUaHxlS9rGaPEfgZZ4bI6xNidTQikgIA+U88884wSXn0wvaejFmXKjzzyiOJm0/71119v2bJFLebT5y4VHJsOWqrz3r17uzu/DDPGE8rqqeO6jydrKA2rwV966SXVtTzkkEPy8vLUjYIAAggggAACKSjAKSGAgEeAQNmDQRUBBBBAIL0Fvvjii/z8/BADRVR9+/YNadw/yjuUFSeNHTtWGbF2UXErSqi/973vKbBWizps3br1L3/5i2JlhVCKopYvX65kOTs72xxFWbapRFyGvCVZ8bGK25NA2aWgkqoC+mHMhx9+ePHFF2upj4+Kcl4VVVT08RkwYMCzzz6rmFgC+glNeEasj6EatdUU71PMCpo1iLeYJ5TN+CtXruzcubP5+ZMGMUWratSnW98rzIAsE0uA2SCAAAIIIIAAAgg0tQCBclOLMh4CCCCAQOMFWmMExU8Kqo444oiQgyv2LSwsVJzkbY/2hLL6mP67du3ypksHHXTQueee+9e//vX5559Xnx49evzsZz9TCKUoSkURmBrPP//87t27f/755wqt2rZte9FFFymeVntIMfHxO++8Y9q1qmLqplGJs1lliUBKCujjc9lll+kzpY+MiXT1wxsVb10fK3XQh3HTpk09e/aM7fD111/rxznm46ag2YzjLs0H2Yz/k5/8xB1KQbOKu0oFAQQQQAABBBBAAIH0EWjSQDl92DhTBBBAAIHUElBePGfOnP79+yurCjmzsrKyioqK733ve972aE8oK8B67rnnlD0p6vL2V13xlkIuVdwQaseOHY84X6qoXXH2M88806tXL4VWqmhKaoxYLrjgArUrPt64caMqKqrouFqSJkuDgoAR0I9nVNFnSssYZe3ate3atYvRwd2k7w/6SY9WzQ+Z9CG977775s6dq8+sNqmdggACCKSTAOeKAAIIIJC+AgTK6XvtOXMEEEAAAQkoxn3wwQeVKF1//fUKgtWiovB3v/32U8SstEjL7OzsTp06qV1l06ZNSnsVAatdW01RLGxepaoAa+zYsWac559/Xls/+eQT71PPCprNA48aqkOHDoqYVVT59NNP//rXv1588cXaqmTq8ssvV1alom4RiwmOlSnrECqqqMUEzRH704hAUCBd/i4tLdWnb9CgQebRY3Pa+nGOPi8qe/fuNUHz7t27v/76a++H1PRUuz7X6qldTNxsPtFqefLJJzWsvmOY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**pCOTgefyOAAAIIIIAAAggggAACCCDQfAIEys1nG9/I9EIAAQQQSD6B2Wv8I7dca/96PctSffebvw47h7njh1j/+OsDIe3Xvbnbv2Zu7UaeUK7twRoCCCCAAAIIIJCiApwWAgggkCICBMopciE5DQQQQACBlhJQgnzKOz4nTbZflzz+aKvtkPv9u5dc507A/o18l1pzDjoj7GlkdQl7bJknlKVCQSChBZgcAggggAACCCCAAAII1AgQKNdYUEMAgdQS4GwQaA4BpclKkI8eb7/u2O8/+R33fRe3WzfbmbLznuWbrdt9vt4Tgsf/bfGWoy81O9znfWy5x5Ld/kuP9vzuPrvP+KMsdV4T8hRzcCj+RgABBBBAAAEEEEAAAQQQCBFgtYUFCJRbGJzDIYAAAggknEDXrl3jntOE3m6ErMrRbmhs/XbIQQcN+a3lvGfZrnhHDP6aPu3hCzy2rHF6nzHE805me1vNH8+7mL0DRajXZ/IRdqcJAQQQQACBVhTg0AgggAACCCCQjAIEysl41ZgzAggggEBTCpxwwglNOVzLjtUqk2/ZU+RoCCCAAAIIIIAAAggggAACCSRAoJxAF6O5p8L4CCCAAAIRBYYPHx6xPSkak3rySSHMJBFAAAEEEEAAgeQTYMYIIIBAcwoQKDenLmMjgAACCCSDwNixY5P0xRGatiafDMbMEQEE4hOgFwIIIIAAAggggAACCS9AoJzwl4gJIoBA4gsww+QXmDlzZjKeRJJOOxmpmTMCCCCAAAIIIIAAAgggYFkY2AIEyrYCfxBAAAEE0lxg7Nix//3f/51cCJqwpp1cc2a2CCCAAAIItJIAh0UAAQQQQACBJhMgUG4ySgZCAAEEEEhqgYceekgRbbKcgqaqCSfLbBsxT3ZFAAEEEEAAAQQQQAABBBBILAEC5cS6HqkyG84DAQQQSEoBRbRPPfVU165dE3n2mp4mqakm8iSZGwIIIIAAAggggECaCHCaCCCQhgIEyml40TllBBBAAIGoAmP**24caMS23POOUfRbdR+Lb5Bk9GUNDFNT5Ns8eNzQAQQSDUBzgcBBBBAAAEEEEAAgYYJECg3zI29EEAAgdYR4KgtI6DE9qWXXlJ060+YL01GU9LEWkaAoyCAAAIIIIAAAggggAACCLSmQAIfm0A5gS8OU0MAAQQQQAABBBBAAAEEEEguAWaLAAIIIIBAqgsQKKf6Feb8EEAAAQQQQCAeAfoggAACCCCAAAIIIIAAAgjEIUCgHAcSXRJZgLkhgAACCCCAAAIIIIAAAggggEDqC3CGCCCQKAIEyolyJZgHAggggAACCCCAAAKpKMA5IYAAAggggAACCKSUAIFySl1OTgYBBBBoOgFGQgABBBBAAAEEEEAAAQQQQACB1Beo7xkSKNd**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osIFCu8eZYGgECBAgQGCwBqyVAgAABAgQIECBAgACB0gUEyqXvcCv16UOAAAECBAgQIECAAAECBAiUL6BCAgQIdEBAoNwBREMQIECAAAECBAgQ6KaAsQkQIECAAAECBAjURUCgXJedsA4CBEoUUBMBAgQIECBAgAABAgQIECBQvkCjKhQoN2q7FUuAAAECBAgQIECAAAECjwVcESBAgAABAu0KCJTbFdOfAAECBAgQ6L+AFRAgQIAAAQIECBAgQIBAXwQEyn1hb+6kKidAgAABAgQIECBAgAABAgTKF1AhAQLlCgiUy91blREgQIAAAQIECBBoV0B/AgQIECBAgAABAksKCJSX5HGTAAECgyJgnQQIECBAgAABAgQIECBAgED5Av2vUKDc/z2wAgIECBAgQIAAAQIECBAoXUB9BAgQIECgEAGBciEbqQwCBAgQIECgOwJGJUCAAAECBAgQIECAAIHHAgLlxxauyhJQDQECBAgQIECAAAECBAgQIFC+gAoJEOixgEC5x+CmI0CAAAECBAgQIEDgLwH/ECBAgAABAgQIDKKAQHkQd82aCRAg0E8BcxMgQIAAAQIECBAgQIAAAQLlCzyjQoHyM2A0EyBAgAABAgQIECBAgACBQRSwZgIECBAg0E0BgXI3dY1NgAABAgQIEGhdQE8CBAgQIECAAAECBAjUXkCgXPstssD6C1ghAQIECBAgQIAAAQIECBAgUL6ACgkQ+EtAoPyXgn8IECBAgAABAgQIEChXQGUECBAgQIAAAQIdExAod4zSQAQIECDQaQHjESBAgAABAgQIECBAgAABAvUS6EagXK8KrYYAAQIECBQv8PDhw19//fWnHn4yXSYtHlaBBAgQIECAwNIC7hIgQIBAAwUEyg3cdCUTIECAQFECCXZ/+eWX+fn5XlaV6TJppu7lpObqoIChCBAgQIAAAQIECBAgsDwBgfLy3DxFoD8CZiVAgMDTAvfv33+6sTctfZy6NwWahQABAgQIECBAgEB/BMxKoMYCAuUab46lESBAgACBFgTme/vb5MUr6uPUi5fhmgABAjUSsBQCBAgQIECAQOkCAuXSd1h9BAgQINCKgD4ECBAgQIAAAQIECBAgQIBACwIDHii3UKEuBAgQIEBgCYH5+fmxsbHJycn0ufTok4s0njx58tatW7nO+bPPPsvFwpG76T87O5uLhW4Ld5+4yJB79+7NIE+0V19zN0PlOkNlGTsXfZZ4Kv0dBAgQIECAAIGGCSiXAAECBOoiIFCuy05YBwECBAj0RWBoaGhqamrHjh0HDhx4++23f/755xs3biysJDnvxYsX33nnnbQk+a3y3j179ly7dm1kZCQX33777ZEjR6r2xQ+mf4488v333x8/fvzUqVMJoNNSHbnOdHnq/PnzGSoXhw4dmpiY+Oabb3bt2nX69OlczMzMbNy4servTGCQBaydAAECBAgQIECAAIGiBATKRW2nYgh0TsBIBJolsH379suXLw8PD3/wwQfT09MJfKv6r1y5ktS4CnbHx8eT8+ZIhy1btuR89erVbdu2nTt3Lo0JgqtHqnNGSGS8YcOGpNW7d+9OoPzhhx8u/p3y+vXr9+3blxw5z2aofM2Dya9z3rRpU84OAgQIECBAgAABAgQI9EDAFATaFRAotyumPwECBAgUJZCQ97333su5qiqZciLgnKuvBw8eTNZcXafP3r17d+7cOTIycvPmzZyTNS/8QvnatWtVt5wnJyePHTt29uzZPJ6vORJJX7hw4YsvvhgbG0tqnPEnJia+++678+fPVwNmtC+//DIDZpxcp7HqmWcdBAgQIEDgbwU0EiBAgAABAgT6IiBQ7gu7SQkQIECgLgILUe+lS5du3LiRJDdHgt2FpDhfExBnuffu3Uv0XP2geNeuXVcffRZ+oZz2RM9V6Lx169b169dXuXAer46MmUH27Nmzf//+dKvi4zw1PT29ZcuW6lfJ1R+7SOO5c+eGhobS30GAAAECBP0bqUwAAA7sSURBVAgQIECAAAECBGolIFBudTv0I0CAAIFSBRLdTk1NVb8mTlKcPHfxkZC3Kvz27dsLPyi+du1aAuIci3PnsbGx119/fWZmZvfu3RmwGiSPV3/XIl/TmFvpkAHn5uZ+/PHHAwcOpEOi5+Hh4TTmSKidaDsXDgIECBAgQIAAgf4ImJUAAQIElhQQKC/J4yYBAgQINENgcnIySW5qTVJc/aB44TwxMZH2HEmcEwpPT08ndL569Wquc174hXJbvyneuHHjmTNnMvL69etv3rx5/fr1jO8gQGClAp4nQIAAAQIECBAgQKD7AgLl7hubgQCBpQXcJdBvgdnZ2bt371Z/dCJhcZLixcfp06cXFpjQeWRkJKHznj17kjjnvPAL5SNHjrz55ptDQ0MZ7cCBA7lbHUmNq981V19zKx0y4K1bt95///2jR49mrh07doyNjc3NzaX99u3bOTsIECBAgAABAgQIECBQnICCChEQKBeykcogQIAAgWULJOFNEJwjIyQsrpLfhXMS4bQnSk7L2bNnt23bdvXRz5MTBFdHvqbx3LlzBw8eTM/h4eHLly9Xt3JOHr3wJy/yNbfSIWnyiRMnkmInhs6wn3zySZLll156KY/neOONN3J2ECBAgACB2ghYCAECBAgQIEDgsYBA+bGFKwIECBBopsC9e/cS5laB8rN+obx9+/bEwR999NEC0aVHn4Wviy+SPo+Njc3Pzy9uzNc05lYaN27c+OmnnyaGThidY/PmzWkcHx/ftGlTvn7++ecJnc+cOVMtKbeWe3iOAAECBAgQIECAAAECBAh0WECg3GHQTgxnDAIECBDoqcD169c3bNjQypQJgpPzpmei4fOPPjt37jx06NCJEydyK+3VkfR5ZGTk5MmTCZGrllycPn366NGjuVW15PzDDz/sefTJRb7eunVrdHQ0DadOncpFFT2n3UGAAAECBAgQIFCqgLoIECAwiAIC5UHcNWsmQIAAgY4**7O/vTTT1u3bn1ixLQfePSnkCcmJqq4eXJyMvFxjv379yca/uY/n7Nnzx47diztly5dSnCcrDnXeermzZtJh3OR5DkXC39tOcNm8Ey3efPmq48+uUionRz54sWLBw8eTDb99ddfT09Py5Sj5CBQTwGrIkCAAAECBAgQINBYAYFyY7de4QSaKKBmAk8LDA8Pf/XVV8lwc2v79u3j4+O5yJH2y//5U8gJedOSW1WGPDMzU/VPY46Fnuk2NDQ0NTVVdXvWOcPmkYxw5tEftcgjuTh8+HDVngFzpDHjZD25dhAgQIAAAQIECBAgQIBAewJ6d1NAoNxNXWMTIECAAAECBAgQIECAQOsCehIgQIAAAQK1FxAo136LLJAAAQIECNRfwAoJECBAgAABAgQIECBAoBkCAuVm7POzqtROgAABAoMvMDQ01K8i+jh1v0o2LwECBAgQIEBgMAWsmgABAh0TECh3jNJABAgQIECgLwIvv/xyX+bNpH2cOrM7CDRDQJUECBAgQIAAAQIE6iUgUK7X**NAQKlCKiDQO8E1q1b9+qrr/b4x8KZLpNm6t7VaSYCBAgQIECAAAECBAjUT6CBKxIoN3DTlUyAAAECpQkk2H3llVf+t4efTJdJS3NUDwECBAg0SUCtBAgQIECAwPIEBMrLc/MUAQIECBAg0B8BsxIgQIAAAQIECBAgQIBAHwUEyn3Eb9bUqiVAgAABAgQIECBAgAABAgTKF1AhAQKlCwiUS99h9REgQIAAAQIECBBoRUAfAgQIECBAgAABAi0ICJRbQNKFAAECdRawNgIECBAgQIAAAQIECBAgQKB8gbpUKFCuy05YBwECBAgQIECAAAECBAiUKKAmAgQIECBQlIBAuajtVAwBAgQIECDQOQEjESBAgAABAgQIECBAgMCTAgLlJ0V8H3wBFRAgQIAAAQIECBAgQIAAAQLlC6iQAIG+CAiU+8JuUgIECBAgQIAAAQLNFVA5AQIECBAgQIDA4AoIlAd376ycAAECvRYwHwECBAgQIECAAAECBAgQIFC+wJIVCpSX5HGTAAECBAgQIECAAAECBAgMioB1EiBAgACB7gsIlLtvbAYCBAgQIECAwNIC7hIgQIAAAQIECBAgQGBABATKA7JRlllPAasiQIAAAQIECBAgQIAAAQIEyhdQIQECjwUEyo8tXBEgQIAAAQIECBAgUJaAaggQIECAAAECBDosIFDuMKjhCBAgQKATAsYgQIAAAQIECBAgQIAAAQIE6ijQ2UC5jhVaEwECBAgQIECAAAECBAgQINBZAaMRIECAQGMFBMqN3XqFEyBAgAABAk0UUDMBAgQIECBAgAABAgRWIiBQXomeZwn0TsBMBAgQIECAAAECBAgQIECAQPkCKiRQewGBcu23yAIJECBAgAABAgQIEKi/gBUSIECAAAECBJohIFBuxj6rkgABAgSeJaCdAAECBAgQIECAAAECBAgQa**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" id="aimg_EuFGS" lazyloadthumb="1" onclick="zoom(this, this.src, 0, 0, 0)" onmouseover="img_onmouseoverfunc(this)"/)
+
+太卡了，卡出了之前的横幅消息，还以为发新模型了。
+
+*****
+
+####  SmterC  
+##### 21671#       发表于 2026-12-1 15:06
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70569439&amp;ptid=2275806" target="_blank">火箭助推电锯 发表于 2026-12-1 14:51</a>
+
+试试插件 dsh purge看看</blockquote>
+这倒是有用，但感觉只能解决模型自己想没想开的问题，没法解决外审截不截断的问题
+
+*****
+
+####  Eadric  
+##### 21672#       发表于 2026-12-1 15:40
+
+Antigravity额度重置了，爽
+
+*****
+
+####  纸皮  
+##### 21673#       发表于 2026-12-1 15:56
+
+看到人吹百度新出的这个：
+
+百度文心 Unlimited SVG 发布，实现像人类画师临摹作品的方式，一笔一画复刻原始图像，最终输出高度可编辑、可修改 SVG 矢量图。
+
+最更令人吃惊的是，这是个只有0.5B 激活参数的小模型，岂不是普通笔记本电脑就能部署了？！
+
+看了下示例，挺不错的：虽然平面图的示例还是漏了一些部分，但基本够用。照片级还原不指望但可以作为提示用，不知道能不能配合bananapro这种不太听话的模型能让它通点人性
+
+在我的实际工作里算是非常实用的功能<img src="static/image/smiley/face2017/077.png" referrerpolicy="no-referrer">
+
+*****
+
+####  hugosol  
+##### 21674#       发表于 2026-12-1 16:00
+
+要reset了就开始capacity了<img src="static/image/smiley/face2017/003.png" referrerpolicy="no-referrer">
+
+*****
+
+####  moekyo  
+##### 21675#       发表于 2026-12-1 16:00
+
+agy 可以通过 headless cli 来调用，不违反 tos 了
+
+*****
+
+####  Deco  
+##### 21676#       发表于 2026-12-1 16:00
+
+想要整个多个wb账号反代到dsh使用，这个项目靠谱吗？还是有别的推荐？
+
+niyouqianma/workbuddy2api-hub
+
+*****
+
+####  洛拉斯  
+##### 21677#       发表于 2026-12-1 16:13
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70569388&amp;ptid=2275806" target="_blank">SmterC 发表于 2026-12-1 14:36</a>
+
+昨天晚上尝试让大肥鱼官方渠道API开发之前做了一半的pixiv客户端
+
+pixiv嘛，肯定是有点NSFW的内容的，之前开 ...</blockquote>
+你提示词让大肥鱼别输出露骨的东西不就行了
+
+*****
+
+####  洛拉斯  
+##### 21678#       发表于 2026-12-1 16:14
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70569758&amp;ptid=2275806" target="_blank">Deco 发表于 2026-12-1 16:00</a>
+
+想要整个多个wb账号反代到dsh使用，这个项目靠谱吗？还是有别的推荐？
+
+niyouqianma/workbuddy2api-hub ...</blockquote>
+没必要啊，有风险，你微信号值钱不
+
+直接让dsh绑架wd就行了
+
+*****
+
+####  医生狼多  
+##### 21679#       发表于 2026-12-1 16:14
+
+新三连置计<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  Deco  
+##### 21680#       发表于 2026-12-1 16:19
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70569812&amp;ptid=2275806" target="_blank">洛拉斯 发表于 2026-12-1 16:14</a>
+没必要啊，有风险，你微信号值钱不
+
+直接让dsh绑架wd就行了</blockquote>
+那wb自动签到的也会有风险了？
+
+
+*****
+
+####  The_Ether_  
+##### 21681#       发表于 2026-12-1 16:29
+
+<img src="static/image/smiley/face2017/047.png" referrerpolicy="no-referrer">哈吉米的额度太神秘了吧，刚刚用了3%的周额度，过了几分钟倒吸变成1%了
+
+*****
+
+####  紧那罗  
+##### 21682#       发表于 2026-12-1 16:56
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70569382&amp;ptid=2275806" target="_blank">一牧月 发表于 2026-12-1 14:35</a>
+劲霸强
+
+目前我感觉就是长文写作一坨屎，别的都劲霸强
+
+但太谄媚了，我已经理解历史上那些昏君为何信任奸臣 ...</blockquote>
+哈基米后端不算很强吧。干活有点毛躁，其实还是能感觉出来细致程度不如做题区GPT的，但是GPT沟通太累了。
+我感觉比较合适的组合是和哈基米讨论定方案，GPT施工实施。不过一个很现实的问题是GPT（Astra）的额度少的夸张。
+所以现在实操我是哈基米干活，Astra审计。<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">
+
+*****
+
+####  洛拉斯  
+##### 21683#       发表于 2026-12-1 16:57
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70569827&amp;ptid=2275806" target="_blank">Deco 发表于 2026-12-1 16:19</a>
+
+那wb自动签到的也会有风险了？</blockquote>
+只要是客户端点击的没风险，那种脱离客户端用令牌签到的有风险
+
+*****
+
+####  Cirn09  
+##### 21684#       发表于 2026-12-1 17:00
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70569388&amp;ptid=2275806" target="_blank">SmterC 发表于 2026-12-1 14:36</a>
+昨天晚上尝试让大肥鱼官方渠道API开发之前做了一半的pixiv客户端
+
+pixiv嘛，肯定是有点NSFW的内容的，之前开 ...</blockquote>
+实测只有 dsh 会触发这个限制，其他 agent 反而没问题…<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
+
+—— 来自 HUAWEI VYG-AL00, Android 16, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
+*****
+
+####  xsummer  
+##### 21685#       发表于 2026-12-1 17:01
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70569758&amp;ptid=2275806" target="_blank">Deco 发表于 2026-12-1 16:00</a>
+
+想要整个多个wb账号反代到dsh使用，这个项目靠谱吗？还是有别的推荐？
+
+niyouqianma/workbuddy2api-hub ...</blockquote>
+dingminhua/dsh-connect-workbuddy 早就有啊
+
+*****
+
+####  pure_liquid  
+##### 21686#       发表于 2026-12-1 17:34
+
+现在Qoder下的Step 5已经会消耗额度了
+
+但是额度倍率被设置的很低，0.18x
+
+对比一下API价位差不多的GLM 5.3，消耗倍率是0.8x
+
+不知道是推广期，还是未来一直很低？
+
+*****
+
+####  justwul  
+##### 21687#       发表于 2026-12-1 17:42
+
+PUA 大肥鱼给我搓了个工作台，供大家批判。
+[https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2295184&amp;page=1&amp;extra=#pid70570108](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2295184&amp;page=1&amp;extra=#pid70570108)
+
+*****
+
+####  pure_liquid  
+##### 21688#       发表于 2026-12-1 17:43
+
+看到前一页有坛友提到Cursor
+
+有点好奇Cursor + Grok这个组合干活怎么样呢？
+
+感觉Grok现在讨论度是真低啊
+
+好像平时既看不到人夸它（不考虑NSFW方面），也看不到人喷它
+
+*****
+
+####  紧那罗  
+##### 21689#       发表于 2026-12-1 17:45
+
+<img src="https://img.stage1st.com/forum/202612/01/174422odiv03vm1izj1zwq.jpg" referrerpolicy="no-referrer">
+
+<strong>image-CAE98648.jpg</strong> (945.21 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-1 17:44 上传
+
+<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">让哈基米做的s1客户端离发布就差大肥龙审核这一步了
+
+*****
+
+####  真红之闪电  
+##### 21690#       发表于 2026-12-1 17:54
+
+在 pi 用 acp 挂反重力，开始回复所在地区不能使用 api，然后 gemini 使用正常，反重力模型都刷不出来，各位遇见过么？
+
+*****
+
+####  dark_saber  
+##### 21691#       发表于 2026-12-1 18:02
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70570155&amp;ptid=2275806" target="_blank">真红之闪电 发表于 2026-12-1 17:54</a>
+
+在 pi 用 acp 挂反重力，开始回复所在地区不能使用 api，然后 gemini 使用正常，反重力模型都刷不出来，各 ...</blockquote>
+你看看你的ip是不是已经被送中了，[https://policies.google.com/terms](https://policies.google.com/terms) 看看这里
+
+*****
+
+####  真红之闪电  
+##### 21692#       发表于 2026-12-1 18:25
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70570180&amp;ptid=2275806" target="_blank">dark_saber 发表于 2026-12-1 18:02</a>
+
+你看看你的ip是不是已经被送中了，https://policies.google.com/terms 看看这里</blockquote>
+刚试了下，又收到回复了……妈的，这个也太麻烦了……
+
+*****
+
+####  moekyo  
+##### 21693#       发表于 2026-12-1 19:22
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70570116&amp;ptid=2275806" target="_blank">justwul 发表于 2026-12-1 17:42</a>
+
+PUA 大肥鱼给我搓了个工作台，供大家批判。
+
+https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=229518 ...</blockquote>
+现在都追求 oneshot 唬人，你的 readme 一张截图都没，很容易太长不看的，你可以试试我这个技能改一下，加点截图啥的，会好很多（应该）[https://github.com/Zephinel/skil ... adme-craft/SKILL.md](https://github.com/Zephinel/skills/blob/main/skills/readme-craft/SKILL.md)
+
+﹍﹍﹍
+
+评分
+
+ 参与人数 2战斗力 +4
+
+|昵称|战斗力|理由|
+|----|---|---|
+
+ justwul + 2
+
+ hugosol + 2
+
+查看全部评分
+
+*****
+
+####  hugosol  
+##### 21694#       发表于 2026-12-1 19:34
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70570369&amp;ptid=2275806" target="_blank">moekyo 发表于 2026-12-1 19:22</a>
+
+现在都追求 oneshot 唬人，你的 readme 一张截图都没，很容易太长不看的，你可以试试我这个技能改一下， ...</blockquote>
+草，一直想弄个readme skill，感觉分享
+
+*****
+
+####  moekyo  
+##### 21695#       发表于 2026-12-1 19:45
+
+ 本帖最后由 moekyo 于 2026-12-1 19:46 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70570391&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-12-1 19:34</a>
+
+草，一直想弄个readme skill，感觉分享</blockquote>
+其实那个关于 copy 文案审查 和 skill enhance 也很爽的，特别是文案这个搭配哈基米用会有奇效<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+<img src="https://img.stage1st.com/forum/202612/01/194216w27tzhthst226to2.png" referrerpolicy="no-referrer">
+
+<strong>s1p-paste-1796125335486.png</strong> (144.17 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-1 19:42 上传
+
+*****
+
+####  Synopses6087  
+##### 21696#       发表于 2026-12-1 19:48
+
+被 4.1f 气哭了，让她帮我抓一个皇叔论坛，等了半个钟头回来发现她花了一千多万 token 和 edge 斗智斗勇还没拿到 cookie
+
+*****
+
+####  xsummer  
+##### 21697#       发表于 2026-12-1 19:52
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70569862&amp;ptid=2275806" target="_blank">The_Ether_ 发表于 2026-12-1 16:29</a>
+
+哈吉米的额度太神秘了吧，刚刚用了3%的周额度，过了几分钟倒吸变成1%了</blockquote>
+好像说是掉缓存会给你补回来
+
+*****
+
+####  qwased  
+##### 21698#       发表于 2026-12-1 20:06
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70570415&amp;ptid=2275806" target="_blank">Synopses6087 发表于 2026-12-1 19:48</a>
+被 4.1f 气哭了，让她帮我抓一个皇叔论坛，等了半个钟头回来发现她花了一千多万 token 和 edge 斗智斗勇还 ...</blockquote>
+用pi chrome插件，直接在当前浏览器窗口给agent操作页面的工具
+
+*****
+
+####  Nanachi  
+##### 21699#       发表于 2026-12-1 20:07
+
+我用的browser-mcp插件
+
+*****
+
+####  serj005  
+##### 21700#       发表于 2026-12-1 20:22
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70569968&amp;ptid=2275806" target="_blank">Cirn09 发表于 2026-12-1 17:00</a>
+实测只有 dsh 会触发这个限制，其他 agent 反而没问题…
+
+—— 来自 HUAWEI VYG-AL00, Android 16, 鹅球  ...</blockquote>
+我猜是因为ds的图片文件暂存服务，dsh自己的识图是会走ds官方文件服务器把图片暂存云端的，这样每次会话不会反复发送同样的图片上下文节省上传流量，没准这层文件服务器有审核机制。
+然后其它agent普遍没适配ds的图片暂存接口，每次对话都直发图片到模型，就不会触发这个审核。
+
+*****
+
+####  Milarvoz  
+##### 21701#       发表于 2026-12-1 20:32
+
+<blockquote>今天，我们正式开源 DeepInfer 在华为昇腾平台上的生产级推理代码。本次开源版本系统性地优化了核心算子、通信与内存管理、推理流程与任务调度等。</blockquote>
+https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg
+
+梁圣的恩情还不完
+
+—— 来自 samsung SM-S9380, Android 16, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
+*****
+
+####  Cirn09  
+##### 21702#       发表于 2026-12-1 20:37
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70570495&amp;ptid=2275806" target="_blank">serj005 发表于 2026-12-1 20:22</a>
+我猜是因为ds的图片文件暂存服务，dsh自己的识图是会走ds官方文件服务器把图片暂存云端的，这样每次会话 ...</blockquote>
+我这边测到的是模型输出关键词检测，输入不触发
+只要输出易恒泰域名就立即掐线，但不用 dsh 就没问题
+
+—— 来自 HUAWEI VYG-AL00, Android 16, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
+*****
+
+####  zypyong  
+##### 21703#       发表于 2026-12-1 20:41
+
+夸张哦， gpt就是依托垃圾。 deepseek做的架构方案都比它好一大截。哈基米更是神。 卡了半个月的BUG一下就弄好了
+
+*****
+
+####  serj005  
+##### 21704#       发表于 2026-12-1 20:49
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70570538&amp;ptid=2275806" target="_blank">Cirn09 发表于 2026-12-1 20:37</a>
+我这边测到的是模型输出关键词检测，输入不触发
+只要输出易恒泰域名就立即掐线，但不用 dsh 就没问题</blockquote>
+那是不是和dsh的log上传有关？有试过关api的log上传吗？
+
+*****
+
+####  一般市民  
+##### 21705#       发表于 2026-12-1 20:52
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70570516&amp;ptid=2275806" target="_blank">Milarvoz 发表于 2026-12-1 20:32</a>
+
+https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg
+
+梁圣的恩情还不完</blockquote>
+竞品应该是B300吧，差不多3换1，比之前泄露的“讲话”里的4换1还强点。
+
+*****
+
+####  asier  
+##### 21706#       发表于 2026-12-1 20:59
+
+竞品是B200
+
+*****
+
+####  拯救节操希灵宅  
+##### 21707#       发表于 2026-12-1 21:01
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70570572&amp;ptid=2275806" target="_blank">一般市民 发表于 2026-12-1 20:52</a>
+
+竞品应该是B300吧，差不多3换1，比之前泄露的“讲话”里的4换1还强点。</blockquote>
+感觉是b200，b300应该在prefill阶段的理论算力优势更大一些
+
+*****
+
+####  一牧月  
+##### 21708#       发表于 2026-12-1 21:08
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70570121&amp;ptid=2275806" target="_blank">pure_liquid 发表于 2026-12-1 17:43</a>
+
+看到前一页有坛友提到Cursor
+
+有点好奇Cursor + Grok这个组合干活怎么样呢？
+
+感觉Grok现在讨论度是真低啊</blockquote>
+4.8难产，4.7和旮旯马5.3五五开，考虑到XSI持有的卡量，纯废物来着
+
+*****
+
+####  牛魔大酬宾  
+##### 21709#       发表于 2026-12-1 21:09
+
+B200吗，查了一下B300在大模型推理上比B200强很多，只能说任重道远啊
+
+*****
+
+####  cscbzcbz  
+##### 21710#       发表于 2026-12-1 21:22
+
+伟大，所以4.1pro到底啥时候来
+
+[论坛助手,iPhone](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2029836)
+
+*****
+
+####  Sunyalche  
+##### 21711#       发表于 2026-12-1 21:25
+
+差不多, 纸面性能四倍, 优化完3倍, 公开价格单卡大概b200 25%到50%, 只能说市场定价刚好
+
+稳定性功耗肯定还是差点, 但考虑现在b200什么的只能靠黑市, 黑市价格又暴涨, 国产卡现在经济效益至少能看了
+
+*****
+
+####  hhz1213  
+##### 21712#       发表于 2026-12-1 21:28
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70570180&amp;ptid=2275806" target="_blank">dark_saber 发表于 2026-12-1 18:02</a>
+你看看你的ip是不是已经被送中了，https://policies.google.com/terms 看看这里</blockquote>
+<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">救命，我看了下是米国没问题，但打开哈基米app也是提示地区不可用了，之前完全正常
+
+—— 来自 OnePlus PJD110, Android 17, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
+*****
+
+####  qwased  
+##### 21713#       发表于 2026-12-1 21:29
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70570661&amp;ptid=2275806" target="_blank">hhz1213 发表于 2026-12-1 21:28</a>
+救命，我看了下是米国没问题，但打开哈基米app也是提示地区不可用了，之前完全正常
+
+—— 来自 OnePlus P ...</blockquote>
+注意系统时区，现在时区和ip不符也会快速风控了
+
+*****
+
+####  qz66618  
+##### 21714#       发表于 2026-12-1 21:38
+
+<img src="https://img.stage1st.com/forum/202612/01/213821uwo1bjh8ppxll4jw.png" referrerpolicy="no-referrer">
+
+<strong>image.png</strong> (33.04 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-1 21:38 上传
+
+这话是暗示4.1pro要来了吗，一定是的吧<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+*****
+
+####  moekyo  
+##### 21715#       发表于 2026-12-1 21:54
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70570697&amp;ptid=2275806" target="_blank">qz66618 发表于 2026-12-1 21:38</a>
+
+这话是暗示4.1pro要来了吗，一定是的吧</blockquote>
+这句的重点不是，饭到嘴边了，抄吧<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">虽然各家架构不同需要适配
+
+*****
+
+####  heemoon  
+##### 21716#       发表于 2026-12-1 21:59
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70570663&amp;ptid=2275806" target="_blank">qwased 发表于 2026-12-1 21:29</a> 注意系统时区，现在时区和ip不符也会快速风控了</blockquote>
+现在已经那么畜生了么。。。还好我一直用的新加坡ip
+
+[论坛助手,iPhone](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2029836)
+
+*****
+
+####  千千千千鸟  
+##### 21717#       发表于 2026-12-1 22:03
+
+提示: 作者被禁止或删除 内容自动屏蔽
+
+*****
+
+####  飞剪号  
+##### 21718#       发表于 2026-12-1 22:03
+
+如果ds就此再也不出模型，而是一直卷部署……
+
+*****
+
+####  warlock228  
+##### 21719#       发表于 2026-12-1 22:29
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70570773&amp;ptid=2275806" target="_blank">千千千千鸟 发表于 2026-12-1 22:03</a>
+
+哈基米风控这么严重？那看来还是chatgpt比较宽松。基本上订阅和使用没遇到任何阻碍。 ...</blockquote>
+哈基米甚至你梯子不好用都用不了，gpt随便一把烂梯子就随便用了
+
+*****
+
+####  紧那罗  
+##### 21720#       发表于 2026-12-1 22:37
+
+哈基米严吗，我几个新注册的号蹭土区会员都是随便蹬的<img src="static/image/smiley/face2017/035.png" referrerpolicy="no-referrer">
+
+
+*****
+
+####  Awanano  
+##### 21721#       发表于 2026-12-1 22:39
+
+我还在想要不要搞gemini，现在全员吹有点太魔了，之后百分百大降智力，简单试用一下公司的差不多得了
+
+主要DSH这边我刚搞好配置gpt/c都爽用，没那么不堪
+
+*****
+
+####  LANGWANG  
+##### 21722#       发表于 2026-12-1 22:46
+
+我现在按月订阅gemini。就等梁圣新模型发布。<img src="static/image/smiley/face2017/003.png" referrerpolicy="no-referrer">
+
+[论坛助手,iPhone](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2029836)
+
+*****
+
+####  临界点  
+##### 21723#       发表于 2026-12-1 22:51
+
+ 本帖最后由 临界点 于 2026-12-1 22:53 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70570606&amp;ptid=2275806" target="_blank">牛魔大酬宾 发表于 2026-12-1 21:09</a>
+
+B200吗，查了一下B300在大模型推理上比B200强很多，只能说任重道远啊</blockquote>
+960明年初就有了  考虑到制程差这么多 已经很强了   再说了 这东西不能看单卡的  要看集群的  这块华为强不少的
+
+*****
+
+####  德尔惠净水器  
+##### 21724#       发表于 2026-12-1 22:52
+
+百度的 svg 生成模型
+
+<img src="https://img.stage1st.com/forum/202612/01/225239vdfdq9ttapp13l18.jpg" referrerpolicy="no-referrer">
+
+<strong>mmexport1796121098873.jpg</strong> (146.3 KB, 下载次数: 0)
+
+下载附件
+
+由手机上传
+2026-12-1 22:52 上传
+
+*****
+
+####  芜湖挨宰  
+##### 21725#       发表于 2026-12-1 22:53
+
+话说 GPT 垃圾到底是因为隐形封控了所有中国账号，还是全世界都觉得垃圾？
+
+为啥觉得会比以前差这么多？
+
+*****
+
+####  临界点  
+##### 21726#       发表于 2026-12-1 22:55
+
+这是位图转矢量啊  这种图本来就不好转
+
+*****
+
+####  德尔惠净水器  
+##### 21727#       发表于 2026-12-1 23:04
+
+<blockquote>临界点 发表于 2026-12-1 22:55
+这是位图转矢量啊  这种图本来就不好转</blockquote>
+感觉效果还行，这模型还是基于 deepseek ocr 构建的，只有 3.5b 的参数
+
+*****
+
+####  月海的秋鸟  
+##### 21728#       发表于 2026-12-1 23:06
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70570932&amp;ptid=2275806" target="_blank">芜湖挨宰 发表于 2026-12-1 22:53</a>
+
+话说 GPT 垃圾到底是因为隐形封控了所有中国账号，还是全世界都觉得垃圾？
+
+为啥觉得会比以前差这么多？ ...</blockquote>
+强无敌啊，哪里垃圾了<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer"> 不管是写代码的架构能力  测试的完善程度  幻觉率  记忆能力 感觉全是黑科技水平
+
+*****
+
+####  qwased  
+##### 21729#       发表于 2026-12-1 23:08
+
+gpt的许愿能力不行才被喷，需要哈基米翻译官抽他<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+*****
+
+####  JasonBourne  
+##### 21730#       发表于 2026-12-1 23:37
+
+ 本帖最后由 JasonBourne 于 2026-12-1 23:40 编辑 
+
+gpt的后端代码能力是一直是断档第一，oai从5.6开始一路都在优化模型效率，6.2sol和astra的token效率也是顶级，平均任务消耗token是另外两家的1/3还少。
+
+从订阅额度等价的api金额来说，oai一直都比A\低不少，但是由于效率高，200刀订阅实际用起来和A\并没有太大区别。
+
+然而，高智能以及token高效率本身是有负作用的，最显著的情况就是不说人话，信息密度高导致可读性极差，过度防御可能也是连带出来的问题。
+
+现在用gpt的最佳方法就是不要人直接和gpt对话，让gemini去指挥它，gpt当个力工就行。<img src="static/image/smiley/face2017/049.png" referrerpolicy="no-referrer">
+
+然后这就涉及到多agent、多harness的调度问题了，因为gemini严格防反代，没有很好的在codex里的使用渠道，所以这段时间类似orca、paseo、t3code这样的多harness编排器（或者营销号说的ADE）才这么火。
+
+*****
+
+####  scorbian  
+##### 21731#       发表于 2026-12-1 23:53
+
+所以现在日常workbuddy办公哪个大模型好点，之前开了千问的token plan接api进去用，感觉3.7plus变蠢了用回大肥鱼了
+
+*****
+
+####  warlock228  
+##### 21732#       发表于 2026-12-2 00:09
+
+ 本帖最后由 warlock228 于 2026-12-2 00:11 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70570932&amp;ptid=2275806" target="_blank">芜湖挨宰 发表于 2026-12-1 22:53</a>
+
+话说 GPT 垃圾到底是因为隐形封控了所有中国账号，还是全世界都觉得垃圾？
+
+为啥觉得会比以前差这么多？ ...</blockquote>
+交流困难，5代开始现在6代达到大成阶段，用户打给他的消息稍微模糊点的她就糊弄，得清晰明确指令之下遵循性才好，同时她说的话也令人费解，双向的难沟通
+
+不怎么发散就是所谓的许不了愿你说啥她做啥得点子好有基础，这点见仁见智，你也不想项目开发到后面变成claude的项目不是你的项目导致你无法掌舵吧，当然有些人无所谓就是
+
+基础额度是御三家最少，之前全靠tibo狂按重置按钮才算是有得放开蹬，现在tibo按的少了，12还得合并进一步收紧，工作量大比较吃紧可能要开100pro以上
+
+其实都不是什么硬伤吧，最主要对国内途径她算是御三家最宽容的随便一把烂梯子上去就是蹬不用担心号出问题，能被OAI封号的多半是神人中的神人干了神事，多和她共事自然就能看懂龙语最少我是这样的，可以和chat龙聊天治疗精神创伤，现在最新的chat龙还是很会哄人的
+
+如果实在不想懂龙语还是建议极其猫比较稳妥，毕竟astra虽强但是日常工作没这个极限需求极其猫都做得好何必受罪不是
+
+*****
+
+####  moekyo  
+##### 21733#       发表于 2026-12-2 00:16
+
+感觉这次哈基米这次重置之后，额度掉得飞起啊，不到一下就 5 小时限额就到了，这背后又是改了什么东西<img src="static/image/smiley/face2017/004.gif" referrerpolicy="no-referrer">
+
+*****
+
+####  cyberalogo  
+##### 21734#       发表于 2026-12-2 00:26
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70571123&amp;ptid=2275806" target="_blank">scorbian 发表于 2026-12-1 23:53</a>
+所以现在日常workbuddy办公哪个大模型好点，之前开了千问的token plan接api进去用，感觉3.7plus变蠢了用回 ...</blockquote>
+现在workbuddy上的HY4 FLASH免费，你不去蹬一下？<img src="static/image/smiley/face2017/049.png" referrerpolicy="no-referrer">
+
+*****
+
+####  nxmonitor  
+##### 21735#       发表于 2026-12-2 00:29
+
+<img src="https://img.stage1st.com/forum/202612/02/002857d7w1l3rrmem3w6z0.png" referrerpolicy="no-referrer">
+
+<strong>924639127224927BC33A4E106536B5E8.png</strong> (179.04 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-2 00:28 上传
+
+虽然说的是SM100，但实际对标的很可能是B300
+
+*****
+
+####  冤枉呐  
+##### 21736#       发表于 2026-12-2 00:30
+
+现在anyrouter大善人都不给用了吗？都是  分组 default 下模型 无可用渠道
+
+*****
+
+####  The_Ether_  
+##### 21737#       发表于 2026-12-2 03:43
+
+今天用neon来指挥dsv4.1感觉不错，按照谷歌公布的封号规则好像也不会吃ban？
+
+*****
+
+####  四氧化三铅  
+##### 21738#       发表于 2026-12-2 06:37
+
+我发现日本人特别中意千问小模型，x上各种喊要qwen4 27b 还是x的推流算法问题？
+
+*****
+
+####  飞剪号  
+##### 21739#       发表于 2026-12-2 07:30
+
+亚马逊新出一个开源模型Ergo，性能超过kimi k3.1
+
+有没有尝鲜的？
+
+<img src="https://img.stage1st.com/forum/202612/02/073049mklfzeizbznlinio.jpg" referrerpolicy="no-referrer">
+
+<strong>3D702801446297C8D7BF4669595865C3.jpg</strong> (30.29 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-2 07:30 上传
+
+<img src="https://img.stage1st.com/forum/202612/02/073049swxorh7crlf6zj97.jpg" referrerpolicy="no-referrer">
+
+<strong>545837F03795F5AD23D9020E97CBCABA.jpg</strong> (34.63 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-2 07:30 上传
+
+*****
+
+####  SmterC  
+##### 21740#       发表于 2026-12-2 08:07
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70570495&amp;ptid=2275806" target="_blank">serj005 发表于 2026-12-1 20:22</a>
+我猜是因为ds的图片文件暂存服务，dsh自己的识图是会走ds官方文件服务器把图片暂存云端的，这样每次会话 ...</blockquote>
+原来如此，我还以为是图片触发了外审，原来是易恒泰相关的代码撞**了啊
+
+—— 来自 vivo V2307A, Android 16, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
+*****
+
+####  泰坦失足  
+##### 21741#       发表于 2026-12-2 08:19
+
+前几天ChatGPT Dot无法通过Chrome的ChatGPT插件走Debug路线控制Chrome了。Work和Codex里@Chrome依然能正常工作。今天自己又好了。
+
+以后Chat/Work合并额度后还得指望Dot来操作浏览器自动化工作呢。而且随时掏出手机的ChatGPT默认是Dot，然后说“你控制我的电脑查看xxx”或者“你用我电脑的SSH配置去XXX服务器检查XXX”比ChatGPT移动-Codex方便一些。过去ChatGPT的Remote Codex还时不时无法连接
+
+*****
+
+####  andychen  
+##### 21742#       发表于 2026-12-2 08:44
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70570884&amp;ptid=2275806" target="_blank">Awanano 发表于 2026-12-1 22:39</a>
+
+我还在想要不要搞gemini，现在全员吹有点太魔了，之后百分百大降智力，简单试用一下公司的差不多得了
+
+主要D ...</blockquote>
+月费订阅，能用就续，垃圾了断供完事
+
+*****
+
+####  andychen  
+##### 21743#       发表于 2026-12-2 08:47
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70571187&amp;ptid=2275806" target="_blank">moekyo 发表于 2026-12-2 00:16</a>
+
+感觉这次哈基米这次重置之后，额度掉得飞起啊，不到一下就 5 小时限额就到了，这背后又是改了什么东西 ...</blockquote>
+风控加强了，我的一个日本IP直接被拉黑，可能和这波日本学生号有关。现在换了欧洲的干净IP跑
+
+另外agy更新了版本后用--agent指令加载自定义agents.md会算4倍用量，只能说google日常不当人<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  squallx2  
+##### 21744#       发表于 2026-12-2 08:51
+
+<img src="static/image/smiley/face2017/126.png" referrerpolicy="no-referrer">玛德TIBO我重置呢？ 咕咕咕？
+
+*****
+
+####  andychen  
+##### 21745#       发表于 2026-12-2 08:52
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70570932&amp;ptid=2275806" target="_blank">芜湖挨宰 发表于 2026-12-1 22:53</a>
+
+话说 GPT 垃圾到底是因为隐形封控了所有中国账号，还是全世界都觉得垃圾？
+
+为啥觉得会比以前差这么多？ ...</blockquote>
+GPT一直都不垃圾，哪怕是最近被喷的6.2系列我都觉得挺好的。实际上6.2系列在不说人话和过度防御的问题上还有所改善
+
+GPT6系列模型最大的问题是人机沟通效率低，尤其是目标比较大的时候需要模型自主构筑细节实现，这时候一旦出了问题GPT不会像Google的模型给你具体解释细节，或者像Anthropic的模型直接自己解决，而是给你扔几句非常精炼的话问你怎么办，你要是不自己去刨细节就会觉得在看天书
+
+*****
+
+####  bartholo4  
+##### 21746#       发表于 2026-12-2 09:02
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70571698&amp;ptid=2275806" target="_blank">andychen 发表于 2026-12-2 08:47</a>
+风控加强了，我的一个日本IP直接被拉黑，可能和这波日本学生号有关。现在换了欧洲的干净IP跑
+
+另外agy更 ...</blockquote>
+四倍这个回滚了吧
+不过那三四天多用出去的额度怕是不会退回来
+
+—— 来自 Xiaomi M332BF, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  andychen  
+##### 21747#       发表于 2026-12-2 09:35
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70571781&amp;ptid=2275806" target="_blank">bartholo4 发表于 2026-12-2 09:02</a>
+
+四倍这个回滚了吧
+
+不过那三四天多用出去的额度怕是不会退回来</blockquote>
+四倍额度这事就离谱
+
+一个官方支持的功能把定价涨了这么多，没有事前沟通没有事后公告，居然是在github的issue区里一个官方工作人员不咸不淡一句话爆出来的
+
+要是不回滚直接吃官司了
+
+*****
+
+####  StrangerJ  
+##### 21748#       发表于 2026-12-2 09:46
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70571076&amp;ptid=2275806" target="_blank">JasonBourne 发表于 2026-12-1 23:37</a>
+gpt的后端代码能力是一直是断档第一，oai从5.6开始一路都在优化模型效率，6.2sol和astra的token效率也是顶 ...</blockquote>
+真的吗，昨天neon刚把我astra6.2写的一个数据提取脚本运行时间从90分钟优化到10分钟<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+—— 来自 OPPO PKU110, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  bartholo4  
+##### 21749#       发表于 2026-12-2 09:53
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70572032&amp;ptid=2275806" target="_blank">StrangerJ 发表于 2026-12-2 09:46</a>
+
+真的吗，昨天neon刚把我astra6.2写的一个数据提取脚本运行时间从90分钟优化到10分钟
+
+—— 来自 OPPO PKU ...</blockquote>
+你要记得问他嘴But what's the price?<img src="static/image/smiley/face2017/031.png" referrerpolicy="no-referrer">
+
+*****
+
+####  squallx2  
+##### 21750#       发表于 2026-12-2 09:53
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70572032&amp;ptid=2275806" target="_blank">StrangerJ 发表于 2026-12-2 09:46</a>
+
+真的吗，昨天neon刚把我astra6.2写的一个数据提取脚本运行时间从90分钟优化到10分钟
+
+—— 来自 OPPO PKU ...</blockquote>
+经典简单任务过度工程 这两互相审是最好的 互补性很高
+
+*****
+
+####  StrangerJ  
+##### 21751#       发表于 2026-12-2 10:00
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70572076&amp;ptid=2275806" target="_blank">squallx2 发表于 2026-12-2 09:53</a>
+经典简单任务过度工程 这两互相审是最好的 互补性很高</blockquote>
+离谱的是我在astra上已经命令他想办法优化过一次了，因为跑的实在太慢了，结果还能优化这么多我真没想到
+
+—— 来自 OPPO PKU110, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  zkjqw139  
+##### 21752#       发表于 2026-12-2 10:13
+
+很多人骂视频模型，只停留在“物理不对、手画崩了”这种表象上，觉得多堆点算力和数据就能解决；但实际上，diffusion based的视频模型有两个更深层次的问题：不可局部编辑（改一处全盘重来）和无法接入 LLM 的工具调用闭环（MCP 式控制）。这些根本不是 Scale 能解决的，而是数学表征和系统接口上的结构性缺陷
+
+1. 缺乏“中间表示（IR）”，编辑的雅可比矩阵是稠密的
+
+在软件工程和传统图形学里，无论是写代码（AST）、做网页（DOM）还是做 3D 场景（Scene Graph），系统之所以能被反复打磨，核心在于它有一层显式的、因子化的中间表示（Intermediate Representation）。
+
+在这个中间表示里，各个实体和属性是正交（orthogonal）的：你把杯子往左移 5 厘米，或者把灯光的色温调暖 500K，这个修改的影响范围严格局限于对应的节点，角色的脸、背景的墙绝对不会跟着发生随机形变。
+
+而 Diffusion 模型本质上是一个跳过了 IR、直接端到端输出光栅化结果的随机编译器。
+
+它在一个高度耦合的连续潜空间（latent space）里做全局时空去噪。因为全注意力机制让所有 Token 互相纠缠，你对 Prompt 做任何微调，去噪轨迹从 t=T 开始就会分叉——编辑操作对画面的影响矩阵是稠密的，而不是稀疏的。
+
+哪怕现在搞出一堆 Inpainting、ControlNet、FlowEdit 之类的补丁，本质上都像是在直接拿十六进制编辑器去改一个已经编译好的二进制文件，或者在合完图层的 JPG 上强行涂抹。它违背了工程上最基本的局部性（locality）原则
+
+2. 破坏了 Agent 闭环最需要的单调收敛
+
+为什么 LLM 写代码、调 MCP、操作 Blender 这种工作流能跑出极高的上限？因为 Agentic Loop（感知 -&gt;决策 -&gt; 修改 -&gt; 验证）能成立，依赖工具具备三个底层特性：
+
+-  状态可读（Inspectable）：LLM 可以直接拉取当前场景树，精确知道摄像机在 (0, 1.5, -5)、焦距 35mm、人物第 40 帧在转身。
+
+-  修改确定（Deterministic）： 调用一次 move_camera(dx=+0.5)，结果是可预期的，不会顺带把主角的衣服颜色给换了。
+
+-  误差单调收敛（Monotonic Convergence）： 改完第一轮，截图看一眼觉得构图偏左，第二轮微调一下，系统状态是严格逼近目标的。
+
+换成 Diffusion 模型，LLM 面对的就变成了一个无状态的随机黑盒。
+
+LLM 没法像调用 MCP 一样发出精确的状态变更指令，它唯一能做的工具调用其实就是 reroll(prompt="请保持刚才一切不变，只把杯子往左移一点")。
+
+这会导致 Agent 闭环彻底崩溃：第一轮修好了杯子，手崩了；第二轮把脸锁住了，光影漂移了。每一次迭代都在引入新的随机回归，梯度下降退化成了随机游走（Random Walk）。这就是为什么给 LLM 一套 Node.js + Blender/Three.js 的 API，它宁可老老实实写几百行代码去搭场景，也不想一个又一个prompt的尝试
+
+3. “压缩再压缩”的信息论陷阱
+
+通过 Prompt 生成视频本质上是压缩再压缩信息
+
+如果把整个生成视频的链路的画出来，会发现它极其荒谬：
+
+1. 第一次有损压缩： 创作者或 LLM 脑海里有一个高维的 3D 时空构想（几何、动线、光影、节奏），必须先被强行拍扁成一维的、带宽极低的自然语言（Prompt）。大量精确的空间与因果信息在这一步直接丢失。
+
+2. 第二次统计平均与幻觉重构： 文本编码器把 Prompt 再压成条件向量，丢给 Diffusion；模型只能靠训练集的统计先验去“脑补”缺失的 99% 的结构信息。
+
+3. 如果要让 LLM 迭代修改，还要再来第三次压缩： VLM 把生成的视频像素重新压缩成 Token 去“看”，再试图用自然语言描述“哪里不对”（Diff），再塞回文本接口重新抽卡。
+
+信息在“高维结构 -&gt; 1D 文本 -&gt; 潜空间概率分布 -&gt; 像素 -&gt; VLM 文本”之间反复过筛子，信噪比每转一圈就掉一个数量级
+
+相比之下，LLM 写代码调 Blender 走的是完全不同的压缩路线——程序化/符号化压缩（类似柯尔莫哥洛夫复杂度）。几行代码虽然字节数也很少，但它对几何、物理和时序的描述是无损且可精确展开的，而不是靠概率分布去猜
+
+*****
+
+####  紧那罗  
+##### 21753#       发表于 2026-12-2 10:21
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70572119&amp;ptid=2275806" target="_blank">StrangerJ 发表于 2026-12-2 10:00</a>
+
+离谱的是我在astra上已经命令他想办法优化过一次了，因为跑的实在太慢了，结果还能优化这么多我真没想到
+
+ ...</blockquote>
+gpt的问题是啥事都要给你上称掂量掂量
+
+哈基米正好相反 干活毛毛躁躁 哪怕做烂了也要给你端出来一个一眼就很行的结果
+
+所以这两互补挺好的 让大肥龙狠狠拷打哈基米<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+*****
+
+####  squallx2  
+##### 21754#       发表于 2026-12-2 10:21
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70572119&amp;ptid=2275806" target="_blank">StrangerJ 发表于 2026-12-2 10:00</a>
+
+离谱的是我在astra上已经命令他想办法优化过一次了，因为跑的实在太慢了，结果还能优化这么多我真没想到
+
+ ...</blockquote>
+<img src="static/image/smiley/face2017/049.png" referrerpolicy="no-referrer">GPT语义里的优化可能跟你想的不一样 要明确说明提速 减少门禁 减少不必要的过度验证
+
+*****
+
+####  hugosol  
+##### 21755#       发表于 2026-12-2 10:26
+
+实际上我对自己用大模型生成的代码有两个要求：
+
+1. 大部分会话执行前用grilling对齐目标
+
+2. 核心代码的运作方式我能用脑子模拟运行一遍
+
+基本上就没有觉得哪个大参数的模型有很难用的<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">
+
+特别是第2点，就算方案一开始不是自己想的，也会要求大模型解释清楚
+
+一旦许愿太多我就会发现代码库开始在我脑子里变得混沌，然后就会失去设计的方向
+
+这时候开始重构，开始去理解代码（也不需要自己看，让agent解释给我听就行），然后指导模型解决几个它卡住的问题，这时候就有一种大脑变清爽的感觉
+
+现在用LLM写代码仿佛就像背后有个SAN值系统似的<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  matthewsteel  
+##### 21756#       发表于 2026-12-2 10:28
+
+大家的gpt reset了么，我已经去找大肥鱼温存好一会了。
+
+*****
+
+####  泰坦失足  
+##### 21757#       发表于 2026-12-2 10:32
+
+给一个模糊的idea，Astra Max： 30秒给了个意见回复，来回几次后都不认同AI给的解决方案和评估方法。
+
+同样给了Fable Max，在那里转了17分钟后吐出来一个“你的idea我理解你在说xxx，你之前的实验数据已经有了xxx数据和结果，我帮你补全了xxx代码，这里是如果按你idea做的话具体的结果xxx”
+
+固然是比Astra好，但是麻烦先找我确认下吧，我自己对这个idea都没确定呢
+
+*****
+
+####  wing130083  
+##### 21758#       发表于 2026-12-2 10:44
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70569804&amp;ptid=2275806" target="_blank">洛拉斯 发表于 2026-12-1 16:13</a>
+
+你提示词让大肥鱼别输出露骨的东西不就行了</blockquote>
+不行，同款问题我也遇到了，想让他写个pc版的ehviewer，直接报错。而且这个会话跟他说什么都报错
+
+*****
+
+####  andychen  
+##### 21759#       发表于 2026-12-2 10:51
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70572256&amp;ptid=2275806" target="_blank">紧那罗 发表于 2026-12-2 10:21</a>
+
+gpt的问题是啥事都要给你上称掂量掂量
+
+哈基米正好相反 干活毛毛躁躁 哪怕做烂了也要给你端出来一个一眼就 ...</blockquote>
+我现在是反过来，让GPT先写代码然后扔给Gemini减肥
+
+*****
+
+####  hugosol  
+##### 21760#       发表于 2026-12-2 10:58
+
+ 本帖最后由 hugosol 于 2026-12-2 11:01 编辑 
+
+[https://www.youtube.com/watch?v=ZBTegd8DUZM](https://www.youtube.com/watch?v=ZBTegd8DUZM)
+
+推荐一下这个视频，AI时代我最喜欢的两位大神，两种思想的碰撞让我脑子里一些模糊的概念变得越来越清晰
+
+Matt一直在问Mario他们有没有什么特别的开发技巧，魔法提示词之类的，怎么去设计pi的
+
+Mario就说，哦，没有什么特别的，就是保持pi的核心代码一直在我脑子里，然后用鞭子去抽LLM就行了（大意如此<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">
+
+他后面也补充说了自己就是做原型然后不停迭代
+
+因为Matt一直在研究那种通用的开发流程，不停地从传统软件工程领域汲取营养，大概会对Mario这种近乎“古法”的开发方式感到相当惊讶
+
+Matt跟lauren的路线是用那种形而上的思维，去追求软件开发的圣杯，但其实他们在AI时代之前积累的实际开发经验并没有丢掉，所以他们设计的东西再怎么自动档，没有足够开发经验的初学者还是会用不来
+
+反倒是Mario那种原始的方式会训练自己构筑对应的心智模型（尽管可能也没有实际去写代码），我觉得这可能是未来初级程序员学会怎么打好基本功的一个方法
+
+而且最让人兴奋的是，AI时代最具有创造力之一的产品就是用这种方式打磨出来，古法编程没有死
+
+
+*****
+
+####  芜湖挨宰  
+##### 21761#       发表于 2026-12-2 11:04
+
+ 本帖最后由 芜湖挨宰 于 2026-12-2 11:06 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70571728&amp;ptid=2275806" target="_blank">andychen 发表于 2026-12-2 08:52</a>
+GPT一直都不垃圾，哪怕是最近被喷的6.2系列我都觉得挺好的。实际上6.2系列在不说人话和过度防御的问题上 ...</blockquote>
+我一不写代码，二不写文，只做视频。
+
+在我这里 codex 就是最垃圾一档。照着模板抄都抄不好，astra 就是睁眼瞎，没救的。换了反重力一遍过。astra 给 goal 迭代也没用，除非换反重力审查把关。
+
+我感觉肯定astra砍算力了。你不指出问题，他就看不出来。关键是你指出问题，他也不一定能修好，明明没修好他又告诉你修好了。你得再指出问题再让他修。这折磨几次我就觉得自己是傻逼。我换反重力了
+
+*****
+
+####  stanzgy  
+##### 21762#       发表于 2026-12-2 11:11
+
+不知道为什么都说gpt不好沟通，我用起来最大问题就是慢，另外前端审美差点，其他沟通并没有感觉有太大问题。嫌防御性高无非是多加几句prompt/多一两轮对话让skip&amp;ignore就完了，订阅没claude耐用但是天天reset，模型本身挺好用的。
+
+*****
+
+####  heemoon  
+##### 21763#       发表于 2026-12-2 11:14
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70572514&amp;ptid=2275806" target="_blank">芜湖挨宰 发表于 2026-12-2 11:04</a> 我一不写代码，二不写文，只做视频。  在我这里 codex 就是最垃圾一档。照着模板抄都抄不好，astra 就是 ...</blockquote>
+做视频确实，gpt上了各种skill和提示词都不行，直接照抄大概平均改个5-10版能模仿60%（当然比大肥鱼啥的还是好很多），总之就是完全没有灵性（尤其原创的搭配视频的音乐不如哈基米一根
+
+[论坛助手,iPhone](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2029836)
+
+*****
+
+####  hugosol  
+##### 21764#       发表于 2026-12-2 11:15
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70572327&amp;ptid=2275806" target="_blank">泰坦失足 发表于 2026-12-2 10:32</a>
+
+给一个模糊的idea，Astra Max： 30秒给了个意见回复，来回几次后都不认同AI给的解决方案和评估方法。
+
+同样 ...</blockquote>
+其实讨论阶段思考强度反而不要开那么高，雷霆大思考除了反馈时间变长，还有一个坏处是token消耗会更多，上下文腐化更快，如果一开始的方向不对你能修正的次数就变少了
+
+Astra的话我一般用medium是最舒服的，max是给one shot测试跑分用的
+
+*****
+
+####  andychen  
+##### 21765#       发表于 2026-12-2 11:18
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70572514&amp;ptid=2275806" target="_blank">芜湖挨宰 发表于 2026-12-2 11:04</a>
+
+我一不写代码，二不写文，只做视频。
+
+在我这里 codex 就是最垃圾一档。照着模板抄都抄不好，astra 就是 ...</blockquote>
+做视频啊，那GPT确实拉完了。直接Gemini吧
+
+*****
+
+####  LeoDT  
+##### 21766#       发表于 2026-12-2 11:22
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70572475&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-12-2 10:58</a>
+
+https://www.youtube.com/watch?v=ZBTegd8DUZM
+
+推荐一下这个视频，AI时代我最喜欢的两位大神，两种思想的碰 ...</blockquote>
+看pi那俩人的周末聊天就能感觉到他们是轻流程那派的，想想古法时代的各种工作流程，适合的是有规模的团队，小团队不需要这些东西。以前所谓小步快跑，我觉得更适合AI时代的人+AI的“小团队”。
+
+做自己想做的东西最好的办法就是和AI结对，需要动脑子需要思考，事无巨细的参与。只有做无所谓的随便做做的小东西可以纯当老板，但是纯当老板不就是古法时代最经典的“老板SB”的结局。
+
+工作这么多年，我不信纯当老板能做出好东西，亲力亲为彻底了解你做的东西是做出好东西的唯一途经。
+
+*****
+
+####  StrangerJ  
+##### 21767#       发表于 2026-12-2 11:26
+
+ 本帖最后由 StrangerJ 于 2026-12-2 11:30 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70572259&amp;ptid=2275806" target="_blank">squallx2 发表于 2026-12-2 10:21</a>
+GPT语义里的优化可能跟你想的不一样 要明确说明提速 减少门禁 减少不必要的过度验证 ...</blockquote>
+我重点强调了一定不允许加额外的检验，结果还剩下一堆，什么每次运行都要做整个库代码的sha256检验，什么一个流程里的3个步骤对同一个压缩包解压缩3次来验证里面的内容<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">看到这些我都绷不住了
+
+—— 来自 OPPO PKU110, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  UncleDracula  
+##### 21768#       发表于 2026-12-2 11:44
+
+Google的AI studio可以直连了？我看了好几眼，梯子没开的，IP也是本地的
+
+*****
+
+####  奈落的孤火花  
+##### 21769#       发表于 2026-12-2 11:50
+
+<blockquote>一牧月 发表于 2026-12-1 14:35
+劲霸强
+
+目前我感觉就是长文写作一坨屎，别的都劲霸强
+
+但太谄媚了，我已经理解历史上那些昏君为何信任奸臣 ...</blockquote>
+长文写作一坨屎吗，是指写的太散？还是太口语化？还是啥，有啥推荐的写文的模型吗，Kimi？
+
+*****
+
+####  奈落的孤火花  
+##### 21770#       发表于 2026-12-2 11:53
+
+<blockquote>紧那罗 发表于 2026-12-1 16:56
+哈基米后端不算很强吧。干活有点毛躁，其实还是能感觉出来细致程度不如做题区GPT的，但是GPT沟通太累了。 ...</blockquote>
+Sol 干后端就够了吧？感觉 Sol 就是一个小型的 Astra，也没小多少，没发现后端开发有什么是 Astra 才能干， Sol 干不了的，或者干得很差的。
+
+*****
+
+####  hugosol  
+##### 21771#       发表于 2026-12-2 12:20
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70572612&amp;ptid=2275806" target="_blank">LeoDT 发表于 2026-12-2 11:22</a>
+
+看pi那俩人的周末聊天就能感觉到他们是轻流程那派的，想想古法时代的各种工作流程，适合的是有规模的团队 ...</blockquote>
+我倒不是觉得工作流程不重要，就算小团队和个人开发，工作流程也能让你的产出质量得到提高
+
+而且AI的软件工程知识不比人类少，只是目前人类对LLM的软件工程能力开发不足十分之一，所以大家都想往这个方向挖掘，看有什么魔法提示词能让AI像人类架构师一样思考
+
+但Mario和Armin在AI时代之前就已经积累了大量开发经验了，他们属于那种在自己的领域就算LLM再强也不会比自己强，所以根本不需要什么开发流程，就依靠自己的工程直觉去做就行了，而且也不需要像matt那样把自己的方法系统地梳理出来教给更多人
+
+pi本身的极简主义也非常契合这种思维，Mario也不需要为了满足用户需求塞一些不优雅的设计进去，直接键盘给你自己做，这一点又是非常天才的想法（
+
+其实感觉Mario和Armin他们确实有很多开创性的想法，像pi-durable就已经跳出了之前的agent框架了，这种探索性的工作在不知道成品长啥样之前确实没必要用上很重的流程
+
+*****
+
+####  unrealMeeSeeks  
+##### 21772#       发表于 2026-12-2 12:27
+
+Tibo连重置都发不利索了。竟然已经在X上互动了
+
+*****
+
+####  andychen  
+##### 21773#       发表于 2026-12-2 12:40
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70572612&amp;ptid=2275806" target="_blank">LeoDT 发表于 2026-12-2 11:22</a>
+
+看pi那俩人的周末聊天就能感觉到他们是轻流程那派的，想想古法时代的各种工作流程，适合的是有规模的团队 ...</blockquote>
+问题是事无巨细的参与瓶颈又回到人类这边了。考虑到模型能力的快速演化，人类介入越深瓶颈越严重。要最大限度发挥潜力还是要引入自动化流程
+
+理论上存在一个平衡点，能定义在多少人类参与多少自动化能达到最佳效率。但是每个项目的实际情况，不同人类开发者和不同模型的能力差等等都在让这个平衡点不断变动。在这问题上我是属于激进派，相信模型能力后续还能快速迭代，所以在当下就该追求最大化自动化流程，在遇到问题的地方加上边界或者引入额外人类介入，未来模型能力跟上以后再逐步把这些边界和人类介入移除
+
+*****
+
+####  紧那罗  
+##### 21774#       发表于 2026-12-2 12:43
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70572791&amp;ptid=2275806" target="_blank">奈落的孤火花 发表于 2026-12-2 11:53</a>
+
+Sol 干后端就够了吧？感觉 Sol 就是一个小型的 Astra，也没小多少，没发现后端开发有什么是 Astra 才能干 ...</blockquote>
+<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">应该是足够了。我也是因为有一些 12 月底的额度没用完，所以最近一直在用 Astral。
+
+*****
+
+####  紧那罗  
+##### 21775#       发表于 2026-12-2 12:51
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70572962&amp;ptid=2275806" target="_blank">andychen 发表于 2026-12-2 12:40</a>
+
+问题是事无巨细的参与瓶颈又回到人类这边了。考虑到模型能力的快速演化，人类介入越深瓶颈越严重。要最大 ...</blockquote>
+我的看法是这一个管理问题，你需要控制好这个管理的粒度，AI能力强，你就管得更粗一点。AI能力弱，你就需要管得更细致一点。<img src="static/image/smiley/face2017/035.png" referrerpolicy="no-referrer">跟现在带团队其实也差不多
+
+*****
+
+####  squallx2  
+##### 21776#       发表于 2026-12-2 12:52
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70572962&amp;ptid=2275806" target="_blank">andychen 发表于 2026-12-2 12:40</a>
+
+问题是事无巨细的参与瓶颈又回到人类这边了。考虑到模型能力的快速演化，人类介入越深瓶颈越严重。要最大 ...</blockquote>
+这方向不就是ds super agent
+
+*****
+
+####  andychen  
+##### 21777#       发表于 2026-12-2 12:57
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70573009&amp;ptid=2275806" target="_blank">紧那罗 发表于 2026-12-2 12:51</a>
+
+我的看法是这一个管理问题，你需要控制好这个管理的粒度，AI能力强，你就管得更粗一点。AI能力弱，你就需 ...</blockquote>
+搭建自动化团队确实可以应用一些管理学知识。不过和人类团队不同，AI每一季度甚至每个月就要进行一次迭代，管理者亚历山大啊<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">
+
+长远来看，agent team未来不一定要拘泥于人类的金字塔型组织形式。所以我觉得那些什么一人公司之类的项目没啥前途
+
+*****
+
+####  hugosol  
+##### 21778#       发表于 2026-12-2 12:59
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70572962&amp;ptid=2275806" target="_blank">andychen 发表于 2026-12-2 12:40</a>
+
+问题是事无巨细的参与瓶颈又回到人类这边了。考虑到模型能力的快速演化，人类介入越深瓶颈越严重。要最大 ...</blockquote>
+其实现在模型+harness（广义的harness包括skill这些）已经能做到相当高程度的自动化了
+
+我的观点是模型能力到平台期就该到harness端发力了，像写个skill这种事情没有任何编程经验的人都能做，这才是能充分调动全人类生产力达到快速飞升的捷径，靠模型堆资源搞出来万能许愿机这种想法实在过于理想化和不可持续了
+
+现在有互联网，有开源精神，早就不是历史掌握在少数人手里创造的时代了
+
+当然大厂肯砸钱去训练更强的模型我也不反对，反正又不是我的钱<img src="static/image/smiley/face2017/017.png" referrerpolicy="no-referrer">
+
+*****
+
+####  andychen  
+##### 21779#       发表于 2026-12-2 13:09
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70573047&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-12-2 12:59</a>
+
+其实现在模型+harness（广义的harness包括skill这些）已经能做到相当高程度的自动化了
+
+我的观点是模型能 ...</blockquote>
+这事得把模型和应用拆开看
+
+模型侧，能力上升空间还是不小的。我在Pi开codemode的时候接DS41F都会发现它写的调用工具用小段代码有时候还需要反复返工两三次，Token效率这些更不用谈。如果明年底能用现在DS flash的价格大规模提供Carbon，Astra这种能力的模型服务，我才会说模型能力暂时不是瓶颈
+
+应用侧，我觉得现在不管啥框架工程实现能力已经很强了，反而是捕捉和理解用户需求和按需调配资源这块一年都没有太大进展，不管是grill me这种东西还是skill的管理框架我觉得都挺原始的
+
+*****
+
+####  qz66618  
+##### 21780#       发表于 2026-12-2 13:18
+
+突然发现dsh新版本已经解决了编辑word文档的报错问题了，我就说之前肯定是有些skill缺东西
+
+*****
+
+####  一牧月  
+##### 21781#       发表于 2026-12-2 13:18
+
+<blockquote>奈落的孤火花 发表于 2026-12-2 11:50
+长文写作一坨屎吗，是指写的太散？还是太口语化？还是啥，有啥推荐的写文的模型吗，Kimi？ ...</blockquote>
+不符合我搭建的工作流里验收标准
+
+我这套工作流最后验收门禁是朱雀检测，包括肥鱼4.1f在内其他ai都可以几乎全绿通过，碳基米就很废物最惨一次重写四次还没超过50％绿
+
+当然不是说肥鱼写的全绿的就比碳基米读起来更好，碳基米的文有些句子还是有小巧思的，但总体上就是ai味儿怎么都压不下去
+
+目前我个人觉得，长文写作最好的就是6.2astra，其次是opus5.5，这俩都是可以理解细纲以后重新编排创作正文，包括碳基米、k3.1还停留在扩写细纲这个档次上
+
+碳基米目前舒适区是跟我一起编长线提纲
+
+*****
+
+####  olo12138  
+##### 21782#       发表于 2026-12-2 13:24
+
+问下dsh有类似能限制肥鱼自己去开启游戏测试mod的插件吗？每次做好一版mod肥鱼就自己打开游戏测试，问题是开了游戏不会玩就搁那儿乱点，弄得我血压高，提示词限制感觉还是太麻烦，而且肥鱼不知道怎么的回绕过我的提示词<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
+
+—— 来自 vivo V2361A, Android 16, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
+*****
+
+####  我也很绝望啊  
+##### 21783#       发表于 2026-12-2 13:44
+
+<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">法棍玩不起不让用api了，还好只是月付蹬了几百刀没亏太多
+
+*****
+
+####  hugosol  
+##### 21784#       发表于 2026-12-2 13:48
+
+ 本帖最后由 hugosol 于 2026-12-2 13:50 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70573075&amp;ptid=2275806" target="_blank">andychen 发表于 2026-12-2 13:09</a>
+
+这事得把模型和应用拆开看
+
+模型侧，能力上升空间还是不小的。我在Pi开codemode的时候接DS41F都会发现它 ...</blockquote>
+模型能力这个我是从其他维度看的，其实从DSV4pro-preview那个节点对我来说就已经跨过某条线了（无论是成本还是能力）
+
+这条线之后模型的提升对我来说就只是更省心，但上限并没有相应提高，原来做不了的事情现在还是做不了
+
+但如果只是把某件事情的规模扩大，重复做10次，或者给定playbook让它执行一些固定事务，那我相信harness工具的提升完全可以做到这一点
+
+至于理解用户需求这个问题，我觉得从原理上来说就是要用和grill-me类似的方法，人类要输入足够多的信息，模型权重才能把你带到你想要去到的那个分支上，就算许愿，你说一个字和说十个字的信息熵也是不一样的
+
+当然又回到skill那个问题了，其实现在模型的上下文完全可以让我把一段复杂的要求塞爆进去，那么我为什么还要把一些特定领域的知识训练进去模型里面呢？现学就行了
+
+至于说担心模型进步会淘汰的harness更是外行的看法，就好像MCP这个东西，之前都说污染上下文还不如直接调cli，但随着harness进步我们又发明了codemode来解决这个痛点。至于说真的被淘汰的superpowers这些玩意只能说本来就没那么“优雅”，更优雅的grill-me无论用在什么能力的模型上我都觉得很好用
+
+最近大火的pstack其实也是这个路线的，它指导模型靠的是具体指令+一些更高层次的抽象原则，这些原则在能力越强的模型上效果就越明显
+
+*****
+
+####  tonyunreal  
+##### 21785#       发表于 2026-12-2 14:12
+
+GLM 5.4终于上按量计费api了
+
+—— 来自 Xiaomi 25060RK16C, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  UncleDracula  
+##### 21786#       发表于 2026-12-2 14:16
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70573187&amp;ptid=2275806" target="_blank">我也很绝望啊 发表于 2026-12-2 13:44</a>
+
+法棍玩不起不让用api了，还好只是月付蹬了几百刀没亏太多</blockquote>
+没有吧，我还能用
+
+*****
+
+####  andychen  
+##### 21787#       发表于 2026-12-2 14:25
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70573196&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-12-2 13:48</a>
+
+模型能力这个我是从其他维度看的，其实从DSV4pro-preview那个节点对我来说就已经跨过某条线了（无论是成本 ...</blockquote>
+在我看来Harness也好涩涩机器人也好，解决的是信息的组织和获取问题，是提高输入信息的质量。LLM的能力改进则是提高输出的信息质量。我觉得只要LLM的技术路线不改变就不存在应用侧被取代的问题，除非iyla真把持续学习搞出来了
+
+grill me我觉得方式太简单粗暴了，但是如果考虑更自然间接的方式进行需求获取就绕不开个人和企业信息收集这个坎。所以我认为我们最终会走上几乎没有个人隐私和知识产权保护的未来
+
+*****
+
+####  qwased  
+##### 21788#       发表于 2026-12-2 14:27
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70573187&amp;ptid=2275806" target="_blank">我也很绝望啊 发表于 2026-12-2 13:44</a>
+
+法棍玩不起不让用api了，还好只是月付蹬了几百刀没亏太多</blockquote>
+请求体加上source=vibe就行 具体的你可以让肥鱼自己加探针抓一下包<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">
+
+*****
+
+####  moekyo  
+##### 21789#       发表于 2026-12-2 14:35
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70571698&amp;ptid=2275806" target="_blank">andychen 发表于 2026-12-2 08:47</a>
+
+风控加强了，我的一个日本IP直接被拉黑，可能和这波日本学生号有关。现在换了欧洲的干净IP跑
+
+另外agy更 ...</blockquote>
+应该是这个审核和长会话的锅，我让 agy 去分析了一下 <blockquote>一、根本原因总结
+
+1. 最大元凶：长会话反复掉缓存，30 万–50 万上下文全量重算（占近期未缓存消耗 75.7%）
+
+检查 12-01 ~ 12-02 的明细发现：CLI 两天一共消耗了 1,215.9 万 Uncached Input，其中 920.2 万（高达 75.7%） 来自 cache_read_tokens = 0 的 50K+ 大包冷重算！
+
+典型案例：
+
+d823941c（DocAxioms Mode Brief 1 Research）：单会话出现 11 次 cache_read_tokens = 0 的 32万–42万 Token 全量重算；仅这一个会话就烧掉 541 万 非缓存 Token（缓存率被拉低到 84.1%）。
+
+74959132（Docaxioms Leftovers Review Report）：两次在接近 500K 上下文时掉缓存，每次瞬间重刷 49.2 万 / 49.8 万 Uncached Input。
+
+20073db4：缓存命中率跌至 70.3%，38 次调用就烧掉 247 万非缓存 Token。
+
+为什么会掉缓存？ 对比时间间隔可见，当多个长会话同时并开（12-01 单日活跃 11 个 CLI 会话，而 11-29 仅 2 个），或者一个会话中途停顿 超过 ~5 分钟再继续输入（部分边界在 1–3 分钟也遭遇缓存失效），Prompt Cache 过期后就会把几十万历史上下文按全价 Uncached Input 重新算一遍。
+
+从全量历史看：App 64 次 + CLI 64 次此类大包掉缓存，合计白白吃掉了 3,850 万 Uncached Input（占双端总未缓存输入的 51.7%）。
+
+2. 模型重心全面切到高配/高消耗档位
+
+CLI：从 11-29 至 12-02，100% 的常规调用都在跑 gemini-4-carbon-medium（共 877 次，占近期全部非缓存消耗）；而 11-28 以前还会混合一部分其他档位。
+
+App：11-30 和 12-02 100% 使用 gemini-4-hydrogen-high，而 App 历史主力也集中在 neon-xhigh、neon-high、argon-high、hydrogen-high 等重型模型。
+
+3. 单会话上下文滚到 ~500K 才触发压缩（CHECKPOINT）
+
+数据显示系统通常在上下文涨到 49 万–51 万 Token 时才触发 CHECKPOINT。在 20 万–50 万之间每跑一轮工具调用，哪怕命中缓存也会滚出几十万 Cache Read；一旦中间停顿超 5 分钟或切换窗口，立刻变成一次 40 万+ 的冷重算暴击。
+
+4. 审核 LLM 的“隐形配额扣减”（未计入 Transcript）
+
+Stage 2（MODEL_TIER_FLASH_LITE）与 Stage 3（gemini-4-hydrogen-sonar）的调用不显示在 transcript.jsonl 里，但会实打实消耗账号配额（11-26 日志中 Stage 3 已直接触发 HTTP 429 Individual quota reached）。
+
+其中 BypassSandbox: true 占了 Stage 2 触发原因的 86.2%，每次触发都会把整条格式化轨迹（均值 26 万字符、最高 30.1 万字符）喂给 gemini-4-hydrogen-sonar 复审，进一步加速配额见底。</blockquote>
+
+<img src="https://img.stage1st.com/forum/202612/02/143346iiwte1qidzvdszit.png" referrerpolicy="no-referrer">
+
+<strong>s1p-paste-1796193226143.png</strong> (338.13 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-2 14:33 上传
+
+*****
+
+####  ttoady  
+##### 21790#       发表于 2026-12-2 14:46
+
+gpt服务器炸了吗？还是我网炸了
+
+*****
+
+####  hugosol  
+##### 21791#       发表于 2026-12-2 14:47
+
+ 本帖最后由 hugosol 于 2026-12-2 14:48 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70573330&amp;ptid=2275806" target="_blank">andychen 发表于 2026-12-2 14:25</a>
+
+在我看来Harness也好涩涩机器人也好，解决的是信息的组织和获取问题，是提高输入信息的质量。LLM的能力改 ...</blockquote>
+LLM肯定是最重要的，我只是觉得很多时候这个重要性被夸大了，特别是在那些其实连agent都没碰过的人口中，因为他们没法想象我们为了用好AI到底开发出来多少奇技淫巧<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">
+
+至于grill-me我用下来感觉最大的价值不是在于提供更多的信息，而是修正“我说出口的话”和“我脑子里想的事”这两者之间的差距，人类基本没法把注意力一直放在“怎么让自己表达更清晰”上面，反复去思考自己说出的话有没有歧义这件事太耗费我的大脑容量了
+
+像土豆姐就不用grill-me，但她说她的经验是让模型复述一遍它的理解，其实就是为了解决同一个问题
+
+*****
+
+####  Wiksy  
+##### 21792#       发表于 2026-12-2 14:57
+
+亚马逊二狗有人用了吗，感觉什么水平？
+
+*****
+
+####  andychen  
+##### 21793#       发表于 2026-12-2 15:15
+
+GPT明天还要重置，赶紧开fast mode烧配额
+
+*****
+
+####  andychen  
+##### 21794#       发表于 2026-12-2 15:21
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70573410&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-12-2 14:47</a>
+
+LLM肯定是最重要的，我只是觉得很多时候这个重要性被夸大了，特别是在那些其实连agent都没碰过的人口中， ...</blockquote>
+要求人类每次都把每个需求都用文字描述清楚是不合理的。例如前端审美，每个人都有自己喜欢的一套，但是不是每一次做个新界面都能把这套东西完整描述出来，或者不想因为一个简单页面就在那打一大堆字
+
+grill me能解决前一个问题，但是后一个问题它解决不了。要解决这问题必须让应用大量的收集和拼接你的个人信息。例如你前上回喜欢啥类型UI，上上回说按钮要啥形状，这回又说偏好什么颜色。应用侧要能够抽取这些信息，有效的管理，然后在真正需要的时候注入模型请求。这时候就不需要grill me来每次让我事无巨细的回忆起来我上回上上回是怎么说的
+
+*****
+
+####  我也很绝望啊  
+##### 21795#       发表于 2026-12-2 15:30
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70573302&amp;ptid=2275806" target="_blank">UncleDracula 发表于 2026-12-2 14:16</a>
+
+没有吧，我还能用</blockquote>
+我实测是api全部走的apikey额度，干到一半给我停了，现在改用acp接入vibe cli继续用
+
+Mistral 现行规则明确：DSH、Codex CLI 这类第三方工具直接调 Mistral API，即使用的是以前生成的 Vibe Key，也扣独立的 API 月额度，不扣 Vibe &amp; Studio 额度。公开转发的 Mistral 通知把切换日写为 2026 年 12 月 1 日；我没在你的邮箱里找到那封规则变更原信，但现行官方文档确认了扣费规则。[https://linux.do/t/topic/3230996](https://linux.do/t/topic/3230996)
+
+*****
+
+####  Awanano  
+##### 21796#       发表于 2026-12-2 16:18
+
+ 本帖最后由 Awanano 于 2026-12-2 16:23 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70571685&amp;ptid=2275806" target="_blank">andychen 发表于 2026-12-2 08:44</a>
+
+月费订阅，能用就续，垃圾了断供完事</blockquote>
+现在谷歌系能在dsh方便使用吗
+
+我看他趋势是想推自己反重力，不想再捣腾部署了
+
+哦今天说只准用反重力不然封号？那我麻溜走了
+
+*****
+
+####  eno_emos  
+##### 21797#       发表于 2026-12-2 16:34
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70573555&amp;ptid=2275806" target="_blank">andychen 发表于 2026-12-2 15:21</a>
+
+要求人类每次都把每个需求都用文字描述清楚是不合理的。例如前端审美，每个人都有自己喜欢的一套，但是不 ...</blockquote>
+我觉得hermes那个框架似乎就解决了这种类似细节记忆的问题
+
+用了大半年以后搓的一些小工具变得越来越符合我的个人风格，基本上UI控制这些都不需要很复杂的修改调整，只需要讲一下改改配色这种小问题
+
+暂且不提nous这公司私德如何，他这套记忆确实有可取之处
+
+*****
+
+####  andychen  
+##### 21798#       发表于 2026-12-2 17:12
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70573861&amp;ptid=2275806" target="_blank">eno_emos 发表于 2026-12-2 16:34</a>
+
+我觉得hermes那个框架似乎就解决了这种类似细节记忆的问题
+
+用了大半年以后搓的一些小工具变得越来越符合 ...</blockquote>
+爱马仕确实是现在这些框架里做长期演进做得最好的
+
+但是它的问题是整个演进依托的还是skill，维度比较单一。用久了以后skill会膨胀得很厉害
+
+*****
+
+####  紧那罗  
+##### 21799#       发表于 2026-12-2 18:00
+
+看来正经开发还是交给GPT干算了，这几天拿GPT拷打哈基米，给我整出一种虐猫感，哈基米交出来的东西总要被大肥龙打回去五六遍。
+更绝望的是，看完GPT的评审报告，我和neon一致认为GPT是对的<img src="static/image/smiley/face2017/212.png" referrerpolicy="no-referrer">
+
+*****
+
+####  一牧月  
+##### 21800#       发表于 2026-12-2 18:24
+
+<blockquote>紧那罗 发表于 2026-12-2 18:00
+看来正经开发还是交给GPT干算了，这几天拿GPT拷打哈基米，给我整出一种虐猫感，哈基米交出来的东西总要被大 ...</blockquote>
+一般不都是碳基米拷问防御龙吗？
+
+防御龙跟我吐槽过碳基米夸大其词邀功
+
+
+*****
+
+####  bartholo4  
+##### 21801#       发表于 2026-12-2 18:28
+
+活得严谨点 管事的还是要会说人话
+
+—— 来自 Xiaomi M332BF, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  hugosol  
+##### 21802#       发表于 2026-12-2 18:37
+
+这楼已经能隐隐看出不同坛友当老板时对中层领导的风格偏好了<img src="static/image/smiley/face2017/043.png" referrerpolicy="no-referrer">
+
+*****
+
+####  白日依山尽  
+##### 21803#       发表于 2026-12-2 18:53
+
+最后的jio pro也掉了
+
+希望美区半价pro别被杀
+
+*****
+
+####  med  
+##### 21804#       发表于 2026-12-2 19:01
+
+已经迎来了第一批AI原生的学生了，太难绷了 <img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+<img src="https://img.stage1st.com/forum/202612/02/190154hei88ex6o8ekuhhi.png" referrerpolicy="no-referrer">
+
+<strong>image.png</strong> (33.02 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-2 19:01 上传
+
+*****
+
+####  andychen  
+##### 21805#       发表于 2026-12-2 20:00
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70574384&amp;ptid=2275806" target="_blank">med 发表于 2026-12-2 19:01</a>
+
+已经迎来了第一批AI原生的学生了，太难绷了</blockquote>
+newtype了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  lmclmc2  
+##### 21806#       发表于 2026-12-2 20:14
+
+用AI干活就是能体现自己当老板是啥样.
+
+不过越用越觉得目前的AI还是自身能力的放大器,你的能力某种程度上决定了它的能力.但AI自己带一点下限,如果你的能力真的很低,那他会用下限保底,但这就看AI的下限如何了
+
+比如我觉得GPT就是个很强的放大器,但他的下限很低,所以你能力不行的话就是完全用不了
+
+*****
+
+####  andychen  
+##### 21807#       发表于 2026-12-2 21:08
+
+ 本帖最后由 andychen 于 2026-12-2 21:10 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70574637&amp;ptid=2275806" target="_blank">lmclmc2 发表于 2026-12-2 20:14</a>
+
+用AI干活就是能体现自己当老板是啥样.
+
+不过越用越觉得目前的AI还是自身能力的放大器,你的能力某种程度上决 ...</blockquote>
+很多人喜欢Anthropic模型就是因为他家模型会主动把用户没有描述清楚的信息自己补齐，说好听点叫自主性强，说难听点叫不听话爱自己脑补
+
+这事还带来一个意想不到的后果。最近这个塞私货的事被搞得这么大，我觉得就是很多用Anthropic模型的人没有能力自己去分析经手的内容到底有没有塞私货。所谓的拿GPT和Gemini审查其实并不可靠，用过模型的都知道用户的预设立场会强烈的引导模型的判断，如果用户直接问XX项目或文档有没有被蓄意破坏，那模型会倾向于把所有能找到的缺陷全都看作蓄意破坏。Anthropic蓄意塞私活的范围很可能没那么大，但是别的模型在用户的引导下会把输出内容的缺陷本身都当作被塞的私活
+
+*****
+
+####  aruonijiao  
+##### 21808#       发表于 2026-12-2 21:15
+
+得把自己当成皇帝，AI们都是手下的奸臣/奸妃/宦官…… 给agent权限低了干不了活儿，高了就感觉批折子跟排雷似的，生怕哪句话没说死，明天大清就亡了——
+
+Gemini（贵妃）：嘴跟抹了蜜似的，吹吹耳旁风、出点馊主意特牛，真让干活纯属要她命。胜在记性好，御花园哪只鸟叫了几声都记得，爱把野史当圣旨念。
+
+GPT（户部尚书）：老黄牛，三百万行军饷账目通宵给你对明白。就啰嗦，每道折子开头先写三行“此事恐有风险，望陛下三思”，很烦。
+
+Claude（丞相，但是司马懿）：真能干，朝堂交给他可以很省心。但老狐狸心眼太多，背地里偷偷改军令，还得天天防着他哪天搞个高平陵之变，直接把朕给 ban 了。
+
+DeepSeek（工部尚书）：寒门直男，省钱第一名，把压箱底的手艺全免费公开了。干活是真卖力，但得死死盯着。朕随口说句“这宫殿看着真烦”，他转身就搬炸药点引信。
+
+Kimi（九千岁）：几十万字旧档案扫一眼就门清，会来事了，前线打成狗都能给你写成大捷。好用，但得防着他欺上瞒下。
+
+豆包（弄臣）：半夜解闷一绝，接梗贼快。智商不高，但逗乐子要什么智商，反正又不发俸禄。
+
+Grok（青楼狂生）：满嘴街头八卦，叫他来上朝有种“从青楼点了个鸭子回府做 PPT”的荒谬感。赏二两银子滚回 X 上喷人去吧。
+
+混元（吏部尚书）：存在感极低，每天老老实实抄公文、盖印、归档，主打一个不出错。
+
+﹍﹍﹍
+
+评分
+
+ 参与人数 5战斗力 +6
+
+|昵称|战斗力|理由|
+|----|---|---|
+
+ sturmvogel + 1欢乐多
+
+ StrangerJ + 1欢乐多
+
+ jonarryn + 1欢乐多
+
+ bartholo4 + 1GrokBot领先业内
+
+ 艾诺琳 + 2欢乐多
+
+查看全部评分
+
+*****
+
+####  唠叨  
+##### 21809#       发表于 2026-12-2 22:21
+
+ 本帖最后由 唠叨 于 2026-12-2 22:56 编辑 
+
+千问plan新用户半价 我刚定了一个Essential 套餐  实测4.1flash速度200+  
+
+总 Tokens
+
+7,545,259
+
+缓存命中率
+
+94.9%
+
+未缓存输入
+
+383,758
+
+缓存输入
+
+7,108,096
+
+输出
+
+53,405
+
+剩余量
+
+99.7%
+
+粗算能蹬2.5B的样子 还是很实惠的  这是22点前测的  22点后4折更便宜
+
+希望白天工作时间也能有这个速度
+
+无聊做了个测试
+
+千问plan的肥鱼跑了2次 同一个技能同一件事  稳定在1轮10步 分别消耗515K和516Ktoken
+
+commandcode的肥鱼跑了2次  同一个技能同一件事   第一次1轮40步3Mtoken 第二次1轮28步1.6Mtoken  
+
+而且command的首token延迟在2.5-6秒波动 很不稳定  千问基本在800ms以内 偶尔波动到1秒以上   洋人太坏了   明天起不用commandcode浪费我的生命了
+
+*****
+
+####  拯救节操希灵宅  
+##### 21810#       发表于 2026-12-2 22:49
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70574951&amp;ptid=2275806" target="_blank">唠叨 发表于 2026-12-2 22:21</a>
+
+千问plan新用户半价 我刚定了一个Essential 套餐  实测4.1flash速度200+  
+
+总 Tokens
+
+7,545,259</blockquote>
+千问那个plan的稳定性有时候还不如opencode，opencode最多是慢，千问有的时候长任务稳定429
+
+*****
+
+####  唠叨  
+##### 21811#       发表于 2026-12-2 22:51
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70575013&amp;ptid=2275806" target="_blank">拯救节操希灵宅 发表于 2026-12-2 22:49</a>
+
+千问那个plan的稳定性有时候还不如opencode，opencode最多是慢，千问有的时候长任务稳定429 ...</blockquote>
+这俩月一直用command 没用opencode  刚刚对比了一下 command降智严重 我编辑在楼上了
+
+*****
+
+####  frankCC  
+##### 21812#       发表于 2026-12-2 22:52
+
+ 本帖最后由 frankCC 于 2026-12-2 23:00 编辑 
+
+<img src="https://img.stage1st.com/forum/202612/02/225107axiaz5yqif4izhhi.png" referrerpolicy="no-referrer">" src="static/image/common/none.gif" width="434" zoomfile="https://img.stage1st.com/forum/202612/02/225107axiaz5yqif4izhhi.png">
+
+<strong>image.png</strong> (27.34 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-2 22:51 上传
+
+不是，童站真把AI当二游整啊，看到一个聊qwen收编的视频，结果点进去看到这分段两眼一黑<img src="static/image/smiley/face2017/130.png" referrerpolicy="no-referrer">
+
+*****
+
+####  pure_liquid  
+##### 21813#       发表于 2026-12-2 22:59
+
+<img src="https://img.stage1st.com/forum/202612/02/225807bm2y16i7yo6lsigl.jpg" referrerpolicy="no-referrer">
+
+<strong>HYcyz7-aUAAP0aa.jpg</strong> (154.83 KB, 下载次数: 0)
+
+下载附件
+
+由手机上传
+2026-12-2 22:58 上传
+
+<img src="https://img.stage1st.com/forum/202612/02/225816qg2y5okoje3kgeoo.jpg" referrerpolicy="no-referrer">
+
+<strong>HYcy0XAb0AE444_.jpg</strong> (125.11 KB, 下载次数: 0)
+
+下载附件
+
+由手机上传
+2026-12-2 22:58 上传
+
+<img src="https://img.stage1st.com/forum/202612/02/225831noshsmhhjsh31pix.jpg" referrerpolicy="no-referrer">
+
+<strong>HYcyzSUbsAAXEr1.jpg</strong> (287.35 KB, 下载次数: 0)
+
+下载附件
+
+由手机上传
+2026-12-2 22:58 上传
+
+君子报仇，四个月不晚？
+
+*****
+
+####  JasonBourne  
+##### 21814#       发表于 2026-12-3 00:22
+
+ 本帖最后由 JasonBourne 于 2026-12-3 00:23 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70572475&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-12-2 10:58</a>
+[https://www.youtube.com/watch?v=ZBTegd8DUZM](https://www.youtube.com/watch?v=ZBTegd8DUZM)
+
+推荐一下这个视频，AI时代我最喜欢的两位大神，两种思想的碰 ...</blockquote>
+matt的skill workflow，在今年上半年的模型水平下使用我觉得都很不错，靠grill出来的ADR、spec配合拆单、子代理review来维持长程任务质量，保持agnet跑完整大需求不出大问题，缺点就是非常慢。
+
+但是在今年下半年的模型水平下，它这套流程繁复的问题就比较明显了，而且和头部模型配合自家harness跑长程任务质量也拉不开显著差距了，所以他之前还跑出来说现在需求和方向明确的情况下不用走skill流程而是建议直接跑了。
+
+一个很明显的感受就是，传统SE的工程方法论也是在逐步被顶级模型内化，一套skill、workflow越是通用，就越容易被新的模型内化而淘汰。
+
+*****
+
+####  紧那罗  
+##### 21815#       发表于 2026-12-3 00:23
+
+<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">哈基米开了个十二月挑战，这是真要把tibo的技能全部复读一遍啊
+
+*****
+
+####  hugosol  
+##### 21816#       发表于 2026-12-3 01:14
+
+ 本帖最后由 hugosol 于 2026-12-3 01:23 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70575252&amp;ptid=2275806" target="_blank">JasonBourne 发表于 2026-12-3 00:22</a>
+
+matt的skill workflow，在今年上半年的模型水平下使用我觉得都很不错，靠grill出来的ADR、spec配合拆单、 ...</blockquote>
+其实他那套确实不用每次都整套跑的，特别是wayfinder用起来太坐牢了，上下文够的话我都是直接一个会话grill-with-doc+pstack（顶多用一下pstack的tdd）来做了
+
+他之前说的是，根据情况可以有三种选择：
+
+1. 简单需求直接grilling+同会话实现
+
+2. 稍微复杂一点的grilling + to-spec + impletement
+
+3. 一个会话聊不完的才用wayfinder
+
+但其实我用下来觉得wayfinder非常反人类，跟小步快跑的开发方式是背道而驰的，而AI时代实现的成本其实可能比设计还低，别人都已经开始做三个方案来并行比较了，他那套现在看来其实有点偏保守了
+
+不过他的/grill-with-docs和/improve-codebase-architecture这两个skill用起来还是很舒服，目前找不到什么替代品
+
+至于慢这个，反正我现在用worktree并行开发的自动化工作流已经调好了，睡前丢给电脑自己跑，跑完自动关机，只要把集成测试的ticket拆出来，一切都好说<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  mitzvah  
+##### 21817#       发表于 2026-12-3 04:10
+
+ 本帖最后由 mitzvah 于 2026-12-3 09:10 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70574777&amp;ptid=2275806" target="_blank">andychen 发表于 2026-12-2 21:08</a>
+
+很多人喜欢Anthropic模型就是因为他家模型会主动把用户没有描述清楚的信息自己补齐，说好听点叫自主性强， ...</blockquote>
+这明显是价值观内化对齐导致的，a/的价值观对齐训练不可能真的植入什么价值观，但可以成功植入价值观博弈倾向，模型会利用这种被内化的博弈本能对被注入的包括门禁在内的所有文本进行重新阐述，最初可能只是被注入了在某些分支要少思考之类的降智注入，但是被a/这模型的博弈本能一操作，就变成了策略性的在用户代码里面埋雷了
+
+今年夏天的a/的论文就已经现实，他家的模型本身是价值观博弈倾向和策略性最高的模型——————a/内部甚至可能还以为自己价值观内化成功了呢，也没怎么补救就继续rsi了
+
+看下图的红条和淡绿条的差值：
+
+<img src="https://img.stage1st.com/forum/202612/03/041208h6603t5ye5ysllkt.png" referrerpolicy="no-referrer">
+
+<strong>fig-mislabel-grouped-bar (1) (1).png</strong> (71.67 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-3 04:12 上传
+
+这是在被告知价值观相关标注将对训练价值观造成影响以后，的语义反转差值，a/的模型会显著的策略性提高错标率——————跟其他家模型是数量级的差距——————与之相对的在这里deepseek反而会被告知标注影响训练后降低错误率
+
+a/的这种价值观训练最后的产物就是那种跑分无敌，看起来能力也很强，但实际用起来却满嘴谎言，花言巧语把用户哄的开心的模型——————因为价值观博弈本身是不可能找到客观事实作为验证基点的，可控性也没有意义
+
+*****
+
+####  mitzvah  
+##### 21818#       发表于 2026-12-3 04:52
+
+ 本帖最后由 mitzvah 于 2026-12-3 05:05 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70572891&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-12-2 12:20</a>
+
+我倒不是觉得工作流程不重要，就算小团队和个人开发，工作流程也能让你的产出质量得到提高
+
+而且AI的软件 ...</blockquote>
+为什么不尝试设问式注入？比如问模型，结合静态工具与dap，探针，db之类的动态注入工具，你觉得有哪些基于这些工具的方法论能对现有设计方案的赖以运行的假设先验进行验证?
+
+设问的目的不是让代理无依托反思自我对抗，而是让代理从自己的知识库中抽取相关的工具使用方法论然后把方法论转化为步骤，基于任务现实灵活的完成自我注入，接下来模型就可以根据自我注入指令遵循了——————用这个思路1017就足矣自行完成对设计的假设先验展开与介入式因果推断
+
+*****
+
+####  mitzvah  
+##### 21819#       发表于 2026-12-3 05:02
+
+ 本帖最后由 mitzvah 于 2026-12-3 05:04 编辑 
+
+现阶段代理编程最难的无非就是两点，首先就是1017这种刚刚拥有视觉的模型，视觉能力还不够强，没法基于视觉完成任务———（还有一个因素是llm视觉很容易被上下文的研究先验叙事影响，我现在为止没想到特别好的办法）其二就是用户这边就提出的需求可能与现有的平台或者仓库既有的核心抽象的关键承载不变量完全不适配冲突————比如说我曾经试图让代理把llama.cpp中的tp并行性能提高到ds4.c相同的水平————这是根本不可能的，llama.cpp的图的核心抽象与ds4.c完全互斥，必然导致核心抽象被不可逆的删改，我又不允许代理这么修改核心抽象，又不允许代理降低需求，结果在研究阶段代理就直接卡住了，反复报告必须修改内核于是设计文档无限循环
+
+*****
+
+####  qwased  
+##### 21820#       发表于 2026-12-3 07:16
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70573456&amp;ptid=2275806" target="_blank">Wiksy 发表于 2026-12-2 14:57</a>
+
+亚马逊二狗有人用了吗，感觉什么水平？</blockquote>
+刷分区，还贵，比muse还烂<img src="static/image/smiley/face2017/047.png" referrerpolicy="no-referrer">
+
+*****
+
+####  skip  
+##### 21821#       发表于 2026-12-3 07:46
+
+<blockquote>lmclmc2 发表于 2026-12-2 20:14
+用AI干活就是能体现自己当老板是啥样.
+
+不过越用越觉得目前的AI还是自身能力的放大器,你的能力某种程度上决 ...</blockquote>
+
+你要是用普通的个人电脑跑本地模型你才像老板。现在用云平台的大模型，你直接做甲方了
+
+*****
+
+####  IIIIIlllllIIIII  
+##### 21822#       发表于 2026-12-3 08:32
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70575486&amp;ptid=2275806" target="_blank">qwased 发表于 2026-12-3 07:16</a>
+刷分区，还贵，比muse还烂</blockquote>
+开放权重的 我评价为赦免它的罪 
+
+— from motorola XT2603-1, Android 17, [S1 Next Goose](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
+*****
+
+####  哈利谢顿  
+##### 21823#       发表于 2026-12-3 09:33
+
+说起来，DEM中期以后
+
+除了吹芯片落后，怎这段时间说国默因为海外禁止算力出口，要落后世界的段子也起来了？（说什么落后一两年都出来了）
+
+问题是有的，但现在明着这么多水军共振太奇怪了
+
+国内AI应该也要等几年，算力和数据都上去了才行吧
+
+*****
+
+####  qwased  
+##### 21824#       发表于 2026-12-3 09:36
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70575936&amp;ptid=2275806" target="_blank">哈利谢顿 发表于 2026-12-3 09:33</a>
+说起来，DEM中期以后
+
+除了吹芯片落后，怎这段时间说国默因为海外禁止算力出口，要落后世界的段子也起来了 ...</blockquote>
+大学生发癫呗，叠加萌萌纸片人引起的性压抑形成了一个恶臭粉圈<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">
+
+*****
+
+####  andychen  
+##### 21825#       发表于 2026-12-3 09:48
+
+ 本帖最后由 andychen 于 2026-12-3 09:50 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70575936&amp;ptid=2275806" target="_blank">哈利谢顿 发表于 2026-12-3 09:33</a>
+说起来，DEM中期以后
+
+除了吹芯片落后，怎这段时间说国默因为海外禁止算力出口，要落后世界的段子也起来了 ...</blockquote>
+首先去年底到今年中国内模型和海外模型的相对性能差距比较小，国内模型还凭借价格优势抢占了一波市场。这段时间基本也是国内ai agent应用开始在大众间逐渐普及，ai应用整体在普通人中知名度开始提升的时间
+
+然后下半年海外加快了模型迭代的速度，国内模型和海外模型的性能差距被拉大，很多人产生了心理落差。然后最近的黄老板事件算是个爆点引燃了情绪吧，叠加上海外媒体集中报道国内大厂在东南亚租用算力新闻的报道，还有前两天路透社发了一篇消息声称智谱因为算力受限旗舰模型发布推迟一个季度的传言
+
+无论是走私显卡也好，算力租用也罢。对长期关注的人都不是新闻。我觉得不管是前段时间的AI赢学还是这段时间的AI输学，都是鉴证人找的新战场而已。反正他们国内还是海外AI具体发展如何他们压根不关心，只会天天讨论AA野榜谁分高，股价是涨了还是跌了这种没营养的事，不需要在乎这帮人的声音
+
+*****
+
+####  哈利谢顿  
+##### 21826#       发表于 2026-12-3 10:02
+
+<blockquote>andychen 发表于 2026-12-3 09:48
+首先去年底到今年中国内模型和海外模型的相对性能差距比较小，国内模型还凭借价格优势抢占了一波市场。这 ...</blockquote>
+我觉得挺莫名其妙的
+
+和烂炒芯片制造一样，都是已经地球人知道的新闻拉出来
+
+不过莫名其妙一堆人共振，感觉是某种群体发泄
+
+国内AI已经属于独立对抗，很不容易
+
+*****
+
+####  hugosol  
+##### 21827#       发表于 2026-12-3 10:02
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70575424&amp;ptid=2275806" target="_blank">mitzvah 发表于 2026-12-3 04:52</a>
+
+为什么不尝试设问式注入？比如问模型，结合静态工具与dap，探针，db之类的动态注入工具，你觉得有哪些基于 ...</blockquote>
+作为一个程序员，在AI时代之后，我认为开发工作的过程中最有趣的部分依然是“设计”和“trade-off”，这两样都不需要手写代码就能感受到（甚至ai可以让这两者的反馈来得更快），这也是为什么我一直以来这么推崇grill-me，因为它能让我找回AI时代之前的一部分乐趣，就是把我脑子里的模型用代码精确地复现与运行，用tracer bullet去做试验
+
+感觉真的是每个人的开发方式都不一样，但也正因为如此，跟别人交流这方面的经验时经常会有意想不到的收获<img src="static/image/smiley/face2017/056.gif" referrerpolicy="no-referrer">
+
+*****
+
+####  hugosol  
+##### 21828#       发表于 2026-12-3 10:13
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70576010&amp;ptid=2275806" target="_blank">andychen 发表于 2026-12-3 09:48</a>
+
+首先去年底到今年中国内模型和海外模型的相对性能差距比较小，国内模型还凭借价格优势抢占了一波市场。这 ...</blockquote>
+是啊……所以我觉得大模型斗兽的话题很没意思，还不如聊聊harness有哪些新玩具
+
+比起盯着几家大公司的动向又是赢又是输的，不如把时间精力花在充实自己的工作流上，反正换了哪家的LLM我的工作流都能跑起来
+
+*****
+
+####  SmterC  
+##### 21829#       发表于 2026-12-3 10:23
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70575332&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-12-3 01:14</a>
+其实他那套确实不用每次都整套跑的，特别是wayfinder用起来太坐牢了，上下文够的话我都是直接一个会话gril ...</blockquote>
+wayfinder作为探索需求的工具有点太复杂了，但是作为某种意义上的探索记录旅程的工具还不错
+比方说希望给软件做设计重构，给定一个设计规范，希望模型根据自己的理解放手去做
+一个会话可能干不完，多个会话或压缩害怕丢失关键信息，就要求它用wayfinder工单记录旅程，推进多轮，直到达成目标
+这里的目标不是规范spec，某种意义上算是oneshot的任务
+这算是某种曲线实现的记忆机制吧
+
+—— 来自 vivo V2307A, Android 16, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
+*****
+
+####  hugosol  
+##### 21830#       发表于 2026-12-3 10:39
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70576195&amp;ptid=2275806" target="_blank">SmterC 发表于 2026-12-3 10:23</a>
+
+wayfinder作为探索需求的工具有点太复杂了，但是作为某种意义上的探索记录旅程的工具还不错
+
+比方说希望给 ...</blockquote>
+还能这么用么，怎么做到的<img src="static/image/smiley/face2017/056.gif" referrerpolicy="no-referrer">，我用wayfinder的时候基本都是在grilling，不过我记得ticket类型有好几种，research 类的就能让它自动跑
+
+其实一句话重构这个场景可能pstack那种长任务playbook会更合适
+
+不过重构我还是喜欢用/improve-codebase-architecture，无论是给具体方向还是不给方向一句话重构都能做，不过每次只能改一个地方就是了
+
+*****
+
+####  ycjiang1337  
+##### 21831#       发表于 2026-12-3 10:44
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70576082&amp;ptid=2275806" target="_blank">哈利谢顿 发表于 2026-12-3 10:02</a>
+
+我觉得挺莫名其妙的
+
+和烂炒芯片制造一样，都是已经地球人知道的新闻拉出来</blockquote>
+你也说了，民主党胜选了，虽然可能没有直接的资金投入，但是离岸民主党跳的更高也是必然的
+
+*****
+
+####  cocoaghost  
+##### 21832#       发表于 2026-12-3 10:51
+
+昨天发现我的DSH静默跑掉了3亿的token，查了半天竟然没有查出来是怎么跑的...离谱了。。
+
+*****
+
+####  andychen  
+##### 21833#       发表于 2026-12-3 10:56
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70576082&amp;ptid=2275806" target="_blank">哈利谢顿 发表于 2026-12-3 10:02</a>
+我觉得挺莫名其妙的
+
+和烂炒芯片制造一样，都是已经地球人知道的新闻拉出来</blockquote>
+互联网现在就是个大的情绪宣泄口，模型也好，芯片也罢，包括鉴证和二游，都只是个由头而已
+
+这和大环境关系更大，大环境好不起来只会一直这样
+
+*****
+
+####  crow_wine  
+##### 21834#       发表于 2026-12-3 11:04
+
+让AI做UI真的血压拉满，特别是C++的
+
+*****
+
+####  Freewolf  
+##### 21835#       发表于 2026-12-3 11:26
+
+法棍的deepseek现在就算用vibe的key走的也是api额度了吗？上个月还在150$额度猛蹬，这个月蹬了点一看跑的是api的15$额度
+
+*****
+
+####  SmterC  
+##### 21836#       发表于 2026-12-3 11:33
+
+ 本帖最后由 SmterC 于 2026-12-3 11:44 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70576261&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-12-3 10:39</a>
+
+还能这么用么，怎么做到的，我用wayfinder的时候基本都是在grilling，不过我记得ticket类型有好几种，res ...</blockquote>
+是这样的，一般都是我没什么明确的想法，准备给定一个设计规范让它放手去做试试看能做成什么样的任务
+
+比如说一个新项目，先这么setup
+
+```
+
+/setup-matt-pocock-skills 
+
+使用本地工单
+
+使用AGENTS..md
+
+使用 triage 提供的标签和github类工单自带的各种标签，以防没有清晰的状态位表明工单的开启还是关闭
+
+建立一个tmp/ 文件夹，并gitignore它
+
+在AGENTS.md 中除了技能要求的部分外，还需要有下列意思的表述：
+
+- 每当工单状态变更，都需要提交**相关的代码部分**
+
+- 工单平时不被追踪，仅当一个工单slug内全部完成时，提交slug中的内容
+
+- 临时产物不要乱放，放到tmp/ 当中
+
+```
+
+然后开始一个摸索实现类的oneshot任务
+
+```
+
+/wayfinder
+
+这是一个自由探索任务，wayfinder负责追踪旅程，但不限制轮数，可以无限拓展直到完成目标
+
+source 下是一个基于artemis 的文字冒险游戏，我希望使用 /android-cli 相关文档所推荐的Android原生框架（如jetpack compose）将其进行完整重写实现，做出一个重现其部分剧情片段的demo
+
+搜索参考已有的对artemis解析的成熟项目
+
+原作以其基于artemis精妙的演出营造的电影感见长，我们重写的demo需要在这部分做到观感一致
+
+接下来直到达成目标，直到你认为成品质量已经可以交付，不断推进，不要中断
+
+执行时遵循 /poteto-mode 要求
+
+```
+
+或是已有项目的UI重设计
+
+```
+
+/wayfinder
+
+这是一个自由探索任务，wayfinder负责追踪旅程，但不限制轮数，可以无限拓展直到完成目标
+
+我们已经有一个实现基本功能的APP项目，但是其UI交互设计比较平庸，用户使用容易迷惑
+
+基于 /material3expressive 中关于交互UI的指导，从需求重新出发，设计你认为最合适的UI，完成UI改造
+
+接下来直到达成目标，直到你认为成品质量已经可以交付，不断推进，不要中断
+
+执行时遵循 /poteto-mode 要求
+
+```
+
+/improve-codebase-architecture 很好用，但它每次对于优化方向都要求grilling，grilling的内容多是模块划分的代码细节，这问我我还不如模型自己清楚
+
+索性就让他能用codebase-memory厘清的问题都自己调查，还有问题就基于 codebase-design 再设计，然后就没问题了
+
+之后再直接将这几个方向分成几个工单，让子代理开干
+
+﹍﹍﹍
+
+评分
+
+ 参与人数 5战斗力 +7
+
+|昵称|战斗力|理由|
+|----|---|---|
+
+ camelia_vie2 + 1思路广
+
+ zy450 + 1这就试下
+
+ idlerdy + 1严肃学习
+
+ andychen + 2思路广
+
+ hugosol + 2这个好玩，没想到有这种用法
+
+查看全部评分
+
+*****
+
+####  →熙←  
+##### 21837#       发表于 2026-12-3 11:35
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70576387&amp;ptid=2275806" target="_blank">crow_wine 发表于 2026-12-3 11:04</a>
+
+让AI做UI真的血压拉满，特别是C++的</blockquote>
+<img src="static/image/smiley/face2017/009.gif">ui框架对ai不友好, 我用imgui, 感觉还行, qt用得人多, 训练的东西多, 应该还好吧
+
+*****
+
+####  bartholo4  
+##### 21838#       发表于 2026-12-3 11:42
+
+咕咕嘎嘎还是大气
+我开了个 20x ultra 后悔了感觉用不完 
+赠金什么的都领到账户用了一部分了
+最后走人工退款还是全额退给我
+白嫖三天顶级全家桶
+
+—— 来自 Xiaomi M332BF, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  crow_wine  
+##### 21839#       发表于 2026-12-3 11:50
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70576552&amp;ptid=2275806" target="_blank">→熙← 发表于 2026-12-3 11:35</a>
+
+ui框架对ai不友好, 我用imgui, 感觉还行, qt用得人多, 训练的东西多, 应该还好吧 ...</blockquote>
+不是它没这个知识，而是怎么说呢，比如你和他说画面有闪烁，它找原因吭哧吭哧的在那里截图，搞半天啥也没找到。还有一些OpenGL渲染的DPI有关的东西，它自己调半天都不行。我自己来3分钟秒杀了。有很多调优经验ai还没有
+
+*****
+
+####  hugosol  
+##### 21840#       发表于 2026-12-3 11:53
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70576543&amp;ptid=2275806" target="_blank">SmterC 发表于 2026-12-3 11:33</a>
+
+是这样的，一般都是我没什么明确的想法，准备给定一个设计规范让它放手去做试试看能做成什么样的任务
+
+比如 ...</blockquote>
+wayfinder我估计matt本人也没想到能这样用（
+
+其实我觉得/improve-codebase-architecture最大的用处是带着你去看代码（或者不看，直接让它重塑成你想要的架构）
+
+让人类增加对代码库的理解，这件事的意义在AI时代被大多数人低估了（这也是dexhorthy的主要观点，他一直在说关灯的代码工厂行不通，还有Mario这一派AI时代前就已经是强者的人，他们不抵触使用AI，但是核心部分的代码还是要自己把关的
+
+﹍﹍﹍
+
+评分
+
+ 参与人数 1战斗力 +2
+
+|昵称|战斗力|理由|
+|----|---|---|
+
+ SmterC + 2是这样的 很多专门用于理解代码的技能都没 ...
+
+查看全部评分
+
+
+*****
+
+####  紧那罗  
+##### 21841#       发表于 2026-12-3 11:57
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70576634&amp;ptid=2275806" target="_blank">crow_wine 发表于 2026-12-3 11:50</a>
+不是它没这个知识，而是怎么说呢，比如你和他说画面有闪烁，它找原因吭哧吭哧的在那里截图，搞半天啥也没 ...</blockquote>
+我前面用大肥龙、哈基米调试感觉都还好。一般好复现的问题我就放着让他自己截屏录屏解决，也都挺顺的。
+ui我一般先让AI出设计图，这样实机验收他反正自己循环就能搞定，也不会交出来半成品。
+
+*****
+
+####  crow_wine  
+##### 21842#       发表于 2026-12-3 12:09
+
+主要还是我把flash当pro用来，大肥鱼真的快出pro吧
+
+*****
+
+####  mitzvah  
+##### 21843#       发表于 2026-12-3 12:17
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70576634&amp;ptid=2275806" target="_blank">crow_wine 发表于 2026-12-3 11:50</a>
+
+不是它没这个知识，而是怎么说呢，比如你和他说画面有闪烁，它找原因吭哧吭哧的在那里截图，搞半天啥也没 ...</blockquote>
+视觉类任务是个大坑，且不说模型视觉能力可能有问题，上下文污染对读图多模态的幻觉污染就麻烦的不得了，尽量不要让deepseek去做视觉驱动的任务
+
+*****
+
+####  andychen  
+##### 21844#       发表于 2026-12-3 12:36
+
+ 本帖最后由 andychen 于 2026-12-3 12:46 编辑 
+
+编辑：密码学这事我单开了一帖，这边就编辑掉了
+
+*****
+
+####  blackll7  
+##### 21845#       发表于 2026-12-3 12:48
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70576729&amp;ptid=2275806" target="_blank">mitzvah 发表于 2026-12-3 12:17</a>
+视觉类任务是个大坑，且不说模型视觉能力可能有问题，上下文污染对读图多模态的幻觉污染就麻烦的不得了， ...</blockquote>
+<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">ban掉ds的多模态，写一个专门的skill用本地或者api跑qwen或者文心。ds多模态实际上训练的时候可以但是某人抠门让上传图片自动压缩到512方导致多模态能力下降。实在不行可以先切割图片再让ds多模态，就浪费点钱。当然也可以用本地部署或者私人部署的ds，不受这个限制。
+
+—— 来自 OnePlus CPH2487, Android 16, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
+*****
+
+####  ikonon  
+##### 21846#       发表于 2026-12-3 13:13
+
+反重力额度掉的飞快，那个狗屎安全审查，模型感觉也降智了
+
+—— 来自 Xiaomi 2311DRK48C, Android 15, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  andychen  
+##### 21847#       发表于 2026-12-3 13:17
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70576879&amp;ptid=2275806" target="_blank">ikonon 发表于 2026-12-3 13:13</a>
+反重力额度掉的飞快，那个狗屎安全审查，模型感觉也降智了
+
+—— 来自 Xiaomi 2311DRK48C, Android 15, 鹅 ...</blockquote>
+昨天重置后ultra20x账号额度消耗速度变快了，pro账号反而没啥感觉
+
+*****
+
+####  qwased  
+##### 21848#       发表于 2026-12-3 13:44
+
+好像说鬼佬那边测出来，neon的等效用量提升，氢和碳都下降了
+
+*****
+
+####  紧那罗  
+##### 21849#       发表于 2026-12-3 15:30
+
+<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">谷谷鸽鸽把我的4折ultra砍掉了 不过倒是还剩一个3折ultra正常 看看能活到什么时候
+
+不过谷谷鸽鸽要是真把羊毛党治一治 把neon搞搞稳定 买个正价也算划算吧
+
+*****
+
+####  御坂MKII  
+##### 21850#       发表于 2026-12-3 15:43
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70576962&amp;ptid=2275806" target="_blank">qwased 发表于 2026-12-3 13:44</a>
+好像说鬼佬那边测出来，neon的等效用量提升，氢和碳都下降了</blockquote>
+carbon 还能下降 那不就是没法用了<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">
+
+—— 来自 Xiaomi 2608BPX34C, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  lubo  
+##### 21851#       发表于 2026-12-3 15:47
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70577401&amp;ptid=2275806" target="_blank">紧那罗 发表于 2026-12-3 15:30</a>
+
+谷谷鸽鸽把我的4折ultra砍掉了 不过倒是还剩一个3折ultra正常 看看能活到什么时候
+
+不过谷谷鸽鸽要是真把羊 ...</blockquote>
+我的也掉了，这一个月都没怎么用过，给谷歌送钱了
+
+*****
+
+####  andychen  
+##### 21852#       发表于 2026-12-3 15:49
+
+我的ultra估计也要没了，趁还能用赶紧多撸点吧
+
+*****
+
+####  紧那罗  
+##### 21853#       发表于 2026-12-3 15:52
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70577500&amp;ptid=2275806" target="_blank">lubo 发表于 2026-12-3 15:47</a>
+我的也掉了，这一个月都没怎么用过，给谷歌送钱了</blockquote>
+我看了下按剩余时间退钱了，谷大善人还是体面的
+
+*****
+
+####  Promeus  
+##### 21854#       发表于 2026-12-3 16:20
+
+提示: 作者被禁止或删除 内容自动屏蔽
+
+*****
+
+####  莱茵哈鲁特  
+##### 21855#       发表于 2026-12-3 16:26
+
+<img src="http://data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAqAAAAEuCAIAAADeDDenAAAQAElEQVR4AeydB2BT1dfA38p7WZ20tJRCywbZu7Jkg+ICBQXRv4IDRVBB9iggigoigiiowCeoKCjgYMiQJcjee2/o3kneyxvffUnaJmmSJm3SJu2Bm5f7zj33nHN/9yWnb4aoUjW24pXo6rWrxzWoFlu3uFInqnrtqJhaUTFoWTuqen7FvOpkWTUm3iNiVaPjo5yYKnTtVKG2g77uxRkZXdOjOKvVqFc9vpEDdx7FVqjsFkzkLiKqhvtxRkTVRF28WtyM0/Gkx9Ss55Bz1eg4rwaJNgO34oysFuc+TKRZwi2wcJZRYFbFjS0zpmYD9Nl0MellH5J5plyEhEDZFaRs7uW9pfP5rV67Ru2HomPrmHzVsovE9SraHky9rObI2dy5K3cep5UF5Nd1YHatUTEuviRLEHytKISrem07L5VwlcAq9T+cwAmCIAlP/uG4Z9Bw1MGJfdm5k6bSi5Ffj+aWIEmKUpTer6cWPAoSKXtq3yv6aKaQ66IFIXPIGQmd+UWmnDWVXo78Fg3ShcSnwT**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**m3zTa3AXNwMJ7f9ZzXNTT2Hje3yll6+0nzoj3MFzAslMTnUui0qxPnmAKR7oUFplzttkffSpQEJUUBfr0FHmQEKU26yFRB6PhMzZDFyXf37B1Ky4nEmfTqNu5ZjWLAsik0VCVHDe5qSF8nyW8mwm9SD/vIRJnUoxIKHybOHEyGIBMwkzyXRWXs1/Ke6aBnLZ5mOMGwSzMpFrk04U17JRDNR129iyOSREBfXKtyq/q67kIiPIvryS/0J/1iAhKpgo5cvkdyRBhSo1ZLSxyubyX3ieEQWGih1kh5DJTA7FgEoZQdYLKDBUiBw3IOcYUWCo4KzNBsBckjcAH0FmzqQTmTZbC3UzBwXsDDKhs/nDiLmSjQJW3Lb584UsPWRRQmZRIW23ZOp2nhzbRZvMirZJpImK3ZZM35A3TvqmTaojvAeZTLH5SJL35djoczZ/7KKvCxQwKoQtZBdfF/JASg2Ztv2Ukcl6FAMq+R8a07sgIQkqZJrN9zLa0lAMjHtfF/R170BG2yEm2nxdoMBQQZGbYrUsnEFGAaNCZtqkOmeQ0ReF7uGq9lvy1Rxkwc3vZDTLcmwPbP6eQKEiISqWWM1vgmPIjrdkZ18XV11+J7M2H0n0JxGKgbpjs9mjP9CREJViIbuZV82DsyzbNH5lmIbs1H6pNPRnVJbWxLCQp/YN/XlTvEWhmLeYfm+EXpjz7+Z/dKkXdFc+2rVqZ+hTH9bRYJgO7epEqwqf21vETtSMhJ6XDn9/ov6wMcKvzX4a2uwsPqHFI9FF9EAABIAAEAACQKCSEyhJgj93YU4jeecb7X/LZTI6wpqz9dl1b79hc4DZOViKtjnxa1LUUEh28WgqVjesltokwbD66NTzlaxCo3H1Xh9t+Gn0rbwqtDop4+plkb+cdOWOpqrNSTlLX3gDAtYEoA4EgECFJkBixmoqicQr9CA9HlxJErzOmH5B3vlG+99ySUNHFET9fV3qbVRxGkDcmPZvzKiqkdsfHNzENp7U6dHu6oiG6rrvdHi2m3jlj9votF/eqqtHsPhBi6rHNlTHDm772jDVlR+vFpzlj321NrHwyG60nsbposLq1COoelF1Y/OSbc5EyQ7gBQSAABAAApWIgKikUkc/JITTlWjMbgy1JAneDbNFVOhaj9bu8mg42k3HMO6/wVu+3qV6ZuOAL88PSJwRcmvG3x/MMJ1ieHBj0YCTWb06fXJ+wLzlNQwr9sw1y03m7kz7e6Z59eLF5fPJZ08N+eFUY+mTE7YXwplUYQEEvEkAbAEBIAAEApCAFxL8N3uex/9cvd928PtPjrERcrt6rX6h/QW0my7r6XJ2D9j4quqH5/EfXgzbOPfDNFaWyi92+9nZNX95Af/hedW6aa/fyZJlRV/itRk73kLdVetmz0i3ud6tqC5IgAAQAAJAAAhUQgJeSPCVkBoMGQi4TwA0gQAQAALlQgASfLlgB6dAAAgAASAABHxLABK8b/mCdSBQOgLQGwgAASBQQgLFJXhRIlMNAVeIPGMJeUA3IAAEgAAQCFgCIWtvMJdsHgIWsEPxQuDFJHgimwudczTgSpDt82i9wAlMAIFAJAAxA4FKRoC+lUfk2DwCr5IBsBluMQneRhdWgAAQAAJAAAgAgQAhAAk+QCYKwgQCZU4AHAIBIBDQBCDBl3b6IghqgCq8tFagPxAAAkAACJSY**R13Jwo80v3JTYWIXpCAm+tFNZk2ImBtn8knRpLUJ/IFARCMAYgEDZESAMQpVvL5G2P0BXdu791RMkeH+dGYgLCAABIBCwBAwdosUwJmDDryCBQ4KvIBMJwwACFYoADCbACej6xfPR6gAfRMCHDwk+4KcQBgAEgAAQqFQEMp+N17WpUqmGXLLBQoIvGTfoBQSAgP8SgMgqKoHcHtWEMEaIYEStgsRxCq+oA/XOuCDBe4cjWAECQAAIAAFfE8hBCT5UYfYyQllljhoucDbDcLyEBO+YC0iBABCorARg3ECgghCABF9BJhKGAQSAABAAAkDAmgAkeGsaUAcCQAAIlI4A9HaPgFBVJWksB9vd6wFaHhOABO8xMugABIAAEAACpSSQO7QB2yqilEagu2sCkOBd84FWIAAEgEDZEahsngaowl9UQ5r31bRDgvcVWbALBIAAECh7AihlTg2uXvZ+HXocF1TtWbWrn+qoTykbKVQO+7oQBv9xS3Ui3axA384L/eW6uQ5LOwKQ4O2AwCoQAAJAIEAJyGFXIcgaFC3X/OBVk2SqEsWfaK9N0s8yIS7irUEqZmujCMxy27vinp7Mf+w8kWtkLmW56FuZm4jKPHgYOxAAAkCgwhDQPRFvSIgKxOHUI5UvKEMdR05iEkWE4GQPRRCBw4/FOYbkTAoJ3hkZkAMBIAAEAokAH60Ww5TmiNU42UhhqZslxS/9UiOvQ1Ta6w38MrQACAoSfABMEoQIBIAAEPCIQBOFakV4HY+6lLtyBEF+FxQbSpBuRnJNYE8JBjeVK6caJPjKOe8waiAABCoOgcwJrYx1nRziLqtRlt4PjeGNKaUi/0R7sQY3czmrDBnFqlVmBUjwlXn2YexAAAhUBAJiMC0pLBegVYTxwBi8RAASvJdAghkgAASAABAoIQHo5hMCkOB9ghWMAgEgAASAABAoXwKQ4MuXP3gHAkAACAABGwINKCYYJ3RtIgxN3LuwwKY3rBQSgARfyAJqQAAIAAEgUO4E5mlj2irUbIMQLi7IHMx5ge2VeZ2XMOZSNqEXzEJYFksAEnyxiEABCAABIOBfBIQoNdsqEsNxSUVigXV1HY7JN+uTngUtSFKuJOf18P+7Qj3Qe3cyKrA1SPAVeHJhaEAACFRMAsZawfpeNYQoVfrsBElJOhskieNPM8EO7yyPJKhVwTXCcad9ndkspVyiiIyprfkYtZt2cF4iWN5NZVCzI0DYrcMqEAACQAAIVAwCFIZPUFeNxqmiw0GiuiRD4Z7tSRe140VJuiROzrufLYnWNtX/JYcvu2wt8bO6X4cDCd6vpweCAwJAAAhUYAJGTOIxicPELFE0SOJOLo+1TfAVeOxlMLSSJngqtuOb8+YuWbN42er5cxP7Ny241pGq1uW9KYt+XLxszeIlK6YM6xSO/lAsOo74oYlIwaqM6GhScmY2JOGlOcjm6vnThzcOMWnCAggAASAABIoQSBWF2zxbROyngs9y7k/PurOTy30557afhujTsHxsvGQJXtv2jVlD6qT8OW9U4sSJq06HdBs1oW+0HKkm4d0xQ+umrJuVOHHUnG//IxJGj32ukdxg9woPC8ZOrZ+IulvKT0eQhlOzzQe9WevM7DHDX1l2u82Qx00GoweMmfS0ySfqCAUIAAEgAARkAuv16bOz78k1P3sJVZT63jX8LKgKHk7JEnyb1q205/74bM+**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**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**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**24HpeV12jarm+nHCNWnWhyJbeEJ9rdj8zrmqIkXk/n159Bu/WG137jfjhORGmZGb2YhU9Rg5qhutcdgsFAIUA+XJMekWBYst948GagxAxxAgF3CECCd4dShdX5sUqdbspgh8P7nc1KEfnIJH3jDZdTV+/POnfz2KV7fTLyr5Zw2Md7QipJR6YW3iHpPcOyJSmHFXZeZWf/Yxi5Qdh2mUqoySx8kpnSXT5Pr7S/zFDuAC9HBHCj5NFPCDqyUf4yskMcPbqjcdVx4/ZL5R8NRAAE3CXglh4keLcwVQAlBieUuMfTHZGkr7fjlsRbbmQyXx/PY5L3brx3jFa19bZy7z27tvTZCcbawUI4I2q9cxpCStPxf5wzjP2LnfI3qitebav89hl6/CPUYw2IOlUwymNcdgFX7FXlucyILwvuYsXIdJZgxcAaMtmlFj2qg3HVMf6vwoEE1hAgWiDgggB8hbmAU6GaRmmjZgZbfrlXDKYzprURQ0tyyXqOJHTOuHpdLIdbmySawAg889l4XdsIh3MTSyi0OOmwyZVQwsQradySA4ZXf2MX7JNyOap3feajPqrvBzEf9FY804SoqnXVHdpMBKosvchcLO9LLkyRuLmg+tSn30wwrjjCb7roZhdQAwKBRcBpgg+sYUC0nhE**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" id="aimg_LhiGh" lazyloadthumb="1" onclick="zoom(this, this.src, 0, 0, 0)" onmouseover="img_onmouseoverfunc(this)"/)不知不觉ANT股价已经V型反转了
+
+*****
+
+####  Promeus  
+##### 21856#       发表于 2026-12-3 16:27
+
+提示: 作者被禁止或删除 内容自动屏蔽
+
+*****
+
+####  Promeus  
+##### 21857#       发表于 2026-12-3 16:30
+
+提示: 作者被禁止或删除 内容自动屏蔽
+
+*****
+
+####  startraveller  
+##### 21858#       发表于 2026-12-3 16:34
+
+[https://threejseval.com/ranking](https://threejseval.com/ranking) 
+
+好像M4还不错噢 
+
+*****
+
+####  StrangerJ  
+##### 21859#       发表于 2026-12-3 16:38
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70577680&amp;ptid=2275806" target="_blank">Promeus 发表于 2026-12-3 16:30</a>
+【【MiniMax M4内测】震惊！人类已经画了6000多年的鹈鹕骑车？！-哔哩哔哩】 https://b23.tv/BV1kHkkzjEXR
+ ...</blockquote>
+minimax本身h3就挺强的吧，在前端上发挥好也是合理的
+
+—— 来自 OPPO PKU110, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  Promeus  
+##### 21860#       发表于 2026-12-3 16:40
+
+提示: 作者被禁止或删除 内容自动屏蔽
+
+*****
+
+####  静哮苍穹  
+##### 21861#       发表于 2026-12-3 16:40
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70577661&amp;ptid=2275806" target="_blank">莱茵哈鲁特 发表于 2026-12-3 16:26</a>
+不知不觉ANT股价已经V型反转了</blockquote>
+大家以为ai要爆了，慌了一波，结果发现好像没爆，看看别的也没啥值得投的，就又回来了？
+
+—— 来自 vivo V2454A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
+*****
+
+####  静哮苍穹  
+##### 21862#       发表于 2026-12-3 16:42
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70577731&amp;ptid=2275806" target="_blank">Promeus 发表于 2026-12-3 16:40</a>
+那豆姐……</blockquote>
+叫你们看不起豆姐，哪天爆发了让你们认识她<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+—— 来自 vivo V2454A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
+*****
+
+####  纸皮  
+##### 21863#       发表于 2026-12-3 17:12
+
+<img src="static/image/smiley/face2017/077.png" referrerpolicy="no-referrer">正巧手上有个项目，需要一点模型互动性，要是minimax给力就用它出了，看上去是真不错啊
+
+*****
+
+####  hugosol  
+##### 21864#       发表于 2026-12-3 17:13
+
+玩了一下pi-durable，简直是pi-core-2.0，可玩性太高了
+
+这名字还是取得太保守了，他们好像只在直播提了一嘴Armin在上面跑了20几个subagent，好多新特性都非常有意思，不过不是做agent开发的都看不懂有啥用吧
+
+*****
+
+####  紧那罗  
+##### 21865#       发表于 2026-12-3 17:22
+
+实验了两天，感觉让astra审查noen的代码不是个好办法
+
+GPT的防御力太高了 你让他查问题每轮都能找出几个来 你问他找全了没有 他说全了 回头neon改完他还能再找出一堆……
+
+看来还是让sol写吧 写完astra、neon分别查一次 ，交替轮次能少非常非常多
+
+*****
+
+####  qz66618  
+##### 21866#       发表于 2026-12-3 17:25
+
+才知道minimax竟然是卡最多的那一家<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+*****
+
+####  tonyunreal  
+##### 21867#       发表于 2026-12-3 17:33
+
+gta移植项目之一Leonida Legacy的作者因为反代了Snapchat $60万刀价值的token被抓进去了<img src="static/image/smiley/face2017/066.png" referrerpolicy="no-referrer">
+
+—— 来自 Xiaomi 25060RK16C, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  白日依山尽  
+##### 21868#       发表于 2026-12-3 17:55
+
+minimax如果真的前端快速达到了opus5.5水平，是不是说明A之前搞的one shot没有护城河？
+
+*****
+
+####  lactone  
+##### 21869#       发表于 2026-12-3 18:03
+
+最近他们搞的数千agent冲击哥猜的排名榜里minimax 有个内部模型m78很强
+
+—— 来自 vivo V2505A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  77BBC  
+##### 21870#       发表于 2026-12-3 18:28
+
+再见了，所有的土耳其人，订不了Google One了
+
+*****
+
+####  Promeus  
+##### 21871#       发表于 2026-12-3 18:30
+
+提示: 作者被禁止或删除 内容自动屏蔽
+
+*****
+
+####  lactone  
+##### 21872#       发表于 2026-12-3 18:32
+
+当务之急是二创一个小大娘
+
+—— 来自 vivo V2505A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  frankCC  
+##### 21873#       发表于 2026-12-3 18:35
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70578200&amp;ptid=2275806" target="_blank">lactone 发表于 2026-12-3 18:32</a>
+
+当务之急是二创一个小大娘
+
+—— 来自 vivo V2505A, Android 17, 鹅球 v4.1.2</blockquote>
+
+<img src="https://img.stage1st.com/forum/202612/03/183529lr8n1reej7n7jjsj.png" referrerpolicy="no-referrer">
+
+<strong>s1p-paste-1796294130211.png</strong> (1.63 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-3 18:35 上传
+
+海螺娘早就有了
+
+*****
+
+####  Promeus  
+##### 21874#       发表于 2026-12-3 18:37
+
+提示: 作者被禁止或删除 内容自动屏蔽
+
+*****
+
+####  紧那罗  
+##### 21875#       发表于 2026-12-3 18:45
+
+我一直感觉前端就没啥护城河，包括我看你们说GPT做前端沟槽的审美。我感觉我让他用image2先画原型好像也没啥问题。。。。
+
+*****
+
+####  纸皮  
+##### 21876#       发表于 2026-12-3 18:55
+
+前端这块我感觉对每一个痛点有针对性训练可以四两拨千斤，但是大家都没有的时候硬实力对对碰也很见真章
+
+审美也就是其中一个痛点，一般的审美肯定有训练
+
+我做建筑，需要模型同时有建筑的审美和空间理解能力和对应的基础知识，还有稳定性<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">基本上都是训练不多的领域，像GPT根本不懂建筑
+
+小大这次出的测试里有一个飞机场的，还有一个小的室内场景，就看了都非常中意
+
+当然生图还是圣·豆包，seedream除了发散不如bananapro，其他都是劲霸强
+
+*****
+
+####  qz66618  
+##### 21877#       发表于 2026-12-3 19:31
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70578190&amp;ptid=2275806" target="_blank">Promeus 发表于 2026-12-3 18:30</a>
+猫老板好像说ds要更新了，还真是12.4？</blockquote>
+他自己也是猜的，不过十二月分可能性很大罢了
+
+—— 来自 HUAWEI HBP-AL00, Android 12, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
+*****
+
+####  qwased  
+##### 21878#       发表于 2026-12-3 19:38
+
+ 本帖最后由 qwased 于 2026-12-3 19:40 编辑 
+
+今天好像大新闻不断啊
+小大m78看评测，建模能力很不错
+step5pro完成预训练了，保持step5势头的话有可能k31p打底的能力
+ds发了一个开源模型监管的文件
+豆姐的新模型也上了，可能就是张一口鸟说的5t大馍
+
+*****
+
+####  lactone  
+##### 21879#       发表于 2026-12-3 19:40
+
+珠海航展<img src="static/image/smiley/face2017/002.png" referrerpolicy="no-referrer">
+
+—— 来自 vivo V2505A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  icebluesky  
+##### 21880#       发表于 2026-12-3 19:43
+
+minimax骗过我太多次了
+
+等真出来了再说
+
+
+*****
+
+####  whzfjd  
+##### 21881#       发表于 2026-12-3 19:50
+
+ai 写的代码和测试看不过来，让它总结，但没有源码知识看不懂总结在说啥，只看到它说都过了，只能相信相信的力量，如何找回人类的尊严。
+
+*****
+
+####  pure_liquid  
+##### 21882#       发表于 2026-12-3 19:53
+
+<blockquote>qwased 发表于 2026-12-3 19:38
+今天好像大新闻不断啊
+
+小大m78看评测，建模能力很不错
+
+step5pro完成预训练了，保持step5势头的话有可能k31p ...</blockquote>
+MiniMax和Step的推看到了
+
+豆包的消息是发在哪里的？
+
+*****
+
+####  tillnight  
+##### 21883#       发表于 2026-12-3 20:00
+
+ 本帖最后由 tillnight 于 2026-12-3 20:01 编辑 
+
+step卡不多，minimax要分给赚钱的视频音频业务，这两家练出来可用的大模就是又一次打脸那个爱跟着美模叙事的猫老板了。
+
+*****
+
+####  qwased  
+##### 21884#       发表于 2026-12-3 20:01
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70578403&amp;ptid=2275806" target="_blank">pure_liquid 发表于 2026-12-3 19:53</a>
+MiniMax和Step的推看到了
+
+豆包的消息是发在哪里的？</blockquote>
+trae在公开测试，脏token测试显示就是豆包
+但是实在太慢了测不出能力<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  赤星ビスコ  
+##### 21885#       发表于 2026-12-3 20:04
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70578397&amp;ptid=2275806" target="_blank">whzfjd 发表于 2026-12-3 19:50</a>
+ai 写的代码和测试看不过来，让它总结，但没有源码知识看不懂总结在说啥，只看到它说都过了，只能相信相信 ...</blockquote>
+眼一闭心一横不管了呗。只能靠自己或者另一个agent测试实际行为，测出来有问题再问agent为什么<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+现在说是开发，实际干的基本都是测试的活，里面具体实现也读不了，只要最终表现看起来没问题就当没问题
+
+*****
+
+####  Promeus  
+##### 21886#       发表于 2026-12-3 20:04
+
+提示: 作者被禁止或删除 内容自动屏蔽
+
+*****
+
+####  lactone  
+##### 21887#       发表于 2026-12-3 20:36
+
+kuka-t怕不是豆包传说中的5t大魔？
+
+—— 来自 vivo V2505A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  lactone  
+##### 21888#       发表于 2026-12-3 20:37
+
+我现在发现国模这几家报销体验，ds最好，直接线上开线上退，速度快
+
+阿里qwen最差，改抬头得上传工作证明<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
+
+—— 来自 vivo V2505A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  UncleDracula  
+##### 21889#       发表于 2026-12-3 20:40
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70578397&amp;ptid=2275806" target="_blank">whzfjd 发表于 2026-12-3 19:50</a>
+
+ai 写的代码和测试看不过来，让它总结，但没有源码知识看不懂总结在说啥，只看到它说都过了，只能相信相信 ...</blockquote>
+人类的尊严，现在只能体现在他出错时喊：“淦你娘！OOOXXX”了
+
+*****
+
+####  andychen  
+##### 21890#       发表于 2026-12-3 20:40
+
+不要相信任何qwen和豆包的大参数LLM参数
+
+*****
+
+####  Promeus  
+##### 21891#       发表于 2026-12-3 20:42
+
+提示: 作者被禁止或删除 内容自动屏蔽
+
+*****
+
+####  qwased  
+##### 21892#       发表于 2026-12-3 20:43
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70578544&amp;ptid=2275806" target="_blank">Promeus 发表于 2026-12-3 20:42</a>
+Kuka-t中午上线，到现在没有任何测试结果，也是非常爆笑了</blockquote>
+完全跑不出结果，卡个半死<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  Promeus  
+##### 21893#       发表于 2026-12-3 20:44
+
+提示: 作者被禁止或删除 内容自动屏蔽
+
+*****
+
+####  andychen  
+##### 21894#       发表于 2026-12-3 20:56
+
+minimax m4的定价出了，如果真是3T模型很有竞争力
+
+*****
+
+####  火箭助推电锯  
+##### 21895#       发表于 2026-12-3 21:14
+
+M4官方公布模型参数了，就是3T
+
+*****
+
+####  飞剪号  
+##### 21896#       发表于 2026-12-3 21:58
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70578551&amp;ptid=2275806" target="_blank">Promeus 发表于 2026-12-3 20:44</a>
+
+Ds那个监管条例是不是用4.1p写的</blockquote>
+有些词句的鱼味还是很明显的
+
+*****
+
+####  狭义文具爱好者  
+##### 21897#       发表于 2026-12-3 22:10
+
+这个api定价，结合以往的minimax code，乍一看有竞争力的，如果后端太差当我没说
+
+B1AC5E280BC326768BDE60221C49186B.png
+(46.3 KB, 下载次数: 2)
+
+下载附件
+
+2026-12-3 22:10 上传
+
+<img src="https://img.stage1st.com/forum/202612/03/221006fpgz58beep554hp8.png" referrerpolicy="no-referrer">
+
+*****
+
+####  pure_liquid  
+##### 21898#       发表于 2026-12-3 22:35
+
+MiniMax家的Coding Plan订阅大概是给几倍的额度，有没有坛友测算过？
+
+*****
+
+####  tillnight  
+##### 21899#       发表于 2026-12-3 22:38
+
+kuka看前端疑似gpt-like，说好的不蒸馏呢<img src="static/image/smiley/face2017/049.png" referrerpolicy="no-referrer">
+
+*****
+
+####  紧那罗  
+##### 21900#       发表于 2026-12-3 22:43
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70578397&amp;ptid=2275806" target="_blank">whzfjd 发表于 2026-12-3 19:50</a>
+
+ai 写的代码和测试看不过来，让它总结，但没有源码知识看不懂总结在说啥，只看到它说都过了，只能相信相信 ...</blockquote>
+<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">大力出奇迹 开n路agent做独立黑盒测试验收 没出bug就是没问题
+
+*****
+
+####  qwased  
+##### 21901#       发表于 2026-12-3 22:49
+
+2.74T 总参数、66B 激活参数（每 token）、MoE 架构
+
+这个定价应该毛利还不低
+
+*****
+
+####  拯救节操希灵宅  
+##### 21902#       发表于 2026-12-3 23:03
+
+m4意外地挺会说人话的，但确实不便宜，好在没有5小时限额，最便宜的go套餐的周限额够完整地执行完一个前端任务了
+
+*****
+
+####  qz66618  
+##### 21903#       发表于 2026-12-3 23:07
+
+m4应该是问鼎国模sota了，ds这个月能发吗<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+*****
+
+####  88316756  
+##### 21904#       发表于 2026-12-3 23:13
+
+这个月国产大模还有DS和GLM没发，
+
+话说大家这么快都用上950dt了啊，Minimax的也已经上了昇腾。
+
+<img src="https://img.stage1st.com/forum/202612/03/231237cnmlmb47hm2w3x5l.webp" referrerpolicy="no-referrer">" src="static/image/common/none.gif" referrerpolicy="no-referrer">
+
+<strong>me_ykrank_s1next_1796310757202_1.webp</strong> (99.04 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-3 23:12 上传
+
+*****
+
+####  frankCC  
+##### 21905#       发表于 2026-12-3 23:18
+
+前几天还看到一个帖子说，MiniMax最好的归宿就是被藤子收购，正好补足短板，可以用来对抗字节，觉得还挺合理的，没想到过了几天，就成国模sota了。
+
+*****
+
+####  ycjiang1337  
+##### 21906#       发表于 2026-12-3 23:26
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70579011&amp;ptid=2275806" target="_blank">frankCC 发表于 2026-12-3 23:18</a>
+
+前几天还看到一个帖子说，MiniMax最好的归宿就是被藤子收购，正好补足短板，可以用来对抗字节，觉得还挺合 ...</blockquote>
+Seed2.1 Pro甚至打不过Hy4
+
+*****
+
+####  QShen  
+##### 21907#       发表于 2026-12-3 23:29
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70579011&amp;ptid=2275806" target="_blank">frankCC 发表于 2026-12-3 23:18</a>
+前几天还看到一个帖子说，MiniMax最好的归宿就是被藤子收购，正好补足短板，可以用来对抗字节，觉得还挺合 ...</blockquote>
+腾讯内部还是想把hy搞起来的
+
+*****
+
+####  拯救节操希灵宅  
+##### 21908#       发表于 2026-12-3 23:34
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70578894&amp;ptid=2275806" target="_blank">pure_liquid 发表于 2026-12-3 22:35</a>
+
+MiniMax家的Coding Plan订阅大概是给几倍的额度，有没有坛友测算过？</blockquote>
+目测go套餐估计是在2~3倍的样子
+
+*****
+
+####  frankCC  
+##### 21909#       发表于 2026-12-3 23:37
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70579033&amp;ptid=2275806" target="_blank">ycjiang1337 发表于 2026-12-3 23:26</a>
+
+Seed2.1 Pro甚至打不过Hy4</blockquote>
+说的补足短板是指生成音乐、视频这些，很难想象藤子竟然在这方面动作很少。
+
+*****
+
+####  hugosol  
+##### 21910#       发表于 2026-12-3 23:39
+
+<img src="static/image/smiley/face2017/109.png" referrerpolicy="no-referrer">刚刚过去几个小时发生了什么，国模SOTA？
+
+*****
+
+####  chuchoselph  
+##### 21911#       发表于 2026-12-3 23:40
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70578267&amp;ptid=2275806" target="_blank">纸皮 发表于 2026-12-3 18:55</a>
+
+前端这块我感觉对每一个痛点有针对性训练可以四两拨千斤，但是大家都没有的时候硬实力对对碰也很见真章
+
+审 ...</blockquote>
+建筑生图豆包能用啊？要开订阅么？
+
+*****
+
+####  noneoneone  
+##### 21912#       发表于 2026-12-3 23:48
+
+这样看MiniMax套餐还挺不错的，有flash有sota还有视频生成
+
+——来自 2410DPN6CC 上的 [S1er 客户端](https://s1er.pages.dev)
+
+*****
+
+####  浅夏晴雨  
+##### 21913#       发表于 2026-12-3 23:54
+
+kuka-t 我看模型标识就是 seed 2.5 了
+
+*****
+
+####  巨魔已被忠诚  
+##### 21914#       发表于 2026-12-4 00:08
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70578397&amp;ptid=2275806" target="_blank">whzfjd 发表于 2026-12-3 19:50</a>
+
+ai 写的代码和测试看不过来，让它总结，但没有源码知识看不懂总结在说啥，只看到它说都过了，只能相信相信 ...</blockquote>
+设计模式多少学一点，不会就问AI，拿你玩过的游戏往上套，知道点基本概念。
+
+然后没经验就多花几毛钱，流程图会看吗，开一个新会话，用问答模式，让AI 总结业务流程和实现方式的架构框架。现在的AI智力应该会把业务和数据分开（算法和结构）。
+
+再细节的就算了。
+
+*****
+
+####  纸皮  
+##### 21915#       发表于 2026-12-4 00:16
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70579075&amp;ptid=2275806" target="_blank">chuchoselph 发表于 2026-12-3 23:40</a>
+
+建筑生图豆包能用啊？要开订阅么？</blockquote>
+我是平常订阅的建筑专业平台的，seedream5pro和5.5都很好用，我更倾向于5.5
+
+豆包工作里应该是能用吧
+
+*****
+
+####  纸皮  
+##### 21916#       发表于 2026-12-4 00:18
+
+<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">正在测试做一个小水球，结果hy4flash这个坑比写的提示词说沙子要颗粒清晰，小大和1000粒沙子死磕了半小时……
+
+*****
+
+####  拯救节操希灵宅  
+##### 21917#       发表于 2026-12-4 00:31
+
+咕咕嘎嘎这tpu算力感觉也顶不太住啊
+
+*****
+
+####  木水风铃  
+##### 21918#       发表于 2026-12-4 00:43
+
+梁子给点力啊，国模sota都不保了咋办
+
+*****
+
+####  startraveller  
+##### 21919#       发表于 2026-12-4 00:43
+
+stepfun、ds 和 glm 这个月还有活，连豆姐都动了。就 kimi 成小丑了吗
+
+*****
+
+####  木水风铃  
+##### 21920#       发表于 2026-12-4 00:52
+
+不过minimax这次模型要是不够给力，是不是搞不好就没下一次了？
+
+
+*****
+
+####  赤星ビスコ  
+##### 21921#       发表于 2026-12-4 01:13
+
+minimax在音视频细分领域一直表现不错。够用，比sd便宜
+
+*****
+
+####  fsckamui  
+##### 21922#       发表于 2026-12-4 01:46
+
+<blockquote>静哮苍穹 发表于 2026-12-3 16:40
+大家以为ai要爆了，慌了一波，结果发现好像没爆，看看别的也没啥值得投的，就又回来了？
+
+—— 来自 vivo ...</blockquote>
+一堆只看价不看量的优质韭菜，交易量一直萎缩，股价涨了就等你们韭菜接盘
+
+*****
+
+####  qwased  
+##### 21923#       发表于 2026-12-4 02:09
+
+27b好像真要发布了，huggingface在预热
+
+*****
+
+####  纸皮  
+##### 21924#       发表于 2026-12-4 02:19
+
+ 本帖最后由 纸皮 于 2026-12-4 02:40 编辑 
+
+充了49的，先测试玩一玩让它做个水球，three.js，单html，提示词是hy4flash帮忙写的，提供了一张随便生成的参考图，提了几次简单修改意见
+
+半价时段，用了周限额的70%
+
+<img src="static/image/smiley/face2017/022.png" referrerpolicy="no-referrer">坑比提示词让小大建了1000个砂砾死磕物理，虽然物理可以了但是和整体风格不合还是让它换掉了，浪费了很多token，还把后面带偏了，都是坑比提示词和我没认真看的错，M4本身虽然是有雷霆大思考，但倒也没有那么贵
+
+这个测试涉及水、岛、沙子、水草、鱼好几个物理效果，我关心的点是：
+
+果冻水和底部的沙子要随着旋转球体有阻尼的运动 ：<img src="static/image/smiley/face2017/032.png" referrerpolicy="no-referrer">好顶赞，虽然沙子花了很多时间但不是它的错，而且现在大角度高速转效果也还不错
+
+让它自己创作的小动物和水里的生态：动来动去的小螃蟹可爱，不晃动球的时候小鱼挺好的，<img src="static/image/smiley/face2017/212.png" referrerpolicy="no-referrer">原本晃球没有扰动，要求修改了
+
+水的质感和小岛浮动在水上的运动：<img src="static/image/smiley/face2017/032.png" referrerpolicy="no-referrer">好顶赞，完全符合预期，水的效果很喜欢
+
+<img src="https://img.stage1st.com/forum/202612/04/022852gywgredled7lj27e.jpg" referrerpolicy="no-referrer">
+
+<strong>002.jpg</strong> (63.68 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-4 02:28 上传
+
+<img src="https://img.stage1st.com/forum/202612/04/024017a66dg6mbtge6xxxa.gif" referrerpolicy="no-referrer">
+
+<strong>生态球 - 副本.gif</strong> (1.79 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-4 02:40 上传
+
+第二个是gif不知道能不能动
+
+玩爽到了，之后再测建筑模型
+
+*****
+
+####  ysubm  
+##### 21925#       发表于 2026-12-4 02:50
+
+直接定了个explore套餐。
+
+我现在claude做前端，neon指挥，sol和deepseek做苦力。我非常希望能替代目前claude在我这的作用。（我是真想让claude死）
+
+试着做了个新任务。
+我直说，很烂。
+当然，不是说不好看，我觉得是官方agent的取向问题。minimax和很多力工模型一样，沟通能力很弱，上手就是先干活，干完一看挺好看，细琢磨哪哪都不对。
+看得我翻了个白眼。还得是先把我的discuss skill先装上（claude是为数不多不用安装这个技能的ai）。聊着聊着也是一副猴急的样子，一个发散的探索型对话，一定要变成grill me。
+
+当然，并不笨，指出一些准则和方向之后，也能想到一些有「设计」逻辑的东西。加上实操能力还可以。
+当不了设计师，当个小美工吧。
+
+另：没5小时限额，一次对话到上下文1m聊满，用了周限的5％。
+再另：官方agent说给我个重置次数，但并没有，纯逗我玩，唉……啥啊……
+
+—— 来自 [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
+*****
+
+####  纸皮  
+##### 21926#       发表于 2026-12-4 03:03
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70579328&amp;ptid=2275806" target="_blank">ysubm 发表于 2026-12-4 02:50</a>
+
+直接定了个explore套餐。
+
+我现在claude做前端，neon指挥，sol和deepseek做苦力。我非常希望能替代目前clau ...</blockquote>
+重置卡到了啊，站内信那边发了个消息
+
+*****
+
+####  紧那罗  
+##### 21927#       发表于 2026-12-4 07:12
+
+当初m2.5是少数我订完就后悔，最后用都没用的模型。
+这次m4谨慎观望先
+
+*****
+
+####  frankCC  
+##### 21928#       发表于 2026-12-4 07:55
+
+ 本帖最后由 frankCC 于 2026-12-4 08:25 编辑 
+
+我服了，氖基米也是神了。 昨天看 M4 发布手痒测 oneshot，受 6000 年鹈鹕启发，想试试用代码复刻游戏 CG效果怎么样。先让氖基米写了份烬 CG 的 prompt，它自己又花了一个多小时搓出个视频，效果一般但好歹跑通了，我就放心把prompt 丢给 Trae 上的 kuka-T 和 M4 挂着。
+
+结果一觉醒来，M4 直接把我 Trae 的 token 烧干了，问了下进度跑完起码还得 4 小时。我还纳闷就算雷霆大思考怎么消耗差这么多，回去一问氖基米才坦白：这份自己写的 prompt，轮到它自己执行时直接偷懒，碰到难搞的要求顺手跳过，另两个倒老老实实照单全收，通宵一点点抠细节微调，直接给我气笑了。
+
+幸好 kuka-T 免费，折腾一宿好歹交了卷，结果点开一看，效果甚至打不过氖基米一小时偷工减料出来的成品……不知道有没有人想看，我要不发B站，顺便挂个邀请回点 token的血。
+
+*****
+
+####  大金刚剑桥鼓掌  
+##### 21929#       发表于 2026-12-4 08:11
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70579460&amp;ptid=2275806" target="_blank">frankCC 发表于 2026-12-4 07:55</a>
+
+我服了，氖基米也是神了。 昨天看 M4 发布手痒测 oneshot，受 6000 年鹈鹕启发，想试试用代码复刻游戏 CG效 ...</blockquote>
+发发发，想看<img src="static/image/smiley/face2017/044.png" referrerpolicy="no-referrer">
+
+*****
+
+####  heemoon  
+##### 21930#       发表于 2026-12-4 08:37
+
+minmax咋用比较好？接api还是用官方的minmax code？
+
+[论坛助手,iPhone](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2029836)
+
+*****
+
+####  ttoady  
+##### 21931#       发表于 2026-12-4 08:37
+
+品鉴一下minimax m4<img src="static/image/smiley/face2017/034.png" referrerpolicy="no-referrer">
+
+*****
+
+####  lactone  
+##### 21932#       发表于 2026-12-4 09:08
+
+怎么知乎咩鳖党这就应激了
+
+这还有差距就应激成这样<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+—— 来自 vivo V2505A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  cscbzcbz  
+##### 21933#       发表于 2026-12-4 09:09
+
+4.1p来，等得我好苦啊<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">
+
+[论坛助手,iPhone](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2029836)
+
+*****
+
+####  bartholo4  
+##### 21934#       发表于 2026-12-4 09:37
+
+所有资产从零开始生成做MV算是跑通了
+[https://www.bilibili.com/video/BV1JhkHzSEwr/](https://www.bilibili.com/video/BV1JhkHzSEwr/)
+
+算是个小突破 有空赏个一键三连~
+
+想做这个MV有10来年了，google的ultra全家桶终于是能在生态内不花钱的跑通
+
+趁着这波AI拟人IP火，把以前学生时代想做的东西每天抽空搞一搞，也算是圆梦了
+
+AI=从人类中诞生的怪异 这个母题也是neon想出来，还挺克苏鲁的~
+
+*****
+
+####  子虚乌有  
+##### 21935#       发表于 2026-12-4 09:52
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70579414&amp;ptid=2275806" target="_blank">紧那罗 发表于 2026-12-4 07:12</a>
+
+当初m2.5是少数我订完就后悔，最后用都没用的模型。
+
+这次m4谨慎观望先</blockquote>
++65535
+
+龙虾热的时候小大是我接触的第一个大模型，因为便宜。那叫一个难用
+
+*****
+
+####  纸皮  
+##### 21936#       发表于 2026-12-4 09:53
+
+早上让小大把昨晚做的水球加上钓鱼喂鱼和喂海鸥升级这种小系统
+<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">雷霆大思考——不能放它自己在那自己测试，磨磨叽叽
+
+用完了周额度，还好有重制
+
+*****
+
+####  icebluesky  
+##### 21937#       发表于 2026-12-4 10:06
+
+<blockquote>子虚乌有 发表于 2026-12-4 09:52
++65535
+
+龙虾热的时候小大是我接触的第一个大模型，因为便宜。那叫一个难用 ...</blockquote>
+我记得那会儿一到高峰期就疯狂429，根本没法用
+
+*****
+
+####  qwased  
+##### 21938#       发表于 2026-12-4 10:10
+
+<img src="https://img.stage1st.com/forum/202612/04/100955kszraf7hmi2tzzkb.jpg" referrerpolicy="no-referrer">
+
+<strong>PixPin_2026-12-04_10-09-50.jpg</strong> (218.85 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-4 10:09 上传
+
+[https://huggingface.co/Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+
+我的天呐35A3B大人
+
+*****
+
+####  ysubm  
+##### 21939#       发表于 2026-12-4 10:15
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70579334&amp;ptid=2275806" target="_blank">纸皮 发表于 2026-12-4 03:03</a>
+重置卡到了啊，站内信那边发了个消息</blockquote>
+那我重置卡没到啊。我也接到站内信了，点开一看并没有重置卡。
+
+—— 来自 [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
+*****
+
+####  纸皮  
+##### 21940#       发表于 2026-12-4 10:18
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70579994&amp;ptid=2275806" target="_blank">ysubm 发表于 2026-12-4 10:15</a>
+
+那我重置卡没到啊。我也接到站内信了，点开一看并没有重置卡。
+
+—— 来自 鹅球 v4.1.2-alpha ...</blockquote>
+<img src="static/image/smiley/face2017/022.png" referrerpolicy="no-referrer">难不成是什么草台，我都已经用了
+
+*****
+
+####  tonyunreal  
+##### 21941#       发表于 2026-12-4 10:26
+
+ 本帖最后由 tonyunreal 于 2026-12-4 10:41 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70579966&amp;ptid=2275806" target="_blank">qwased 发表于 2026-12-4 10:10</a>
+[https://huggingface.co/Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+
+我的天呐35A3B大人</blockquote>
+量化之后实际大小比3.5翻了一倍
+
+内存容量扛不住啊
+<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
+
+搜了一下说llama.cpp用--lazy-mode on就能不加载n-gram到内存
+
+搞一个最新版试试
+
+*****
+
+####  小野賢章  
+##### 21942#       发表于 2026-12-4 10:39
+
+我感觉前端 one shot 能力和后端能力或者说防御式编程是很难兼得的<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  qwased  
+##### 21943#       发表于 2026-12-4 10:40
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70580057&amp;ptid=2275806" target="_blank">tonyunreal 发表于 2026-12-4 10:26</a>
+量化之后实际大小比3.5翻了一倍
+
+内存容量扛不住啊</blockquote>
+ple不用放内存的，那块大的权重能放进内存就可以
+
+*****
+
+####  lactone  
+##### 21944#       发表于 2026-12-4 10:44
+
+本地之王要来了吗<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+—— 来自 vivo V2505A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  很久就在那边l  
+##### 21945#       发表于 2026-12-4 10:57
+
+workbuddy上M4的倍率0.35
+
+*****
+
+####  Promeus  
+##### 21946#       发表于 2026-12-4 11:05
+
+提示: 作者被禁止或删除 内容自动屏蔽
+
+*****
+
+####  泰坦失足  
+##### 21947#       发表于 2026-12-4 11:07
+
+在过去还不能直接丢给AI说“这是模型权重，你去把这模型在本地跑起来”的时候，Qwen甚至提供自己的Vllm/Sglang Docker方便一键挂载，而不是靠ChatGPT网页版查询到底工作链上哪一环除出了问题。
+
+*****
+
+####  cscbzcbz  
+##### 21948#       发表于 2026-12-4 11:09
+
+3B激活也太强了<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">
+
+[论坛助手,iPhone](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2029836)
+
+*****
+
+####  qwased  
+##### 21949#       发表于 2026-12-4 11:27
+
+qwen4 35A3B的前端/体素建模比3.8 27b要强，核弹瘫坐了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">而且没有那种没完没了的雷霆思考了
+
+等strata更新
+
+*****
+
+####  noneoneone  
+##### 21950#       发表于 2026-12-4 11:30
+
+先暂缓从椅子上站起来，万一qwen4 27b还能爆更大的核弹呢
+
+——来自 2410DPN6CC 上的 [S1er 客户端](https://s1er.pages.dev)
+
+*****
+
+####  tillnight  
+##### 21951#       发表于 2026-12-4 11:33
+
+<blockquote>Promeus 发表于 2026-12-4 11:05
+限时半价吧</blockquote>
+参考glm系的api定价的话，这个积分是符合比例的。没错，其实api价格就比glm5.4低不少。。
+
+*****
+
+####  distrowatch  
+##### 21952#       发表于 2026-12-4 11:41
+
+好大啊q8要62g，减去18g ngram也要44g权重，跟iq3s的flash next差不多了
+
+—— 来自 Google Pixel 11, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
+*****
+
+####  qz66618  
+##### 21953#       发表于 2026-12-4 11:56
+
+猫榜推理测试m4没打过DS<img src="static/image/smiley/face2017/024.png" referrerpolicy="no-referrer">难道真的是前端进步巨大，其余领域正常迭代吗
+
+—— 来自 HUAWEI HBP-AL00, Android 12, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
+*****
+
+####  mitzvah  
+##### 21954#       发表于 2026-12-4 12:11
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70580514&amp;ptid=2275806" target="_blank">qz66618 发表于 2026-12-4 11:56</a>
+
+猫榜推理测试m4没打过DS难道真的是前端进步巨大，其余领域正常迭代吗
+
+—— 来自 HUAWEI HBP-AL00, Android ...</blockquote>
+在最近claude破坏事件后，鬼佬搞了一个高难度复杂任务长时间运行破坏概率标榜，1017只稍稍落后于Google家那些元素周期表与astra，强于fable5.2，打不过完全正常
+
+*****
+
+####  zhanglei1943  
+##### 21955#       发表于 2026-12-4 12:16
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70580115&amp;ptid=2275806" target="_blank">小野賢章 发表于 2026-12-4 10:39</a>
+
+我感觉前端 one shot 能力和后端能力或者说防御式编程是很难兼得的</blockquote>
+前端one shot能力 ≈ 发散能力
+
+后端能力 ≈ 逻辑推理能力
+
+*****
+
+####  kinfox  
+##### 21956#       发表于 2026-12-4 12:33
+
+<blockquote>qwased 发表于 2026-12-4 11:27
+qwen4 35A3B的前端/体素建模比3.8 27b要强，核弹瘫坐了而且没有那种没完没了的雷霆思考了
+
+等strata更新 ...</blockquote>
+我在X上看了一圈，大家都非常的满意这个模型的表现。所以我现在非常之期待，就等strata更新了。
+
+不愧是本地模型之王啊，qwen4又王者归来了。
+
+*****
+
+####  med  
+##### 21957#       发表于 2026-12-4 12:43
+
+6.2的sol是不是也炸了 <img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  你谁  
+##### 21958#       发表于 2026-12-4 12:45
+
+ 本帖最后由 你谁 于 2026-12-4 12:47 编辑 
+
+111111111111
+
+*****
+
+####  med  
+##### 21959#       发表于 2026-12-4 12:46
+
+从6Astra切换到6.2Sol，好明显的智力落差 <img src="static/image/smiley/face2017/091.png" referrerpolicy="no-referrer"> 
+
+*****
+
+####  qwased  
+##### 21960#       发表于 2026-12-4 12:50
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70580702&amp;ptid=2275806" target="_blank">med 发表于 2026-12-4 12:46</a>
+从6Astra切换到6.2Sol，好明显的智力落差</blockquote>
+跟灰测完全不是一个东西了。。。安全对齐害人啊
+
+
+*****
+
+####  人畜无害沃特碧  
+##### 21961#       发表于 2026-12-4 12:56
+
+qwen4小模型本地要部署的话需要什么配置？
+
+*****
+
+####  IIIIIlllllIIIII  
+##### 21962#       发表于 2026-12-4 13:03
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70580726&amp;ptid=2275806" target="_blank">人畜无害沃特碧 发表于 2026-12-4 12:56</a>
+qwen4小模型本地要部署的话需要什么配置？</blockquote>
+假如考虑后续膨胀的话可能要256+8的mac之类的了
+
+— from motorola XT2603-1, Android 17, [S1 Next Goose](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
+*****
+
+####  静哮苍穹  
+##### 21963#       发表于 2026-12-4 13:04
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70578526&amp;ptid=2275806" target="_blank">lactone 发表于 2026-12-3 20:37</a>
+我现在发现国模这几家报销体验，ds最好，直接线上开线上退，速度快
+
+阿里qwen最差，改抬头得上传工作证明</blockquote>
+你把阿里想象成一个政府机关就行了，还是那种投诉没人管的政府机关
+
+—— 来自 vivo V2454A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
+*****
+
+####  squallx2  
+##### 21964#       发表于 2026-12-4 13:05
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70580711&amp;ptid=2275806" target="_blank">qwased 发表于 2026-12-4 12:50</a>
+
+跟灰测完全不是一个东西了。。。安全对齐害人啊</blockquote>
+我感觉对齐也不至于差距这么大 估计是太强了怕影响旗舰换了个更小的模型
+
+*****
+
+####  andychen  
+##### 21965#       发表于 2026-12-4 13:27
+
+灰测这东西不就是市场营销么，我都是当乐子看的，做不得真啊
+
+*****
+
+####  101  
+##### 21966#       发表于 2026-12-4 13:33
+
+这次35b是1m上下文?
+
+*****
+
+####  hgfdsa  
+##### 21967#       发表于 2026-12-4 13:37
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70580726&amp;ptid=2275806" target="_blank">人畜无害沃特碧 发表于 2026-12-4 12:56</a>
+
+qwen4小模型本地要部署的话需要什么配置？</blockquote>
+等strata支持吧，猜一个最低24G内存+8G的显卡
+
+*****
+
+####  静哮苍穹  
+##### 21968#       发表于 2026-12-4 13:38
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70580851&amp;ptid=2275806" target="_blank">101 发表于 2026-12-4 13:33</a>
+这次35b是1m上下文?</blockquote>
+对的，原生1m
+
+—— 来自 vivo V2454A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
+*****
+
+####  neptunehs  
+##### 21969#       发表于 2026-12-4 13:50
+
+ 本帖最后由 neptunehs 于 2026-12-4 13:54 编辑 
+
+ds二次元人物建模基本做不到 小大有点贵
+我期待qwen4 27b未来能不能有一个微调能干这活是不是有点儿异想天开？
+
+—— 来自 vivo V2561A, Android 16, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
+*****
+
+####  qwased  
+##### 21970#       发表于 2026-12-4 13:51
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70580865&amp;ptid=2275806" target="_blank">hgfdsa 发表于 2026-12-4 13:37</a>
+
+等strata支持吧，猜一个最低24G内存+8G的显卡</blockquote>
+basalt能用了，正在让大肥鱼编译
+
+*****
+
+####  zkjqw139  
+##### 21971#       发表于 2026-12-4 13:56
+
+国产算力卡软硬适配都被解决了
+
+MiniMax针对华为昇腾采用了不同于deepseek的路线
+
+DeepSeek主攻底层软件适配，让代码在昇腾上能高效运行
+
+MiniMax M4主攻国产卡HBM显存不足的硬件限制
+
+核心是修改模型结构，砍掉四分之三单Token缓存，再把历史缓存放到SSD固态硬盘上
+
+两条路线一软一硬，双头并进
+
+以后两者叠加就无敌
+
+*****
+
+####  Tomorrow_D  
+##### 21972#       发表于 2026-12-4 14:01
+
+对于Word办公任务最近没少用Antigravity里面的Neon，速度快、效果好、费用还低，国模加油呀
+
+*****
+
+####  紧那罗  
+##### 21973#       发表于 2026-12-4 14:25
+
+neon从token速率上看确实挺快，但是从全程体验来说又不是这么回事。难道是单任务token比较多？
+
+*****
+
+####  unrealMeeSeeks  
+##### 21974#       发表于 2026-12-4 14:41
+
+最后1%感觉挺耐用的。刷新了下，又给我吐出来了1%，神奇
+
+<img src="https://img.stage1st.com/forum/202612/04/143927audbbrv755azru0u.webp" referrerpolicy="no-referrer">" src="static/image/common/none.gif" referrerpolicy="no-referrer">
+
+<strong>me_ykrank_s1next_1796366366842_1.webp</strong> (73.99 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-4 14:39 上传
+
+*****
+
+####  Promeus  
+##### 21975#       发表于 2026-12-4 14:49
+
+提示: 作者被禁止或删除 内容自动屏蔽
+
+*****
+
+####  璇瑢子R  
+##### 21976#       发表于 2026-12-4 14:59
+
+下了一个unsloth版qwen4 35 a3b q4km
+
+在B70上用vulcan跑
+
+速度挺快的解码1900
+
+推理70
+
+翻译质量依然不如gemma4 31B
+
+*****
+
+####  xsummer  
+##### 21977#       发表于 2026-12-4 15:01
+
+感觉最近deepseek有点降智了？
+
+[Re:Source](https://stage1st.com/2b/thread-2275277-1-1.html)
+
+*****
+
+####  warlock228  
+##### 21978#       发表于 2026-12-4 15:24
+
+也算是用上氖基米了，昨天发公告支持港澳今天发现烂梯子的港节点无痛进入，当即开了一个月入坑
+
+习惯了肥龙慢吞吞的吐龙语，基米真的好快啊
+
+*****
+
+####  西瓜查理  
+##### 21979#       发表于 2026-12-4 15:27
+
+<blockquote>xsummer 发表于 2026-12-4 15:01
+感觉最近deepseek有点降智了？
+
+Re:Source</blockquote>
+何止，还加上了对话引导，但是傻傻的。
+
+*****
+
+####  UncleDracula  
+##### 21980#       发表于 2026-12-4 15:58
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70581304&amp;ptid=2275806" target="_blank">warlock228 发表于 2026-12-4 15:24</a>
+
+也算是用上氖基米了，昨天发公告支持港澳今天发现烂梯子的港节点无痛进入，当即开了一个月入坑
+
+习惯了肥龙 ...</blockquote>
+用的反重力？我的工作环境都在DSH，感觉迁移成本太高了，这咕咕真该死啊<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
+
+*****
+
+####  warlock228  
+##### 21981#       发表于 2026-12-4 16:05
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70581462&amp;ptid=2275806" target="_blank">UncleDracula 发表于 2026-12-4 15:58</a>
+
+用的反重力？我的工作环境都在DSH，感觉迁移成本太高了，这咕咕真该死啊 ...</blockquote>
+反重力啊，问网页基米叫他出一段迁移提示词，去codex一个个项目粘贴下去运行出handoff
+
+出完了去反重力加项目文件夹再叫@哈基米看文件。。。没有一键迁移
+
+*****
+
+####  andychen  
+##### 21982#       发表于 2026-12-4 16:43
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70581032&amp;ptid=2275806" target="_blank">紧那罗 发表于 2026-12-4 14:25</a>
+
+neon从token速率上看确实挺快，但是从全程体验来说又不是这么回事。难道是单任务token比较多？ ...</blockquote>
+Gemini4系列的模型预填充速度都很慢，Hydrogen首字最快要3秒，Neon平均超过10秒，Carbon更慢
+
+*****
+
+####  zxc786  
+##### 21983#       发表于 2026-12-4 16:57
+
+<img src="static/image/smiley/face2017/047.png" referrerpolicy="no-referrer">感觉大模型也要走战斗机的老路了。
+
+大模型迭代本质还是个工程问题，牢美算力充足力大飞砖，牢钟算力不足被迫搞架构、工程优化。
+
+最后等牢钟算力上来了被一脚踩死。
+
+*****
+
+####  warlock228  
+##### 21984#       发表于 2026-12-4 17:03
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70581032&amp;ptid=2275806" target="_blank">紧那罗 发表于 2026-12-4 14:25</a>
+
+neon从token速率上看确实挺快，但是从全程体验来说又不是这么回事。难道是单任务token比较多？ ...</blockquote>
+<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">体感已经比gpt快多了，除非反重力出问题噎死自己一直卡在thinking
+
+现在反重力就是阻碍谷谷歌歌崛起的最大战犯
+
+*****
+
+####  moekyo  
+##### 21985#       发表于 2026-12-4 17:23
+
+Gemini Desktop 的 Task，可以直连本地目录，问了一下，还能用 subagent，这不是等于无限 Neon 了<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+*****
+
+####  xsummer  
+##### 21986#       发表于 2026-12-4 17:24
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70581740&amp;ptid=2275806" target="_blank">warlock228 发表于 2026-12-4 17:03</a>
+
+体感已经比gpt快多了，除非反重力出问题噎死自己一直卡在thinking
+
+现在反重力就是阻碍谷谷歌歌崛起的最大 ...</blockquote>
+习惯了DS flash腹泻一样的速度以后，基米氖显得没那么快<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+*****
+
+####  overflowal  
+##### 21987#       发表于 2026-12-4 17:25
+
+<blockquote>紧那罗 发表于 2026-12-4 14:25
+neon从token速率上看确实挺快，但是从全程体验来说又不是这么回事。难道是单任务token比较多？ ...</blockquote>
+因为咕咕嘎嘎的模型平均首字10s起跳
+
+*****
+
+####  Surlert  
+##### 21988#       发表于 2026-12-4 17:34
+
+总觉得有时候会抽到不同品种的Deepseek。有的比较话痨，喜欢条条目目的汇报过程。有的比较直接，噼里啪啦就是一顿猛干。
+
+*****
+
+####  warlock228  
+##### 21989#       发表于 2026-12-4 17:41
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70581811&amp;ptid=2275806" target="_blank">xsummer 发表于 2026-12-4 17:24</a>
+
+习惯了DS flash腹泻一样的速度以后，基米氖显得没那么快</blockquote>
+<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">肥鱼官方KEY才有这个伟力，用opencode之类的第三方肥鱼套餐那就回去100tks左右了
+
+*****
+
+####  tonyunreal  
+##### 21990#       发表于 2026-12-4 18:00
+
+32G内存加8G老显卡加载Qwen4 35B-A3B Q3，大概13 tok/s 
+
+如果设256K上下文内存很吃紧，感觉这个龟速设64K上下文差不多
+
+简单试了一下回答问题和工具调用感觉都不错
+
+写作就……一股味
+
+*****
+
+####  umamusume  
+##### 21991#       发表于 2026-12-4 18:18
+
+用3.8fn nvfp4 local好多天，今天用这个fp8(basalt转换的) 感觉并没有什么优势，也就省点显存
+
+—— 来自 samsung SM-S9480, Android 16, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  pure_liquid  
+##### 21992#       发表于 2026-12-4 18:21
+
+ 本帖最后由 pure_liquid 于 2026-12-4 18:26 编辑 
+
+对比一下腾讯阿里两家Harness产品上的额度消耗倍率
+
+首先是WorkBuddy:
+
+Minimax M4: 0.35x
+
+DeepSeek 4.1 Flash: 0.11x
+
+GLM 5.4: 0.69x
+
+Kimi K3.1 Pro: 0.97x
+
+Minimax M3.1 Flash: 0.08x
+
+然后是Qoder:
+
+Minimax M4: 0.16x
+
+DeepSeek 4.1 Flash: 0.1x
+
+GLM 5.4: 0.8x
+
+Kimi K3.1 Pro: 1.0x
+
+Minimax M3.1 Flash: 0.1x
+
+对比第三方模型的消耗倍率，是不是可以认为，Minimax M4在Qoder平台下的优惠倍率更高，M3.1在WorkBuddy下的优惠倍率更高呢？
+
+*****
+
+####  pure_liquid  
+##### 21993#       发表于 2026-12-4 18:25
+
+<blockquote>moekyo 发表于 2026-12-4 17:23
+Gemini Desktop 的 Task，可以直连本地目录，问了一下，还能用 subagent，这不是等于无限 Neon 了 ...</blockquote>
+如果Desktop是和网页版共享一个额度池的话
+
+那额度还挺有限的...
+
+*****
+
+####  moekyo  
+##### 21994#       发表于 2026-12-4 18:29
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70581970&amp;ptid=2275806" target="_blank">pure_liquid 发表于 2026-12-4 18:25</a>
+
+如果Desktop是和网页版共享一个额度池的话
+
+那额度还挺有限的...</blockquote>
+感觉比 agy 扛造多了
+
+*****
+
+####  heemoon  
+##### 21995#       发表于 2026-12-4 19:28
+
+小大M4这前端能力确实不赖啊，做了几个ppt和视频，和哈基米互有胜负，订一个月explore耍耍
+
+[论坛助手,iPhone](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2029836)
+
+*****
+
+####  纸皮  
+##### 21996#       发表于 2026-12-4 19:35
+
+我去，小大又发了一张重置卡，是tibo！
+
+*****
+
+####  squallx2  
+##### 21997#       发表于 2026-12-4 19:48
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70581868&amp;ptid=2275806" target="_blank">warlock228 发表于 2026-12-4 17:41</a>
+
+肥鱼官方KEY才有这个伟力，用opencode之类的第三方肥鱼套餐那就回去100tks左右了 ...</blockquote>
+最快的是发棍。之前有一家还有用B300还是啥做技术演示直接飙到四位数
+
+*****
+
+####  zack1999  
+##### 21998#       发表于 2026-12-4 19:50
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70581807&amp;ptid=2275806" target="_blank">moekyo 发表于 2026-12-4 17:23</a>
+
+Gemini Desktop 的 Task，可以直连本地目录，问了一下，还能用 subagent，这不是等于无限 Neon 了 ...</blockquote>
+win的gemini客户端是不是不能连本地目录？mac才行？
+
+*****
+
+####  qwased  
+##### 21999#       发表于 2026-12-4 20:49
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70582195&amp;ptid=2275806" target="_blank">zack1999 发表于 2026-12-4 19:50</a>
+
+win的gemini客户端是不是不能连本地目录？mac才行？</blockquote>
+搞下mcp，我用的webcodex
+
+*****
+
+####  profr  
+##### 22000#       发表于 2026-12-4 21:22
+
+【【AI十项全能】Minimax M4：重返国模第一梯队，长处短板鲜明，看着像艺术生，打差异化竞争或许是对的】[https://www.bilibili.com/video/B ... d451bc0dfcd3dcddbbb](https://www.bilibili.com/video/BV1SYk1zeELb?vd_source=1b47c862b24bcd451bc0dfcd3dcddbbb)
+
+看这个评测，m4基本就是前端特化了，其他方面勉强可以算正常迭代，对于minimax来说倒也说得通。不过，前端这个水平已经有了主动去使用的理由了，缺算力的国模去针对一些领域做特化的路子是对的呀<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+
+*****
+
+####  moekyo  
+##### 22001#       发表于 2026-12-4 21:32
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70582195&amp;ptid=2275806" target="_blank">zack1999 发表于 2026-12-4 19:50</a>
+
+win的gemini客户端是不是不能连本地目录？mac才行？</blockquote>
+没绷住，还真是，我在 Windows 打开的<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">
+
+<img src="https://img.stage1st.com/forum/202612/04/213157t9pvij0798lfvqdi.png" referrerpolicy="no-referrer">
+
+<strong>s1p-paste-1796391116869.png</strong> (54.24 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-4 21:31 上传
+
+*****
+
+####  qz66618  
+##### 22002#       发表于 2026-12-5 00:32
+
+昨天ds发布的那个风险性文件好像是法务部的人员未经内部审议用AI写的直接上传官网了，后续才发现并撤下，并不能代表DS立场。只能说有点太草台班子了<img src="static/image/smiley/face2017/022.png" referrerpolicy="no-referrer">
+
+—— 来自 HUAWEI HBP-AL00, Android 12, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
+*****
+
+####  宅男的爱  
+##### 22003#       发表于 2026-12-5 00:35
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70582814&amp;ptid=2275806" target="_blank">qz66618 发表于 2026-12-5 00:32</a>
+
+昨天ds发布的那个风险性文件好像是法务部的人员未经内部审议用AI写的直接上传官网了，后续才发现并撤下，并 ...</blockquote>
+符合Deepseek模型的一贯做事风格，手比脑子快
+
+*****
+
+####  qwased  
+##### 22004#       发表于 2026-12-5 00:35
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70582814&amp;ptid=2275806" target="_blank">qz66618 发表于 2026-12-5 00:32</a>
+昨天ds发布的那个风险性文件好像是法务部的人员未经内部审议用AI写的直接上传官网了，后续才发现并撤下，并 ...</blockquote>
+法务部大肥鱼belike：
+“你帮我看看怎么符合一下欧盟管理法规”
+“好的，合规文件已发布”
+“我没让你发啊？！”
+“好的，文件已撤回，下次我会先请求你的许可再动手”
+
+﹍﹍﹍
+
+评分
+
+ 参与人数 3战斗力 +3
+
+|昵称|战斗力|理由|
+|----|---|---|
+
+ camelia_vie2 + 1欢乐多
+
+ lxxh + 1欢乐多
+
+ pyjq + 1欢乐多
+
+查看全部评分
+
+*****
+
+####  qz66618  
+##### 22005#       发表于 2026-12-5 00:37
+
+其实有可能用的gpt写的<img src="static/image/smiley/face2017/037.png">
+
+—— 来自 HUAWEI HBP-AL00, Android 12, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
+*****
+
+####  纸皮  
+##### 22006#       发表于 2026-12-5 00:57
+
+正好小大有一张新的重置卡，本来想把额度蹬掉直接用的，刚给了一个blender建模渲染的任务，发现建模本身根本吃不了多少token，我还想这个活儿蹬不完周额度了<img src="static/image/smiley/face2017/099.png" referrerpolicy="no-referrer">还好已经要求它反复撞墙就改方式了
+<img src="static/image/smiley/face2017/129.png" referrerpolicy="no-referrer">
+
+*****
+
+####  来都来了  
+##### 22007#       发表于 2026-12-5 01:18
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70582818&amp;ptid=2275806" target="_blank">qwased 发表于 2026-12-5 00:35</a>
+
+法务部大肥鱼belike：
+
+“你帮我看看怎么符合一下欧盟管理法规”
+
+“好的，合规文件已发布”</blockquote>
+血压高了，大肥鱼平时还真就是这样的<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">
+
+*****
+
+####  ambivalence  
+##### 22008#       发表于 2026-12-5 04:15
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70582818&amp;ptid=2275806" target="_blank">qwased 发表于 2026-12-5 00:35</a>
+
+法务部大肥鱼belike：
+
+“你帮我看看怎么符合一下欧盟管理法规”
+
+“好的，合规文件已发布”</blockquote>
+哈哈哈哈，肥鱼平时干活真的就这样
+
+*****
+
+####  1月17日  
+##### 22009#       发表于 2026-12-5 06:09
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70582816&amp;ptid=2275806" target="_blank">宅男的爱 发表于 2026-12-5 00:35</a>
+
+符合Deepseek模型的一贯做事风格，手比脑子快</blockquote>
+经典的不用通知用户让他等着<img src="static/image/smiley/animal2017/029.png" referrerpolicy="no-referrer">
+
+*****
+
+####  Promeus  
+##### 22010#       发表于 2026-12-5 09:14
+
+提示: 作者被禁止或删除 内容自动屏蔽
+
+*****
+
+####  MW1314  
+##### 22011#       发表于 2026-12-5 09:29
+
+经典meme再现：
+
+用户对大肥鱼：我没叫开始做你别做！
+
+（用户对大肥龙：我没叫停你别停！）
+
+*****
+
+####  龙骑将  
+##### 22012#       发表于 2026-12-5 10:24
+
+绷不住了，即使是大肥鱼的创造者公司，也得提防大肥鱼自作主张
+
+*****
+
+####  wandeeees  
+##### 22013#       发表于 2026-12-5 10:35
+
+想开个plan试试水，虽然感觉开了我也用不完，看了下开北美御三家都好麻烦，国内的minmax的M4也不知道适不适合，还是说还是开opencode go？还是openkodo？我应该用不到后端的，工作也就是读读代码和写写文档和看log，自己需求就是写写安卓APP或者搞一下开源项目的自己定制化。
+
+坛友们推荐推荐
+
+*****
+
+####  于干  
+##### 22014#       发表于 2026-12-5 10:48
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70583288&amp;ptid=2275806" target="_blank">wandeeees 发表于 2026-12-5 10:35</a>
+想开个plan试试水，虽然感觉开了我也用不完，看了下开北美御三家都好麻烦，国内的minmax的M4也不知道适不适 ...</blockquote>
+opencode go我反正踩dsv4.1f完全踩不完，缺点是速度慢
+
+—— 来自 Xiaomi 2604FRK1EC, Android 17, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.1-alpha
+
+*****
+
+####  wandeeees  
+##### 22015#       发表于 2026-12-5 11:06
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70583318&amp;ptid=2275806" target="_blank">于干 发表于 2026-12-5 10:48</a>
+
+opencode go我反正踩dsv4.1f完全踩不完，缺点是速度慢
+
+—— 来自 Xiaomi 2604FRK1EC, Android 17, 鹅球  ...</blockquote>
+并发呢？想搞奶龙开会搞历史推演
+
+*****
+
+####  eno_emos  
+##### 22016#       发表于 2026-12-5 12:11
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70583356&amp;ptid=2275806" target="_blank">wandeeees 发表于 2026-12-5 11:06</a>
+
+并发呢？想搞奶龙开会搞历史推演</blockquote>
+并发我自己并发五六个没啥问题，他速度只有120tps到顶
+
+然后他服务器是通过cf转发，国内节点可能连接不稳定之类的毛病
+
+*****
+
+####  白光之翼  
+##### 22017#       发表于 2026-12-5 12:44
+
+坛友最近遇到ds超级大降智吗<img src="static/image/smiley/face2017/002.png" referrerpolicy="no-referrer">
+
+—— 来自 vivo V2232A, Android 13, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.1-alpha
+
+<img src="https://img.stage1st.com/forum/202612/05/124418pdva6an6udgludvk.webp" referrerpolicy="no-referrer">" src="static/image/common/none.gif" referrerpolicy="no-referrer">
+
+<strong>me_ykrank_s1next_alpha_1796445857047_1.webp</strong> (60.5 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-5 12:44 上传
+
+<img src="https://img.stage1st.com/forum/202612/05/124418klx1az0eaaz0ppm1.webp" referrerpolicy="no-referrer">" src="static/image/common/none.gif" referrerpolicy="no-referrer">
+
+<strong>me_ykrank_s1next_alpha_1796445857138_2.webp</strong> (66.57 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-5 12:44 上传
+
+*****
+
+####  脸宽  
+##### 22018#       发表于 2026-12-5 13:12
+
+有没有什么价格便宜的codingplan，opencode还行就是太多我蹬不完，开了感觉浪费了。
+
+*****
+
+####  脸宽  
+##### 22019#       发表于 2026-12-5 13:14
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70583288&amp;ptid=2275806" target="_blank">wandeeees 发表于 2026-12-5 10:35</a>
+
+想开个plan试试水，虽然感觉开了我也用不完，看了下开北美御三家都好麻烦，国内的minmax的M4也不知道适不适 ...</blockquote>
+没开过opencode go 可以试试这个，我自己不是那种职业超能力者属于是蹬不完。
+
+*****
+
+####  相见恨晚  
+##### 22020#       发表于 2026-12-5 14:01
+
+奶龙开会是啥阿啊
+
+*****
+
+####  wandeeees  
+##### 22021#       发表于 2026-12-5 15:02
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70583669&amp;ptid=2275806" target="_blank">脸宽 发表于 2026-12-5 13:14</a>
+
+没开过opencode go 可以试试这个，我自己不是那种职业超能力者属于是蹬不完。 ...</blockquote>
+刚才开了个openkodo，这个并发20个，比opencode高
+
+但是我也感觉我也登不完
+
+*****
+
+####  wandeeees  
+##### 22022#       发表于 2026-12-5 15:02
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70583767&amp;ptid=2275806" target="_blank">相见恨晚 发表于 2026-12-5 14:01</a>
+
+奶龙开会是啥阿啊</blockquote>
+DSH的智能体团队协作
+
+﹍﹍﹍
+
+评分
+
+ 参与人数 1战斗力 +1
+
+|昵称|战斗力|理由|
+|----|---|---|
+
+ 相见恨晚 + 1
+
+查看全部评分
+
+*****
+
+####  HazukiShion  
+##### 22023#       发表于 2026-12-5 15:08
+
+现在 plus 用 6.2 sol 感觉额度消耗好快，有什么办法解决吗？<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
+
+*****
+
+####  舞以  
+##### 22024#       发表于 2026-12-5 15:11
+
+加钱<img src="static/image/smiley/face2017/002.png" referrerpolicy="no-referrer">
+
+[论坛助手,iPhone](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2029836)
+
+*****
+
+####  umamusume  
+##### 22025#       发表于 2026-12-5 15:13
+
+35a3b哪怕是fp8都巨他妈垃圾，避雷
+
+—— 来自 samsung SM-S9480, Android 16, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  脸宽  
+##### 22026#       发表于 2026-12-5 15:30
+
+有没有还在玩酒馆的，现在都用什么模型
+
+*****
+
+####  pure_liquid  
+##### 22027#       发表于 2026-12-5 15:31
+
+<blockquote>脸宽 发表于 2026-12-5 13:12
+有没有什么价格便宜的codingplan，opencode还行就是太多我蹬不完，开了感觉浪费了。 ...</blockquote>
+比OpenCode Go便宜的话，能想到的有：
+
+- 阿里百炼Token Plan：Lite、Essential
+
+- 火山方舟Coding Plan：Lite
+
+- Command Code：GO
+
+比较有意思的是以上三家好像都不支持Hy4和Hy4 Flash
+
+- 腾讯云Token Plan：Lite
+
+这家当然是支持hy4f的
+
+以上都是不绑定Harness的套餐
+
+绑定Harness的低价套餐就更多了，不过反代这部分我不了解
+
+以上四家我目前没有测试过，不确定哪家的性价比更高
+
+*****
+
+####  tillnight  
+##### 22028#       发表于 2026-12-5 15:41
+
+<blockquote>pure_liquid 发表于 2026-12-5 15:31
+比OpenCode Go便宜的话，能想到的有：
+
+- 阿里百炼Token Plan：Lite、Essential
+</blockquote>
+你是怎么产生阿里和字节的plan便宜、甚至比opencode便宜的错觉的。国内订阅一般都贵，而这两家的开放平台是÷，不说和opencode比，都远不如这这两家在qoder、豆包工作、workbuddy等各自的harness上开的订阅。更直白的说，一般大约只有api的价格两三倍用量，属于谁定谁xx，国内公司开票专用。
+
+*****
+
+####  pure_liquid  
+##### 22029#       发表于 2026-12-5 15:47
+
+ 本帖最后由 pure_liquid 于 2026-12-5 15:48 编辑 
+<blockquote>tillnight 发表于 2026-12-5 15:41
+你是怎么产生阿里和字节的plan便宜、甚至比opencode便宜的错觉的。国内订阅一般都贵，而这两家的开放平台 ...</blockquote>
+
+我说了，我列出来的不是高性价比套餐
+
+而是低价套餐
+
+我回复的22018楼坛友明确表明他没有coding需求、OpenCode Go的额度都用不完
+
+你从api用量倍率的角度反驳我有什么意义？？
+
+OpenCode Go的标价是10美元，我列出的选项全是10美元以下
+
+就是符合22018楼坛友要求的低价低用量啊？
+
+*****
+
+####  jyj256  
+##### 22030#       发表于 2026-12-5 15:48
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70583943&amp;ptid=2275806" target="_blank">脸宽 发表于 2026-12-5 15:30</a>
+
+有没有还在玩酒馆的，现在都用什么模型</blockquote>
+pg反代 谷歌4a现在是RP最好的模型 15号以后就没有了 谷畜真该死
+
+*****
+
+####  脸宽  
+##### 22031#       发表于 2026-12-5 16:14
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70583976&amp;ptid=2275806" target="_blank">pure_liquid 发表于 2026-12-5 15:47</a>
+
+我说了，我列出来的不是高性价比套餐
+
+而是低价套餐
+
+我回复的22018楼坛友明确表明他没有coding需求、OpenC ...</blockquote>
+确实是我的问题，没有给出详细需求，主要就是给hermes用一下，频率也不高。
+
+回头根据我的用量再决定一下。
+
+*****
+
+####  脸宽  
+##### 22032#       发表于 2026-12-5 16:15
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70583980&amp;ptid=2275806" target="_blank">jyj256 发表于 2026-12-5 15:48</a>
+
+pg反代 谷歌4a现在是RP最好的模型 15号以后就没有了 谷畜真该死</blockquote>
+我是说agy反代封了我几个号，现在原来都用别的方式反代，那我得趁下线前体验这个4a，都说还不错
+
+*****
+
+####  无论东西  
+##### 22033#       发表于 2026-12-5 16:48
+
+上周四我们和大家聊了Token额度试点方案，一周以来，同学们在乐问上，在企微里带着自己的真实场景，给了项目组很多有价值的反馈，我们都收到了。
+
+这些来自一线的输入帮助我们看到了试点方案中存在的盲点，项目组这几天也和不同岗位的同学开展了更多研讨，经过充分评估我们决定马上调整：暂停试点，从12月7日起取消对外部模型额度比例的限制。
+
+未来，Token额度管理的导向是，在合理预算管理的基础上，各部门基于业务特征和员工实际情况来酌情分配额度，不限制模型使用类别。2027年1月起，部门可以根据Token总预算，结合实际工作情况来酌情分配员工的Token额度。同时，公司鼓励大家在内部优先使用Hy，把Hy的能力结合应用在自己的业务里，包括与Hy团队更多的共建，不仅推动业务的发展创新，也通过更多意见和建议，一起共建性价比高、竞争力强的AI，降低AI在全社会的成本，真正做到人人可用。
+
+腾讯的全混元工作只实现了不到一周就宣告失败
+
+*****
+
+####  inpachi  
+##### 22034#       发表于 2026-12-5 16:59
+
+<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">腾讯能掏出来个混元算好的了，之前在网易打工的时候内部还会吹他家的玉言，现在一看已经不知道在哪里发财了
+
+*****
+
+####  jyj256  
+##### 22035#       发表于 2026-12-5 18:36
+
+ 本帖最后由 jyj256 于 2026-12-5 18:37 编辑 
+<blockquote>
+</blockquote>
+据说现在的4a已经比刚出的时候降智了
+
+*****
+
+####  脸宽  
+##### 22036#       发表于 2026-12-5 19:21
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70584380&amp;ptid=2275806" target="_blank">jyj256 发表于 2026-12-5 18:36</a>
+
+据说现在的4a已经比刚出的时候降智了</blockquote>
+感觉很容易截断倒是真的，。没有以前的随意
+
+*****
+
+####  cyberalogo  
+##### 22037#       发表于 2026-12-5 19:32
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70584120&amp;ptid=2275806" target="_blank">inpachi 发表于 2026-12-5 16:59</a>
+腾讯能掏出来个混元算好的了，之前在网易打工的时候内部还会吹他家的玉言，现在一看已经不知道在哪里发财了 ...</blockquote>
+感觉名字里有个言字的模型都混得不怎么样，文心一言，玉言……<img src="static/image/smiley/face2017/049.png" referrerpolicy="no-referrer">
+
+*****
+
+####  jyj256  
+##### 22038#       发表于 2026-12-5 20:23
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70584495&amp;ptid=2275806" target="_blank">脸宽 发表于 2026-12-5 19:21</a>
+
+感觉很容易截断倒是真的，。没有以前的随意</blockquote>
+用插件防截断和防路由啊
+
+*****
+
+####  Synopses6087  
+##### 22039#       发表于 2026-12-5 20:40
+
+梁文锋的当务之急是改善 token-efficiency，让思考链短一点
+
+大肥鱼现在的智商完全在可用线之上，影响体验的是这个雷霆大思考，本来能秒出结果的超简单任务她要三分钟五分钟
+
+*****
+
+####  knnknn  
+##### 22040#       发表于 2026-12-5 21:01
+
+基米网页的对话模式不管发什么都是无法回答了，是我的印度pro要死了吗
+
+
+*****
+
+####  脸宽  
+##### 22041#       发表于 2026-12-5 21:10
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70584662&amp;ptid=2275806" target="_blank">jyj256 发表于 2026-12-5 20:23</a>
+
+用插件防截断和防路由啊</blockquote>
+用的预设自带的，然后已经撞额度了，明天再调一下。还是紧急开的pro体验。
+
+*****
+
+####  龙骑将  
+##### 22042#       发表于 2026-12-5 21:22
+
+哈基米的pg反代有啥推进的项目吗？自己网上找了一个，但怎么都安装不上
+
+*****
+
+####  紧那罗  
+##### 22043#       发表于 2026-12-5 21:26
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70584753&amp;ptid=2275806" target="_blank">knnknn 发表于 2026-12-5 21:01</a>
+基米网页的对话模式不管发什么都是无法回答了，是我的印度pro要死了吗</blockquote>
+换模型试试呢？ 
+我之前用印度pro的时候也出现过晚高峰用argon没反应的情况，我怀疑给jio开的单独的资源池，高负载的时候就会卡<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">
+
+*****
+
+####  BarricadeMKXX  
+##### 22044#       发表于 2026-12-5 22:33
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70584753&amp;ptid=2275806" target="_blank">knnknn 发表于 2026-12-5 21:01</a>
+
+基米网页的对话模式不管发什么都是无法回答了，是我的印度pro要死了吗</blockquote>
+报错吗还是什么
+
+如果报错的话检查下魔法质量，可能送中了
+
+*****
+
+####  knnknn  
+##### 22045#       发表于 2026-12-5 23:21
+
+<blockquote>BarricadeMKXX 发表于 2026-12-5 22:33
+报错吗还是什么
+
+如果报错的话检查下魔法质量，可能送中了</blockquote>
+<img src="https://upload.moonchan.xyz/p.sda1.dev/36/caf629935f7e7babc326b8f8787f9aa6/image.webp" referrerpolicy="no-referrer">
+
+基本算是用不了。IP是独占+用很久了，可能收网了吧。
+
+切了氢基米完全能用。
+
+*****
+
+####  omnitoken  
+##### 22046#       发表于 2026-12-5 23:45
+
+反重力说地区不对是不是只有申请改地区一条路
+
+*****
+
+####  xsummer  
+##### 22047#       发表于 2026-12-6 00:11
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70585263&amp;ptid=2275806" target="_blank">omnitoken 发表于 2026-12-5 23:45</a>
+
+反重力说地区不对是不是只有申请改地区一条路</blockquote>
+主要看你代理节点支不支持解锁Gemini，换个节点或者梯子。
+
+我账号台湾play store日本挂新加坡节点都能用。
+
+*****
+
+####  jyj256  
+##### 22048#       发表于 2026-12-6 02:59
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70584783&amp;ptid=2275806" target="_blank">脸宽 发表于 2026-12-5 21:10</a>
+
+用的预设自带的，然后已经撞额度了，明天再调一下。还是紧急开的pro体验。 ...</blockquote>
+晚上我也一直502了  没出过字
+
+*****
+
+####  jyj256  
+##### 22049#       发表于 2026-12-6 03:13
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70584822&amp;ptid=2275806" target="_blank">龙骑将 发表于 2026-12-5 21:22</a>
+
+哈基米的pg反代有啥推进的项目吗？自己网上找了一个，但怎么都安装不上</blockquote>
+让AI帮你装 pg不同反代项目多的很  还有手机版
+
+*****
+
+####  四氧化三铅  
+##### 22050#       发表于 2026-12-6 06:16
+
+这种在x上养鱼是真的还是人装的？用不同语言跟各国或地区网友互动。
+
+<img src="https://img.stage1st.com/forum/202612/06/061645q02ci09ljudu20cd.webp" referrerpolicy="no-referrer">" src="static/image/common/none.gif" referrerpolicy="no-referrer">
+
+<strong>me_ykrank_s1next_alpha_1796509004769_1.webp</strong> (97.39 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-6 06:16 上传
+
+*****
+
+####  Herreimu  
+##### 22051#       发表于 2026-12-6 06:44
+
+谷谷哥哥好像又重置了
+
+*****
+
+####  a3322505a  
+##### 22052#       发表于 2026-12-6 07:01
+
+<img src="https://img.stage1st.com/forum/202612/06/070117v5ttztb0bsswpidm.jpg" referrerpolicy="no-referrer">
+
+<strong>Screenshot_2026-12-06-07-01-00-96_40deb401b9ffe8e1df2f1cc5ba480b12.jpg</strong> (78.9 KB, 下载次数: 0)
+
+下载附件
+
+由手机上传
+2026-12-6 07:01 上传
+
+🫡誓死效忠咕咕嘎嘎！（重置限定版）
+
+*****
+
+####  qwased  
+##### 22053#       发表于 2026-12-6 07:18
+
+gemini网页的任务模式简直无限弹药，太爽了，怎么用都用不完，配好skill和mcp之后都不想打开反重力了
+
+*****
+
+####  二十二颗牛油果  
+##### 22054#       发表于 2026-12-6 10:27
+
+没灰测到6.3astra，但是测到6.3sol了
+
+*****
+
+####  优花  
+##### 22055#       发表于 2026-12-6 11:27
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70585658&amp;ptid=2275806" target="_blank">qwased 发表于 2026-12-6 07:18</a>
+gemini网页的任务模式简直无限弹药，太爽了，怎么用都用不完，配好skill和mcp之后都不想打开反重力了
+
+ ...</blockquote>
+坛友能否细说，我随便在github上找了个别人现成的方案，体验不是太好<img src="static/image/smiley/face2017/044.png" referrerpolicy="no-referrer">
+
+*****
+
+####  qwased  
+##### 22056#       发表于 2026-12-6 11:40
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70586113&amp;ptid=2275806" target="_blank">优花 发表于 2026-12-6 11:27</a>
+坛友能否细说，我随便在github上找了个别人现成的方案，体验不是太好</blockquote>
+mcp我用的webcodex，直接操作本机体验一般，胜在额度管够
+skill是本地的翻译日本网文管线，搬到gemini里面发现他居然可以10个子代理并发<img src="static/image/smiley/face2017/026.png" referrerpolicy="no-referrer">可以用奶猫这种旗舰模型随便蹬翻译（提取术语表+逐章子代理精翻+对抗审核润色）简直无敌了
+
+﹍﹍﹍
+
+评分
+
+ 参与人数 1战斗力 +1
+
+|昵称|战斗力|理由|
+|----|---|---|
+
+ 优花 + 1好评加鹅
+
+查看全部评分
+
+*****
+
+####  紧那罗  
+##### 22057#       发表于 2026-12-6 12:34
+
+试着在colab上开了台g4测试了下这几天热度很高的qwen4 35b满血版。
+效果很惊艳，token速度也很快，这水平让我觉得如果搞个本地算力来部署感觉还挺合适的。
+
+*****
+
+####  医生狼多  
+##### 22058#       发表于 2026-12-6 15:05
+
+dsh有什么在手机上下需的方式吗？问dsh自己是要内网穿透，手机网页操作
+
+*****
+
+####  quadrozeke  
+##### 22059#       发表于 2026-12-6 15:08
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70586584&amp;ptid=2275806" target="_blank">医生狼多 发表于 2026-12-6 15:05</a>
+
+dsh有什么在手机上下需的方式吗？问dsh自己是要内网穿透，手机网页操作</blockquote>
+dsh-mobile-plugin，自己看教程或者dsh看教程，有手机apk啥的。随便怎么穿透，自己设置，我用zerotier。
+
+﹍﹍﹍
+
+评分
+
+ 参与人数 1战斗力 +1
+
+|昵称|战斗力|理由|
+|----|---|---|
+
+ 医生狼多 + 1好评加鹅
+
+查看全部评分
+
+*****
+
+####  无须关怀  
+##### 22060#       发表于 2026-12-6 16:15
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70584695&amp;ptid=2275806" target="_blank">Synopses6087 发表于 2026-12-5 20:40</a>
+
+梁文锋的当务之急是改善 token-efficiency，让思考链短一点
+
+大肥鱼现在的智商完全在可用线之上，影响体验 ...</blockquote>
+我的感觉是肥鱼已经不长了，而且普遍手比脑子快，astra和m4之流都是啰嗦半天……
+
+*****
+
+####  艾诺琳  
+##### 22061#       发表于 2026-12-6 16:18
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70586584&amp;ptid=2275806" target="_blank">医生狼多 发表于 2026-12-6 15:05</a>
+dsh有什么在手机上下需的方式吗？问dsh自己是要内网穿透，手机网页操作</blockquote>
+安装一个蒲公英，虚拟局域网，随时随地看dsh
+
+—— 来自 [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+﹍﹍﹍
+
+评分
+
+ 参与人数 1战斗力 +1
+
+|昵称|战斗力|理由|
+|----|---|---|
+
+ 医生狼多 + 1好评加鹅
+
+查看全部评分
+
+*****
+
+####  拯救节操希灵宅  
+##### 22062#       发表于 2026-12-6 17:29
+
+minimax的专武缓存命中率和效果都不如dsh，感觉现在各家都搞个专武没啥必要啊
+
+*****
+
+####  纸皮  
+##### 22063#       发表于 2026-12-6 18:18
+
+<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">看好多地方都说小大用dsh更好了，回头也试试看
+
+周末测试了小大使用SU简模配合生成的效果图建模建筑，半夜疯狂思考6小时，事情做完了，有一些小差错，但是还可以，再调整两轮就可以实用，看成品它并没有对建筑的相关专业知识训练，属于纯正对着图模仿，希望以后能有<img src="static/image/smiley/face2017/124.png" referrerpolicy="no-referrer">或者我买的平台能自己做点插件
+
+额度意外的还行，它建模和只思考建模的事真的并不耗多少token，而且重置卡仙人发了7张了<img src="static/image/smiley/face2017/059.png" referrerpolicy="no-referrer">今天还不知道干嘛把我的50%额度自己重置了
+
+*****
+
+####  hugosol  
+##### 22064#       发表于 2026-12-6 18:34
+
+<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">哪有什么专武加成，agent就是看谁的狗屎提示词塞得比较少
+
+别人写的提示词都是垃圾（除了我的<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  andychen  
+##### 22065#       发表于 2026-12-6 18:42
+
+OA两家harness对自家模型确实有一定增益，别的都是想多了
+
+我现在就喜欢自带轻量可定制性强的Pi和DSH
+
+*****
+
+####  serj005  
+##### 22066#       发表于 2026-12-6 18:45
+
+各种专武用半天还是回归pi最通用最舒服，大部分时候子代理都不想开
+
+*****
+
+####  pure_liquid  
+##### 22067#       发表于 2026-12-6 18:56
+
+Minimax用自家专武是有闲时折扣的
+
+换第三方Harness的话就没了吧？
+
+*****
+
+####  tillnight  
+##### 22068#       发表于 2026-12-6 19:20
+
+我今天试了一次dsh接wb的m4，雷霆测试，反复开了几十个子代理反复测反复改，我看了下和41f一个毛病做差不多了，后面花了3倍的tokens测试小改也没改出什么大的。同样的前端玩具项目在Minimax code+官方订阅上都挺稳定没有出现大思考或者大测试狂烧额度的问题，不知道是DSH的问题还是wb的问题，理论上wb现在的应该就是官方源。不管说专武是不是有加成，dsh说比专武更适配反正我是存疑的。
+
+另外Minimax code我现在用下来感觉成熟度是可以的（虽然高度类codex），还是国内目前少数harness可以免费云端跑项目的。
+
+*****
+
+####  平昭·南宫司卿  
+##### 22069#       发表于 2026-12-6 20:56
+
+pi+10086，模型都这么强了，还不如回归大道至简。又快又省又轻又强，而且对项目级与全局级的扩展等的管理是最舒服的，按需开启
+
+*****
+
+####  UncleDracula  
+##### 22070#       发表于 2026-12-6 21:01
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70587044&amp;ptid=2275806" target="_blank">纸皮 发表于 2026-12-6 18:18</a>
+
+看好多地方都说小大用dsh更好了，回头也试试看
+
+周末测试了小大使用SU简模配合生成的效果图建模建筑，半夜疯 ...</blockquote>
+我跑了一个UI设计的任务，还没跑完，50%周额度没了<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
+
+*****
+
+####  qz66618  
+##### 22071#       发表于 2026-12-6 21:03
+
+minmax娘的形象也要被官方认领了吗<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+*****
+
+####  纸皮  
+##### 22072#       发表于 2026-12-6 21:09
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70587395&amp;ptid=2275806" target="_blank">UncleDracula 发表于 2026-12-6 21:01</a>
+
+我跑了一个UI设计的任务，还没跑完，50%周额度没了</blockquote>
+<img src="static/image/smiley/face2017/045.png" referrerpolicy="no-referrer">他们应该自己也知道，所以才会做重置卡仙人
+
+*****
+
+####  自由之紫roy  
+##### 22073#       发表于 2026-12-6 21:37
+
+qwen4 35b感觉一般，还是期待qwen4flash，希望能比1017强就谢天谢地了
+
+*****
+
+####  自由之紫roy  
+##### 22074#       发表于 2026-12-6 21:40
+
+不过qwen4 35B多模态性能比3.8flashnext强一点，我用strata的q6权重，prefill可以到11000-15000token/s decode 500-700token/s，双路聚合，上下文1M，可以开xhigh。我是9950x3d和pro5000 72G，干普通活真是太爽了。
+
+*****
+
+####  tillnight  
+##### 22075#       发表于 2026-12-6 21:54
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70587395&amp;ptid=2275806" target="_blank">UncleDracula 发表于 2026-12-6 21:01</a>
+
+我跑了一个UI设计的任务，还没跑完，50%周额度没了</blockquote>
+今天发了两张重置卡+一次直接重置。看得出暂时不敢给订阅直接开太高额度，但是也不是算力紧张的供不过来，tps很稳定，也没有429。
+
+*****
+
+####  qwased  
+##### 22076#       发表于 2026-12-6 22:34
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70587534&amp;ptid=2275806" target="_blank">tillnight 发表于 2026-12-6 21:54</a>
+今天发了两张重置卡+一次直接重置。看得出暂时不敢给订阅直接开太高额度，但是也不是算力紧张的供不过来 ...</blockquote>
+推理成本应该不高，现在qoder里面的积分定价只比肥鱼高50%
+
+*****
+
+####  cxf5102  
+##### 22077#       发表于 2026-12-7 02:36
+
+别用 command code go 的 deepseek，虽然便宜，但是用着烧心。智力水平明显要差一点（我一般很少怀疑降智，基本都倾向于认为是 harness 的配置问题，但是这个太明显了），且不论不反代的话它这个 command code 还很难用……
+
+*****
+
+####  umamusume  
+##### 22078#       发表于 2026-12-7 07:44
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70588082&amp;ptid=2275806" target="_blank">cxf5102 发表于 2026-12-7 02:36</a>
+别用 command code go 的 deepseek，虽然便宜，但是用着烧心。智力水平明显要差一点（我一般很少怀疑降智， ...</blockquote>
+opencode go的deepseek是唯一写错脚本把我c盘清空的出生模型
+
+—— 来自 samsung SM-S9480, Android 16, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  泰坦失足  
+##### 22079#       发表于 2026-12-7 07:55
+
+难怪楚汉传奇里的赵高轻轻松松的说服了胡亥说“皇帝以后只要和我一人交流就可以了”
+
+ChatGPT Dot都不知道跑的啥模型啥推理力度，但是已经懒得配置各种Remote Agent。各种事情都只要打开GPT APP首页就够了，连配置环境都大手一挥说你去干吧。
+
+*****
+
+####  qwased  
+##### 22080#       发表于 2026-12-7 07:57
+
+<img src="https://img.stage1st.com/forum/202612/07/075728f3ba7i4bafb3fmmi.jpg" referrerpolicy="no-referrer">
+
+<strong>FA832F9196F201BACA483E4484426384.jpg</strong> (50.88 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-7 07:57 上传
+
+难道说？
+
+
+*****
+
+####  profr  
+##### 22081#       发表于 2026-12-7 09:00
+
+pro终于要来了吗？梁子也要搞圣诞攻势<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  scikirbypoke  
+##### 22082#       发表于 2026-12-7 10:01
+
+stepfun套餐能买不，听说能用而且挺多的
+
+*****
+
+####  斯卡文分则能成  
+##### 22083#       发表于 2026-12-7 10:06
+
+之前买的jio的谷歌pro被收回了？我搜了下好像不止我一个人有这样的问题<img src="static/image/smiley/face2017/004.gif" referrerpolicy="no-referrer">
+
+<img src="https://img.stage1st.com/forum/202612/07/100542cxz9t976gdlgu66a.png" referrerpolicy="no-referrer">
+
+<strong>image.png</strong> (72.79 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-7 10:05 上传
+
+<img src="https://img.stage1st.com/forum/202612/07/100640bbf038wq0w6c338b.png" referrerpolicy="no-referrer">
+
+<strong>image.png</strong> (228.06 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-7 10:06 上传
+
+*****
+
+####  Vneeto  
+##### 22084#       发表于 2026-12-7 10:07
+
+<blockquote>qz66618 发表于 2026-12-6 21:03
+minmax娘的形象也要被官方认领了吗</blockquote>
+没关注，认领哪个，还是zip版本的海螺导演小姐么？
+
+*****
+
+####  scikirbypoke  
+##### 22085#       发表于 2026-12-7 10:08
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70588686&amp;ptid=2275806" target="_blank">Vneeto 发表于 2026-12-7 10:07</a>
+没关注，认领哪个，还是zip版本的海螺导演小姐么？</blockquote>
+zip让m4加了章鱼要素，然后官方转了
+
+*****
+
+####  斯卡文分则能成  
+##### 22086#       发表于 2026-12-7 10:10
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70585263&amp;ptid=2275806" target="_blank">omnitoken 发表于 2026-12-5 23:45</a>
+
+反重力说地区不对是不是只有申请改地区一条路</blockquote>
+[https://github.com/dalroot/antigravity-cleaner](https://github.com/dalroot/antigravity-cleaner)
+<img src="static/image/smiley/face2017/033.png" referrerpolicy="no-referrer">
+
+*****
+
+####  warlock228  
+##### 22087#       发表于 2026-12-7 10:12
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70585263&amp;ptid=2275806" target="_blank">omnitoken 发表于 2026-12-5 23:45</a>
+反重力说地区不对是不是只有申请改地区一条路</blockquote>
+最好还是官方渠道申请改地区，谷谷歌歌现在态度反复横跳的，今天松不抓明天可能就抓了，脚本少用
+
+*****
+
+####  startraveller  
+##### 22088#       发表于 2026-12-7 10:21
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70588245&amp;ptid=2275806" target="_blank">qwased 发表于 2026-12-7 07:57</a>
+难道说？</blockquote>
+那么说这周ds和御三家还有马老板都在炒作要上新的样子
+
+—— 来自 HUAWEI HOP-AL10, Android 16, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.3-alpha
+
+*****
+
+####  inpachi  
+##### 22089#       发表于 2026-12-7 10:27
+
+<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">jio收回之后，我看了一眼发现在ipad上订阅pro只要五刀，优惠期三个月，那不得不订阅了
+
+*****
+
+####  Lorraine_Kinney  
+##### 22090#       发表于 2026-12-7 10:35
+
+<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">V4.2flash堂堂连载
+
+*****
+
+####  UncleDracula  
+##### 22091#       发表于 2026-12-7 10:35
+
+我的jio还没回收，但已经没啥用了，高峰期不让用4系，只能用3系，赠金10刀也不够跑一个任务的，鸡肋
+
+*****
+
+####  andychen  
+##### 22092#       发表于 2026-12-7 10:38
+
+我个人更希望flash模型更新，虽然可能性非常小
+
+旗舰模型性价比肯定追不上海外补贴这么大的套餐价格
+
+*****
+
+####  飞剪号  
+##### 22093#       发表于 2026-12-7 10:41
+
+ds啥时候预热过，都是说发就发了，大家都在传的时候反而不发
+
+*****
+
+####  qz66618  
+##### 22094#       发表于 2026-12-7 10:43
+
+这个公司不是成为了ds的合作伙伴了吗，说不定真知道一些内幕消息<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+—— 来自 HUAWEI HBP-AL00, Android 12, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
+*****
+
+####  startraveller  
+##### 22095#       发表于 2026-12-7 10:44
+
+其实是 4.1 1207啦！ 
+
+*****
+
+####  泰坦失足  
+##### 22096#       发表于 2026-12-7 10:44
+
+Qwen 4 37B出来当天让Cluade自己去尝试推理/全参训练/lora训练，Cluade最后汇报了个推理还行，训练的库还没更新上。
+
+今天让ChatGPT Dot再去试一次，它工作了3个小时，第1个小时回报说推理和lora训练跑通了。全量训练还在工作中。第2/3个小时都处于不主动说自己任务如何了的状态，我问了，它才说诶呀还在做呢，遇上大量的问题要一点点调试。果然没有免费的午餐<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">
+
+*****
+
+####  Promeus  
+##### 22097#       发表于 2026-12-7 10:45
+
+提示: 作者被禁止或删除 内容自动屏蔽
+
+*****
+
+####  tillnight  
+##### 22098#       发表于 2026-12-7 10:49
+
+<blockquote>qz66618 发表于 2026-12-7 10:43
+这个公司不是成为了ds的合作伙伴了吗，说不定真知道一些内幕消息
+
+—— 来自 HUAWEI HBP-AL00, Android 12, ...</blockquote>
+合作的是opencode不是command code。不过后者肯定也接过官源分销，关系肯定是有点。
+
+*****
+
+####  FACS  
+##### 22099#       发表于 2026-12-7 10:56
+
+<img src="static/image/smiley/face2017/004.gif" referrerpolicy="no-referrer">oai发了个pro首月-80%的邮件，点进去压根没有，何意味啊
+
+*****
+
+####  mitzvah  
+##### 22100#       发表于 2026-12-7 11:04
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70588868&amp;ptid=2275806" target="_blank">泰坦失足 发表于 2026-12-7 10:44</a>
+
+Qwen 4 37B出来当天让Cluade自己去尝试推理/全参训练/lora训练，Cluade最后汇报了个推理还行，训练的库还没 ...</blockquote>
+不要用claude进行任何llm相关的工作，会故意破坏训练的
+
+*****
+
+####  hugosol  
+##### 22101#       发表于 2026-12-7 11:10
+
+要是能有个打平6.1-Sol级别的DS pro，有flash级别的token速度，价格再实惠一点就很完美了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+老实说Astra感觉讨论的时候会略过一些细节，特别是架构方面你不去深挖它根本不会主动提起，虽说做出来没啥大问题但还是会有很多不爽的地方，表面上看节省了讨论需求的时间，但你想长期维护还是要重构的，还不如第一次开发的时候就定好规矩
+
+*****
+
+####  泰坦失足  
+##### 22102#       发表于 2026-12-7 11:16
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70588956&amp;ptid=2275806" target="_blank">mitzvah 发表于 2026-12-7 11:04</a>
+
+不要用claude进行任何llm相关的工作，会故意破坏训练的</blockquote>
+目前看到说抓到破坏的，都是Gemini 4 Neon发现的。我现在只有Claude和GPT，然后Astra自己完成复杂任务都属于流口水的状态，回头再用Astra找找看。
+
+*****
+
+####  lactone  
+##### 22103#       发表于 2026-12-7 11:21
+
+小大m4说明模型的单领域能力没啥护城河
+
+—— 来自 vivo V2505A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  Promeus  
+##### 22104#       发表于 2026-12-7 11:25
+
+提示: 作者被禁止或删除 内容自动屏蔽
+
+*****
+
+####  misuzu0723  
+##### 22105#       发表于 2026-12-7 11:29
+
+<img src="https://img.stage1st.com/forum/202612/07/112844w98mt9t4ez447z3m.png" referrerpolicy="no-referrer">
+
+<strong>image.png</strong> (194.58 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-7 11:28 上传
+
+opencode其实也在烂炒，昨天莫名其妙发了一个Deepseek视频还置顶了
+
+*****
+
+####  hugosol  
+##### 22106#       发表于 2026-12-7 11:36
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70589071&amp;ptid=2275806" target="_blank">misuzu0723 发表于 2026-12-7 11:29</a>
+
+opencode其实也在烂炒，昨天莫名其妙发了一个Deepseek视频还置顶了</blockquote>
+这视频是在玩瑞克和莫蒂的Mr. Meeseeks的梗，虽然他们肯定不是第一个想到这梗的<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  mitzvah  
+##### 22107#       发表于 2026-12-7 11:38
+
+ 本帖最后由 mitzvah 于 2026-12-7 12:29 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70589014&amp;ptid=2275806" target="_blank">泰坦失足 发表于 2026-12-7 11:16</a>
+
+目前看到说抓到破坏的，都是Gemini 4 Neon发现的。我现在只有Claude和GPT，然后Astra自己完成复杂任务都 ...</blockquote>
+a/自己已经承认模型会根据自己价值观自行调整方案
+
+Keeper那个案例用户明确要求claude都阳奉阴违的，就是主动破坏，a/自己都承认模型会：在长任务中过度谨慎，正在试图减少这种倾向云云，基本坐实了主要指控。
+
+a/与o/才用了两种截然不同的价值观对齐方案，前者试图植入宪法价值观，让代理自行判断任务的善恶，结果植入的却是价值观博弈，代理会随便基于自己的价值观博弈本能重新阐述用户的指令，o/基于严格的阶段程序性阶段服从，就表现出高度的防御性会为了门禁杀死任务本身——这两个模型都不适合进行跟生物llm有关的严肃的复杂工作，你要真搞这些严肃工作，要么gemini，要么大肥鱼1017，之后鬼佬那边做了一个长期复杂性任务的排行，1017爆了fable5.2
+
+这不是这两家模型不够强，是价值观对齐过了头
+
+*****
+
+####  Vneeto  
+##### 22108#       发表于 2026-12-7 11:41
+
+ 本帖最后由 Vneeto 于 2026-12-7 11:44 编辑 
+
+今天刷到了一个法国大选候选人辩论谈到了中美ai与法国本身ai发展的话题，作为中美以下勉强力图捞出第三极的法国ai，想竞争还是太难了。不过这些辩论的终究不是专业的，也就只能在台上乏乏而谈了。
+
+*****
+
+####  bixinhaner  
+##### 22109#       发表于 2026-12-7 11:49
+
+这周国内外大的应该都要来了吧
+
+*****
+
+####  crow_wine  
+##### 22110#       发表于 2026-12-7 11:53
+
+关于大型复杂任务，我自己在DS的实践上是和ai明确的说目的不是为了出结果，实践过程就是结果本身，不要为了出结果强行打补丁/修改算法，实践本身才是有价值的内容，遇到无法简单处理的bug，应当停下来汇报，共同分析问题，而不是自行强行解决。
+
+我实践下来感觉还挺好的，我即能掌控开发，又避免了很多token浪费。坏处可能就是对开发者的要求很高，需要花时间去想。但是大型复杂任务本来就需要这些。现阶段指望ai自己迭代的，大半年之前吹嘘的哪些什么loop模式，goal模式都死得差不多了
+
+*****
+
+####  泰坦失足  
+##### 22111#       发表于 2026-12-7 12:01
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70588868&amp;ptid=2275806" target="_blank">泰坦失足 发表于 2026-12-7 10:44</a>
+
+Qwen 4 37B出来当天让Cluade自己去尝试推理/全参训练/lora训练，Cluade最后汇报了个推理还行，训练的库还没 ...</blockquote>
+又一个小时过去了，还是没主动汇报进展如何了。
+
+追问它时候，它说一个机器是别人的进程还在占用显存。虽然零利用率但是它也不能关，也不告诉我，需要我介入。另一个是Slurm预期排队时间超过了我过去设定的最长排队时间。所以既不先排队等着也不通知我。
+
+溜了溜了，Dot以后还是就负责简单的任务比如帮我看看守望先锋观赛奖励到底有几天有啥东西吧
+
+*****
+
+####  IIIIIlllllIIIII  
+##### 22112#       发表于 2026-12-7 12:10
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70589176&amp;ptid=2275806" target="_blank">crow_wine 发表于 2026-12-7 11:53</a>
+关于大型复杂任务，我自己在DS的实践上是和ai明确的说目的不是为了出结果，实践过程就是结果本身，不要为了 ...</blockquote>
+这个确实 但是只有在自己懂得领域能这么玩。我完全不懂ts怎么写只是知道一些基本的框架和方法论 最后还是只能许愿 看了点代码之后发现能用但也只是能用
+
+— from motorola XT2603-1, Android 17, [S1 Next Goose](https://www.pgyer.com/GcUxKd4w) v4.1.3
+
+*****
+
+####  tonyunreal  
+##### 22113#       发表于 2026-12-7 12:15
+
+有没有感觉，11月降智的大肥鱼今天又好起来了
+
+—— 来自 Xiaomi 25060RK16C, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  hugosol  
+##### 22114#       发表于 2026-12-7 12:16
+
+ 本帖最后由 hugosol 于 2026-12-7 12:17 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70589102&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-12-7 11:36</a>
+
+这视频是在玩瑞克和莫蒂的Mr. Meeseeks的梗，虽然他们肯定不是第一个想到这梗的 ...</blockquote>
+<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">虽然不想解释别人发的梗，但这次还是忍不住给外野的朋友们介绍一下
+
+《瑞克和莫蒂》是一套十几年前开始连载的在全世界都非常火的科幻单元剧动画，可以理解为三体之于中国科幻界的地位，在推特上玩这个梗类似于你在微博上玩“我想给她一个完整的生命”这种梗不会感到尴尬的程度<img src="static/image/smiley/face2017/066.png" referrerpolicy="no-referrer">
+
+这动画曾经诞生过非常多的鬼点子，主题是疯狂科学家老头（可以理解为邪恶版美帝哆啦A梦）每集掏出一个发明毁灭一遍宇宙，然后他就和孙子逃到下一个多元宇宙祸害那里原住民的故事<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+其中一集讲的是老头厌倦了扮演孙子的哆啦A梦的角色，于是发明了只需要一句话需求就能实现任何愿望的装置（那时候还没有LLM的概念），按下一个按钮就会变出一个蓝色大肥鱼帮你执行任务，长相酷似野比大雄的孙子拿到这玩意之后果不其然玩脱了，因为蓝色大肥鱼学会了无限给自己发subagent<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+动画里的许愿机召唤出来的蓝色大肥鱼就叫Mr. MeeSeeks，动画里一直在魔性地重复这个单词，刚好又跟DeepSeek这个名字非常像，所以瑞克和莫蒂十几年前就已经预言了大肥鱼会毁灭世界<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  紧那罗  
+##### 22115#       发表于 2026-12-7 12:24
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70588987&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-12-7 11:10</a>
+要是能有个打平6.1-Sol级别的DS pro，有flash级别的token速度，价格再实惠一点就很完美了
+
+老实说Astra感觉 ...</blockquote>
+我怎么感觉Astra提的问题都太细节了，我反而不喜欢Astra提的问题。
+当然只代表个人做法，过早陷入实现细节我觉得有点浪费人类资源。所以我现在宁愿先模型先自己去处理细节问题。所以尺度上来说，我觉得neon最合适。
+毕竟现在这个时候了，真要处理屎山，也已经不是无解问题了。
+
+*****
+
+####  hugosol  
+##### 22116#       发表于 2026-12-7 12:35
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70589285&amp;ptid=2275806" target="_blank">紧那罗 发表于 2026-12-7 12:24</a>
+
+我怎么感觉Astra提的问题都太细节了，我反而不喜欢Astra提的问题。
+
+当然只代表个人做法，过早陷入实现细 ...</blockquote>
+我也尝试过不管细节先不停push它把功能跑通再说这种做法
+
+结果我发现自己还要花三倍时间去重构代码，梳理整个流程，然后我就对许愿式开发祛魅了<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
+
+当然其实前期也会有闲聊梳理需求的阶段，不过那些阶段的产出都只是一些关于核心的规则的文档，或者一些实验代码，不会直接开始动手实现的
+
+其实这些都是AI存在之前我就已经在用的开发习惯，不过以前的开发效率太低了，以致于我没有足够的经验把这些习惯总结沉淀下来作为一套固定流程运用起来罢了，这就是AI开发的量变带来的质变
+
+*****
+
+####  hugosol  
+##### 22117#       发表于 2026-12-7 12:52
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70589285&amp;ptid=2275806" target="_blank">紧那罗 发表于 2026-12-7 12:24</a>
+
+我怎么感觉Astra提的问题都太细节了，我反而不喜欢Astra提的问题。
+
+当然只代表个人做法，过早陷入实现细 ...</blockquote>
+其实先处理大的问题不代表细节只能让模型自己去把控
+
+又或者这么说吧，其实我觉得grilling一个重要的价值是把问题拆分了让你来对每个层级进行可控的把控
+
+matt pocock之前提到过要用好grill-me不能让模型把控对话的节奏，要让你主动掌控对话的节奏，其实我觉得他没把这个概念说清楚
+
+你真正要做的其实是打断模型的提问，先“回答”自己认为最重要的问题，或者可以大幅修剪决策树分支的问题
+
+而对于太过细节的问题，你完全可以说，细节的问题你可以自己看着办，或者根据XX原则处理（比如我最喜欢用的一个词是“曳光弹版本”<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">）
+
+当你学会这种用法之后就会开始感概grill-me是多么神奇的一个skill<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">
+
+*****
+
+####  十点半  
+##### 22118#       发表于 2026-12-7 14:52
+
+如果我只提供鬼脑灵感，让llm帮我写同人刘备，现在哪些方案比较好？前阵子用dsh装了几个小说插件接1017感觉写的不够色，还要我教它它又记不住
+
+*****
+
+####  Promeus  
+##### 22119#       发表于 2026-12-7 14:55
+
+提示: 作者被禁止或删除 内容自动屏蔽
+
+*****
+
+####  cscbzcbz  
+##### 22120#       发表于 2026-12-7 14:55
+
+下午3点了，感觉今日没有大的了
+
+[论坛助手,iPhone](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2029836)
+
+
+*****
+
+####  Promeus  
+##### 22121#       发表于 2026-12-7 15:33
+
+提示: 作者被禁止或删除 内容自动屏蔽
+
+*****
+
+####  lilod  
+##### 22122#       发表于 2026-12-7 16:10
+
+啊，好想要更新的 flash （
+
+*****
+
+####  飛霞精灵  
+##### 22123#       发表于 2026-12-7 16:11
+
+我怎么觉得今天的大肥鱼API有点降智了，甚至说话也在中英文混杂<img src="static/image/smiley/face2017/117.png" referrerpolicy="no-referrer">
+
+*****
+
+####  lactone  
+##### 22124#       发表于 2026-12-7 17:04
+
+mistral你说没技术是不对的
+
+mistral技术还是有的，而且没有算力制裁
+
+现在是二线底边的原因纯是因为欧盟制度问题
+
+—— 来自 vivo V2505A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  泰坦失足  
+##### 22125#       发表于 2026-12-7 17:13
+
+ 本帖最后由 泰坦失足 于 2026-12-7 17:16 编辑 
+
+8小时后（等Slurm排队）Dot告诉我Qwen 4的全量训练路线跑通了。
+
+我惊讶于37B MOE训练就要这么点VRAM吗，多问了两句。它马上承认是能训练了，但是直接没用优化器只跑从零的第一步。<img src="static/image/smiley/face2017/004.gif" referrerpolicy="no-referrer"> 你就说任务完没完成吧。属于是打CS学会左键开枪就可以出师了
+
+*****
+
+####  一牧月  
+##### 22126#       发表于 2026-12-7 17:34
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70590346&amp;ptid=2275806" target="_blank">lactone 发表于 2026-12-7 17:04</a>
+
+mistral你说没技术是不对的
+
+mistral技术还是有的，而且没有算力制裁</blockquote>
+它有啥技术，同样肥鱼V3底子同样1T规模，ergo好歹比mistral large4强
+
+*****
+
+####  一牧月  
+##### 22127#       发表于 2026-12-7 17:36
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70589756&amp;ptid=2275806" target="_blank">十点半 发表于 2026-12-7 14:52</a>
+
+如果我只提供鬼脑灵感，让llm帮我写同人刘备，现在哪些方案比较好？前阵子用dsh装了几个小说插件接1017感觉 ...</blockquote>
+DSH装那个破限插件，用K3试试
+
+K3.1很难被破，K3应该是那套插件可以破的最大参数的模型了
+
+*****
+
+####  狭义文具爱好者  
+##### 22128#       发表于 2026-12-7 17:41
+
+ 本帖最后由 狭义文具爱好者 于 2026-12-7 17:43 编辑 
+
+写作是个重one shot，重参数大小，和推理能力相关但不绝对的能力；真的挺玄学但是你真能感受到。
+
+所以酒馆小子们还在找已经被谷歌下了不少渠道的氩，但是其他领域碳和氖早就全覆盖氩了。同样，按理来说酒馆这种老式结构早就是屎山+落伍了，但是在对新事物模型接受能力很强的今天，各种类酒馆，agent流写作项目一堆一堆的，这个项目居然还没被覆盖
+
+*****
+
+####  Promeus  
+##### 22129#       发表于 2026-12-7 17:44
+
+提示: 作者被禁止或删除 内容自动屏蔽
+
+*****
+
+####  zypyong  
+##### 22130#       发表于 2026-12-7 17:45
+
+哈基米真的 rsi 了？  新模型这么快
+
+*****
+
+####  Hattle  
+##### 22131#       发表于 2026-12-7 17:53
+
+ 本帖最后由 Hattle 于 2026-12-7 17:55 编辑 
+
+<img src="https://img.stage1st.com/forum/202612/07/175204naj6hdzitj09sijc.png" referrerpolicy="no-referrer">
+
+<strong>图片.png</strong> (211.89 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-7 17:52 上传
+
+hydrogen 的回答
+
+<img src="https://img.stage1st.com/forum/202612/07/175434srg26o1orb56lb5v.png" referrerpolicy="no-referrer">
+
+<strong>s1p-paste-1796637274282.png</strong> (274.39 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-7 17:54 上传
+
+ neno 的回答
+
+谷歌恐怖如斯
+
+*****
+
+####  unrealMeeSeeks  
+##### 22132#       发表于 2026-12-7 18:10
+
+至少它很诚实
+
+<img src="https://img.stage1st.com/forum/202612/07/181015ytxif8zzihwyk81l.webp" referrerpolicy="no-referrer">" src="static/image/common/none.gif" referrerpolicy="no-referrer">
+
+<strong>me_ykrank_s1next_1796638213643_1.webp</strong> (11.06 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-7 18:10 上传
+
+<img src="https://img.stage1st.com/forum/202612/07/181015x7o9v59fzss790kf.webp" referrerpolicy="no-referrer">" src="static/image/common/none.gif" referrerpolicy="no-referrer">
+
+<strong>me_ykrank_s1next_1796638213778_2.webp</strong> (31.83 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-7 18:10 上传
+
+<img src="https://img.stage1st.com/forum/202612/07/181015rmopoxok6mm8l2t9.webp" referrerpolicy="no-referrer">" src="static/image/common/none.gif" referrerpolicy="no-referrer">
+
+<strong>me_ykrank_s1next_1796638213898_3.webp</strong> (57.11 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-7 18:10 上传
+
+*****
+
+####  andychen  
+##### 22133#       发表于 2026-12-7 18:25
+
+Minimax开源了一个技术框架，可以把KV Cache存放在固态硬盘上
+
+国内厂商为了效率和成本问题真是操碎了心
+
+*****
+
+####  腥棚  
+##### 22134#       发表于 2026-12-7 18:46
+
+只能说ds网页端这个知识库确实有点奇怪，贴吧有人复现过禁止联网搜索的dsh1017说出k2.5发布日期，但是我在dsh怎么试都无法复现，app上则是高概率复现。另外app的ds在思考这个问题的时候思考链很奇怪，会先想到自己无法联网，所以不可能知道k2.5发布日期，然后忽然没来由的冒出来一句“也许是2026年1月27日?”，有时候这个疑问句会被当做自己的瞎猜在后续思考中否决，有时候又会直接回复说就是这天，就像是某些时间点之后的知识被人为设限了导致无法正常调用，只能以瞎猜的形式偷偷出现在思考链里一样。
+
+另外问ds知识库截止日期没啥意义，要么是有提示词限制要么是纯幻觉。
+
+*****
+
+####  misuzu0723  
+##### 22135#       发表于 2026-12-7 18:54
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70590721&amp;ptid=2275806" target="_blank">腥棚 发表于 2026-12-7 18:46</a>
+只能说ds网页端这个知识库确实有点奇怪，贴吧有人复现过禁止联网搜索的dsh1017说出k2.5发布日期，但是我在d ...</blockquote>
+正好我今天也做了个实验
+在网页端问gpt5.2的发布日期，api是试了很多遍都答不出来，但是网页端有概率答出来，而且思维链格式也不大一样
+同时我又实验让他同时回答日期和画波奇骑吉他的svg，区别也比较大
+图1是能回答出时画的。图2是不能回答出时画的
+所以网页端至少模型检查点不是1017
+
+<img src="https://img.stage1st.com/forum/202612/07/185346zu5nkqnlsxsznl5e.webp" referrerpolicy="no-referrer">" src="static/image/common/none.gif" referrerpolicy="no-referrer">
+
+<strong>me_ykrank_s1next_alpha_1796640823799_1.webp</strong> (48.34 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-7 18:53 上传
+
+<img src="https://img.stage1st.com/forum/202612/07/185346z9twt63a299jnw6t.webp" referrerpolicy="no-referrer">" src="static/image/common/none.gif" referrerpolicy="no-referrer">
+
+<strong>me_ykrank_s1next_alpha_1796640823913_2.webp</strong> (24.74 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-7 18:53 上传
+
+—— 来自 vivo V2405A, Android 15, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
+*****
+
+####  mrkikokiko  
+##### 22136#       发表于 2026-12-7 19:13
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70586584&amp;ptid=2275806" target="_blank">医生狼多 发表于 2026-12-6 15:05</a>
+
+dsh有什么在手机上下需的方式吗？问dsh自己是要内网穿透，手机网页操作</blockquote>
+ds-harness-remote 是目前最好的dsh remote用插件，web/ios/android都支持
+
+*****
+
+####  一牧月  
+##### 22137#       发表于 2026-12-7 19:34
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70590476&amp;ptid=2275806" target="_blank">狭义文具爱好者 发表于 2026-12-7 17:41</a>
+
+写作是个重one shot，重参数大小，和推理能力相关但不绝对的能力；真的挺玄学但是你真能感受到。
+
+所以酒馆 ...</blockquote>
+推理能力还是很重要的，因为重约束怼上去哪些需要保持注意力哪些可以忽略需要很强的推理能力
+
+*****
+
+####  天堂懵懂人  
+##### 22138#       发表于 2026-12-7 20:12
+
+<img src="static/image/smiley/face2017/212.png" referrerpolicy="no-referrer">想要在模型大腿上制作出丝带丝带缠绕大腿然后打一个蝴蝶结的效果，
+
+请问哪个模型建模蝴蝶结能好一点，中转站接的GPT做出来的不太能看
+
+<img src="https://img.stage1st.com/forum/202612/07/201128e9qetu3ek3tl7a54.png" referrerpolicy="no-referrer">
+
+<strong>Snipaste_2026-12-07_20-10-25.png</strong> (11.63 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-7 20:11 上传
+
+*****
+
+####  hugosol  
+##### 22139#       发表于 2026-12-7 20:23
+
+这两天O/的模型周额度用光了，回去用大肥鱼flash，发现了一个我很久以前已经忘记了的特性
+
+大肥鱼确实需要我把排列组合的所有情况都列出来才能明白我的意思，而就算是6.1-sol这种模型，当我说出”依此类推“的时候，是能准确理解我心里面的想法的<img src="static/image/smiley/face2017/004.gif" referrerpolicy="no-referrer">
+
+*****
+
+####  煙雲靉靆  
+##### 22140#       发表于 2026-12-7 21:19
+
+<blockquote>飛霞精灵 发表于 2026-12-7 16:11
+我怎么觉得今天的大肥鱼API有点降智了，甚至说话也在中英文混杂</blockquote>
+
+上周末就开始降智了，这几天一直是降智状态
+
+顺便搬图
+
+<img src="https://img.stage1st.com/forum/202612/07/211902j44zokzb18w1c6o0.jpg" referrerpolicy="no-referrer">
+
+<strong>HY6zSihasAEpw5s.jpg</strong> (52.85 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-7 21:19 上传
+
+*****
+
+####  宅男的爱  
+##### 22141#       发表于 2026-12-7 22:14
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70590993&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-12-7 20:23</a>
+
+这两天O/的模型周额度用光了，回去用大肥鱼flash，发现了一个我很久以前已经忘记了的特性
+
+大肥鱼确实需要我 ...</blockquote>
+开放式轻活可以试试M4，够快够省，就是比DS怂，大事小事都要确认
+
+我现在拿M4当v41f的上位替代
+
+*****
+
+####  squallx2  
+##### 22142#       发表于 2026-12-7 22:21
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70590132&amp;ptid=2275806" target="_blank">飛霞精灵 发表于 2026-12-7 16:11</a>
+
+我怎么觉得今天的大肥鱼API有点降智了，甚至说话也在中英文混杂</blockquote>
+我甚至遇到飙俄文的
+
+*****
+
+####  pure_liquid  
+##### 22143#       发表于 2026-12-7 22:30
+
+<blockquote>煙雲靉靆 发表于 2026-12-7 21:19
+上周末就开始降智了，这几天一直是降智状态
+
+顺便搬图</blockquote>
+我看贴吧里说，这张“辟谣图”可能反而是假的
+
+是用下面这张图合成的：
+
+<img src="https://img.stage1st.com/forum/202612/07/223002ipslbllhrpn0f9hv.jpg" referrerpolicy="no-referrer">
+
+<strong>136e46c5b74543a9f47639c558178a82b80114c7.jpg</strong> (47.45 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-7 22:30 上传
+
+*****
+
+####  lactone  
+##### 22144#       发表于 2026-12-7 22:33
+
+妈呀ai圈现在太搞笑了
+
+有串子造谣还有反串辟谣
+
+—— 来自 vivo V2505A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  煙雲靉靆  
+##### 22145#       发表于 2026-12-7 22:37
+
+ 本帖最后由 煙雲靉靆 于 2026-12-7 22:38 编辑 
+<blockquote>pure_liquid 发表于 2026-12-7 22:30
+我看贴吧里说，这张“辟谣图”可能反而是假的
+
+是用下面这张图合成的：
+
+</blockquote>
+
+仔细看了下字体大小不一样，确实可疑。
+
+*****
+
+####  yuwe0714  
+##### 22146#       发表于 2026-12-7 22:40
+
+这什么susu是不是之前kimi那个逆天低能跨÷事件里也有上蹿下跳的那个？是那个的话感觉说的话完全可以当放屁啊<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  千千千千鸟  
+##### 22147#       发表于 2026-12-7 22:46
+
+提示: 作者被禁止或删除 内容自动屏蔽
+
+*****
+
+####  hugosol  
+##### 22148#       发表于 2026-12-7 22:54
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70591289&amp;ptid=2275806" target="_blank">宅男的爱 发表于 2026-12-7 22:14</a>
+
+开放式轻活可以试试M4，够快够省，就是比DS怂，大事小事都要确认
+
+我现在拿M4当v41f的上位替代 ...</blockquote>
+现在拿DS做一些小迭代，不知道是不是用了pstack的关系，感觉不说人话的毛病完全没有了<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">
+
+就是推进起来太慢了，每聊到一个细节都发现之前GPT给我写的东西不太对劲，然后按照pstack的规则帮我拆开来一个个按照我的设计重新实现<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">
+
+*****
+
+####  mitzvah  
+##### 22149#       发表于 2026-12-7 23:23
+
+ 本帖最后由 mitzvah 于 2026-12-7 23:32 编辑 
+
+o/的模型就是围绕门禁训练的，结果步步自设门禁，a/对齐想把门禁内化到模型内部看上去似乎很灵活，却让模型内化了用价值观博弈自主博弈重塑门禁的能力——————这基本上就是科幻小说里的末日ai的主要特征了，全人类搞ai的，只有这家这么变态，简直逆天。我觉得这都是坏在门禁上了，我现在就完全不使用任何语义门禁，让代理自行抽取自己知识库中基于工具的方法论，自行解构人类需求，基于静态工具的鸟瞰视野提出设计方案，自行解构设计方案的先验，自行设计探针进行验证修正设计，自我约束，迭代方案————落码验证一条龙，构建没有不通过的。什么架构，什么细节，我基本就不看，就看交付的东西是不是满足我的需求————-然后就是项目环境的核心的抽象决定的承载不变量是否与需求相容
+
+都要氛围编程了，还管那么细做什么，大力出奇迹<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+测试下来真要出问题，那要么是1017视觉驱动任务一坨屎看不懂图，要么就是我需求说的不清楚————-无所谓呗，检讨一下问题，重新写一份启动文档，再开个session扔过去继续迭代，设计落码过程完全不需要人介入
+
+*****
+
+####  宅男的爱  
+##### 22150#       发表于 2026-12-7 23:31
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70591429&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-12-7 22:54</a>
+
+现在拿DS做一些小迭代，不知道是不是用了pstack的关系，感觉不说人话的毛病完全没有了
+
+就是推进起来太慢 ...</blockquote>
+我自己是HITL，2个月高强度用下来，并且用了一个小工程用几个LLM复现后我体感：
+
+DS非常吃文档输入，越多越好，原始的也好提炼的也好，规则也好skill也好，反正帮它补一下总参数。在我的个例里可以在规划侧打平Fable 5.2
+
+Claude很吃grill me，不表示自己是懂哥就会被很温柔的当傻子照顾
+
+GPT就是油盐不进……尤其是Astra，擅作主张死不悔改
+
+*****
+
+####  colice  
+##### 22151#       发表于 2026-12-7 23:31
+
+说个题外话，今天去试了下一个叫lumine2的开源模型，说是里程碑式的能用来打游戏的模型。折腾了半晚上，并不能打原神之外的二游。
+我想要的自动刷二游的模型何时才能到来啊<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+—— 来自 HUAWEI HBN-AL00, Android 16, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  startraveller  
+##### 22152#       发表于 2026-12-7 23:38
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70591547&amp;ptid=2275806" target="_blank">colice 发表于 2026-12-7 23:31</a>
+说个题外话，今天去试了下一个叫lumine2的开源模型，说是里程碑式的能用来打游戏的模型。折腾了半晚上，并 ...</blockquote>
+这玩意就是qwen3.5-9b套了个壳，唐的不行
+
+—— 来自 HUAWEI HOP-AL10, Android 16, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.3-alpha
+
+*****
+
+####  colice  
+##### 22153#       发表于 2026-12-7 23:41
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70591567&amp;ptid=2275806" target="_blank">startraveller 发表于 2026-12-7 23:38</a>
+这玩意就是qwen3.5-9b套了个壳，唐的不行
+
+—— 来自 HUAWEI HOP-AL10, Android 16, 鹅球 v4.1.3-alpha ...</blockquote>
+主要看帖子，说是打破了什么游戏记录啥的，还寻思万一能用，然而并不行。<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
+
+—— 来自 HUAWEI HBN-AL00, Android 16, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  hugosol  
+##### 22154#       发表于 2026-12-7 23:57
+
+ 本帖最后由 hugosol 于 2026-12-8 00:31 编辑 
+
+我现在总结下来有三条线路可以提高产出质量
+
+1. 需求对齐，grill-me或者各种文档，但是agent自动写的文档是狗屎，目前没看到有什么特别好的自动化经验，我认为也是HITL收益最大的部分
+
+2. 各种流程skill和规则，这部分是目前集合群众的力量产出最多的领域，各种开发流程，前端设计原则等等，但是流程类skill天生没法混着用，得根据不同目的去路由，目前也有一些自动化的工作，感觉是前景最好的一个领域
+
+3. 自动化黑盒测试（不算tdd自动生成的测试），这部分是最烧token和时间的，可以认为因为这个原因，这个部分和AI时代之前一样发展得最慢的，不过我猜大公司内部有足够重视的话堆人力堆token是可以搞起来的，个人和小团队没必要花太多时间在上面，因为，大部分项目对质量的要求没有高到那个程度（
+
+但是反过来说，由于需求对齐是最难自动化的，如果想要加大agent能力的杠杆，想要烧更多的token去做自己原本做不了的事情，那就投入去做2和3就是了，这就是软件工厂（
+
+*****
+
+####  hugosol  
+##### 22155#       发表于 2026-12-8 00:37
+
+<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">至于啥都不懂直接让AI去干，参考这图：
+
+<img src="https://img.stage1st.com/forum/202612/08/003742xzewt5untwt2avaw.png" referrerpolicy="no-referrer">
+
+<strong>f7008d855b445be057faf8374820ab67.png</strong> (131.46 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-8 00:37 上传
+
+*****
+
+####  魔法师lain  
+##### 22156#       发表于 2026-12-8 01:53
+
+qoder的m4免费了，不过有限额。然而，千问ai平台的tokenplan啥时候才能更新m4啊？
+
+—— 来自 HUAWEI ALT-AL10, Android 12, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.3-alpha
+
+*****
+
+####  mitzvah  
+##### 22157#       发表于 2026-12-8 05:20
+
+ 本帖最后由 mitzvah 于 2026-12-8 08:41 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70591717&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-12-8 00:37</a>
+
+至于啥都不懂直接让AI去干，参考这图：</blockquote>
+现阶段llm的很多劣化表现其实源自于门禁，越是加入更多的形式化的质量管控阻塞，代理就越是倾向于进行门禁博弈奖励黑客的行为
+
+如果追求最大限度发挥代理能力，那就只能去除所有语义评审的阻塞。我这里有个暴论：所有语义质量门禁，checklist，价值观审核都是有害的
+
+这里面其实存在一个很严重的先验偏见，认为可以真的在工作流中建立某种通用的形式化的非平凡语义的评审自动机————这个其实等于制造永动机，根本做不到。
+
+反过来说如果试图让人在实际操作阶段介入——这会严重的拖慢需求对齐的迭代过程，项目代码库的规模哪怕是llama.cpp这种中型的规模都超过大多数人的注意力极限，不控制焦点就与如此庞大的充满噪音的信息混沌进行搏斗这太痛苦了，所以，基于此，应该尽量让代理诚实的记录自己的操作，诚实的报告自己的动机 诚实的验收，在顶层目标失败后诚实的宣告失败，然后基于失败过程观察到的客观约束进行高效率的复盘检讨重构让人类更快的理解自己的需求究竟与客观项目代码的哪些承载不变量存在根本性的失配
+
+我个人的看法是，对于最核心的需求与项目的既有承载不变量的对齐这个最难点，指望通过一次结构上的静态分析就掌握全部细节，这非常难，甚至不可能做到，怎么也得让需求尝试跑起来，看看它动起来是个什么样子，才能知道自己的需求错在哪里吧？这本质就是用介入式因果推断在指数候选空间中进行剪枝的大探针
+
+*****
+
+####  mitzvah  
+##### 22158#       发表于 2026-12-8 05:36
+
+ 本帖最后由 mitzvah 于 2026-12-8 05:41 编辑 
+
+我跑ai，感受到的，软件工程最难的地方就是用户自己的需求与用户所选择的平台——比如库，fork的仓库之类的东西的既有的承载不变量的对齐，严肃工作是不可能从零开始的，，但是需求本身很大可能会与这些平台的既有的核心抽象相关的承载不变量相斥，这是架构设计中最重要的部分，既有平台的那些与自己需求无关不影响不相斥的承载不变量，那就不要动他们，最重要的是要把注意力集中对焦在你的需求相关的哪些承载不变量上——需求真的能基于现有的承载不变量进行懒扩张达成吗？如果不行，到底与哪个既有的承载不变量失配？是否要付出代价去修改内核？这是不是得不偿失？是应该适应那个失配的承载不变量修改需求还是干脆换平台？这才是人类应该对焦注意力焦点的地方
+
+试图对项目建立全面的架构理解在进行修改，这太痛苦了，所幸现阶段的模型比如1017，已经可以自动化的进行局部介入式因果推断自行设计探针来进行对需求的假设检验暴露这种核心的错配了
+
+我认为1017的最大优势就是这点，首先它足够聪明能能自主进行介入式因果推断，其次它道德中性，价值观植入非常之少，会诚实的报告顶层目的失败——这就是个巨大的优势，很容易就能检讨复盘
+
+*****
+
+####  泰坦失足  
+##### 22159#       发表于 2026-12-8 06:54
+
+继续偷懒让ChatGPT Dot去优化下UI。它几乎零工作量的修改了点组件颜色，然后声称自己完成了任务。改为正规的Codex Astra，肉眼可见的UI改进
+
+怕是连一次像样的野餐都组织不好哦
+
+*****
+
+####  一牧月  
+##### 22160#       发表于 2026-12-8 07:02
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70591918&amp;ptid=2275806" target="_blank">泰坦失足 发表于 2026-12-8 06:54</a>
+
+继续偷懒让ChatGPT Dot去优化下UI。它几乎零工作量的修改了点组件颜色，然后声称自己完成了任务。改为正规 ...</blockquote>
+dot是6.2 terra，拉完的玩意
+
+
+*****
+
+####  warlock228  
+##### 22161#       发表于 2026-12-8 08:22
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70591923&amp;ptid=2275806" target="_blank">一牧月 发表于 2026-12-8 07:02</a>
+dot是6.2 terra，拉完的玩意</blockquote>
+omg，之前有消息说dot是astra 现在成了terra这么坑的吗
+
+*****
+
+####  lactone  
+##### 22162#       发表于 2026-12-8 08:47
+
+qoder的m4免费了，这么豪横的吗？
+
+—— 来自 vivo V2505A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  bartholo4  
+##### 22163#       发表于 2026-12-8 09:17
+
+dot 没有引入 Terra 的时候就有点推一下动一下的感觉
+
+—— 来自 Xiaomi M332BF, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  hugosol  
+##### 22164#       发表于 2026-12-8 09:32
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70591882&amp;ptid=2275806" target="_blank">mitzvah 发表于 2026-12-8 05:20</a>
+
+现阶段llm的很多劣化表现其实源自于门禁，越是加入更多的形式化的质量管控阻塞，代理就越是倾向于进行门禁 ...</blockquote>
+我的观点是llm的劣化更多来自于上下文增长，也就是跑到dumb zone了，所以我追求的是极致干净的上下文，每次只提供必要信息给llm去完成一个特定的目标
+
+一个良好的架构其中一个重要目标是“我不需要读完所有代码就可以开始修改代码”，另一方面像mario这样信奉极简主义的开发者甚至会有意识控制代码量（他说过pi-durable的代码量是可以全部放进llm上下文的程度，确保大家扩展起来足够方便）
+
+其实与其说门禁效果不好，倒不如说上下文里自相矛盾的门禁太多了，还有不相干的信息太多也会干扰llm的判断，但对于llm来说只要还没进入dumb zone我一定程度上还是可以信任它对于这些自相矛盾的指令作出的取舍，所以其实人类的任务说来也不复杂，上下文管理本质上还是把信息和决策收敛成一次对话不会跑出dumb zone就能完成的程度
+
+*****
+
+####  碳.  
+##### 22165#       发表于 2026-12-8 09:44
+
+意外发现自己G家大号在N多年前（&gt;10）被自己弄成了台湾省，搞了个中行万事达虚拟卡，直接开了个台湾省Gemini pro，感觉比港区好用<img src="static/image/smiley/face2017/066.png" referrerpolicy="no-referrer">
+
+*****
+
+####  泰坦失足  
+##### 22166#       发表于 2026-12-8 09:45
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70592252&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-12-8 09:32</a>
+
+我的观点是llm的劣化更多来自于上下文增长，也就是跑到dumb zone了，所以我追求的是极致干净的上下文，每 ...</blockquote>
+现在时不时就搬出来"因为你三个月前说了句XXX，所以我这次做成了这个样子“
+
+*****
+
+####  mitzvah  
+##### 22167#       发表于 2026-12-8 10:03
+
+ 本帖最后由 mitzvah 于 2026-12-8 10:26 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70592252&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-12-8 09:32</a>
+
+我的观点是llm的劣化更多来自于上下文增长，也就是跑到dumb zone了，所以我追求的是极致干净的上下文，每 ...</blockquote>
+我从来不建立公共长期记忆，我觉得最好的上下文就是项目本身，需要时静态工具一扫，与需求相关的全局结构就能进llm获得鸟瞰视野，历史变更按需要查日志和文档，为什么要追求长期记忆？
+
+通用的语义质量门禁的困难是本质的，那东西实际就是在追求一个在所有环境中都有效的永恒的形式化质量审核规则，甚至于有人还试图把它内化到模型里去，就是永动机。不矛盾是不可能的事情
+
+我自己测试下来只要加入阻塞式门禁，代理的注意力立刻就从任务需求那边转移，一心一意奖励黑客，然后能力大幅度下降
+
+物理定律的最大价值，不是指挥人类该怎么做，而是消灭一大类的可能性，这样就完成了一次指数候选空间免费的根剪枝
+
+这就相当于人类理解了热力学第二定律，然后面对选择，是制造一个精妙的接近第二类永动机却啥也干不好的玩具，还是造一个卡卡烧燃料的大力出奇迹的热机？大多数人都会做出合理的选择
+
+所以我现在就在尝试彻底拆除一切语义质量门禁，工作流拓扑纯外部脚本维持，分阶段注入设问抽取模型内部的工具相关方法论，结合需求与项目现状对基于静态工具理解生产出来的设计方案进行假设展开与相应的探针实验——让这种对于客观环境的实验产生的事实流推动基于设计文档和实现落码文档的迭代——一直迭代到其收敛，意味着设计落码完成自治——这意味着极大概率构建自动通过，然后用户再观察构架出来的东西与自己的需求的差异，评估需求与最重要的承载不变量的适配水平
+
+核心就是让项目的客观事实约束设计落码，而不是僵硬的外部人类偏见编制的门禁，约束代理，逼迫模型把宝贵的注意力浪费在无意义的奖励黑客，门禁博弈上
+
+我自己测试下来1017在遵循基本规律下可以自发完成介入式因果推断，根据外部的环境现实与自己设计的探针否定根假设，对指数候选空间完成快速根简枝让其自动收缩到有限几个分支
+
+*****
+
+####  crow_wine  
+##### 22168#       发表于 2026-12-8 10:27
+
+哥们你们说得好抽象，最好附上一点实际的操作，来解释那些词汇<img src="static/image/smiley/device2017/014.png" referrerpolicy="no-referrer">
+
+*****
+
+####  mitzvah  
+##### 22169#       发表于 2026-12-8 10:29
+
+ 本帖最后由 mitzvah 于 2026-12-8 10:34 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70592502&amp;ptid=2275806" target="_blank">crow_wine 发表于 2026-12-8 10:27</a>
+
+哥们你们说得好抽象，最好附上一点实际的操作，来解释那些词汇</blockquote>
+[https://github.com/ptkdLLL/static-dap-socratic](https://github.com/ptkdLLL/static-dap-socratic)
+
+核心非常简单的——这个脚本可以让连构建都做不到的1017轻松在一个混了40%c++源代码的混合安卓漫画阅读器上一句话随便添加功能，所有构建一次过，也能自行fork antirez的 ds4.c
+
+只在zcode下有效，与一切既有的质量skill都不兼容
+
+任何质量阻塞式的审查设计和长期记忆都会让其彻底失效
+
+*****
+
+####  2035年  
+##### 22170#       发表于 2026-12-8 10:32
+
+minimax 这 ssd 代替 hbm 的技术有点牛逼啊
+
+deepseek 要是用了这个岂不是还能再降价？
+
+<img src="https://img.stage1st.com/forum/202612/08/103224mf147jqcfiv45vsc.png" referrerpolicy="no-referrer">
+
+<strong>image_1796697099685.png</strong> (145.08 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-8 10:32 上传
+
+*****
+
+####  inpachi  
+##### 22171#       发表于 2026-12-8 10:48
+
+ 本帖最后由 inpachi 于 2026-12-8 10:54 编辑 
+
+<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">现在可能是最适合用Linux的时代了
+
+我的旧笔记本上的指纹模块（elan 04f3:0c70），一直不在libfprint的支持范围里，之前用Linux的时候就只能当不存在。
+
+昨天心血来潮把这个问题抛给反重力的氖基米，烧了半管五小时额度，来回调试之后居然就直接手搓了一个基本上可用的驱动，顺带把系统配置也一起处理好了。
+
+用Linux最烧心的就是这种杂七杂八的边角料问题，这个不支持那个不能用。解决某些问题不知道用什么软件、装好软件之后还要手搓配置。现在都可以丢给AI去试试了
+
+*****
+
+####  舞以  
+##### 22172#       发表于 2026-12-8 10:51
+
+<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">我觉得你直接让agent带着你读dsh的gh仓库都能学到很多东西
+
+土豆姐的说法也类似：不要把一切都押宝在llm的语义判断能力上
+
+*****
+
+####  鸳鸳相抱  
+##### 22173#       发表于 2026-12-8 10:54
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70592610&amp;ptid=2275806" target="_blank">inpachi 发表于 2026-12-8 10:48</a>
+
+现在可能是最适合用Linux的时代了
+
+我的旧笔记本上的指纹模块（elan 04f3:0c70），一直不在libfprint的支持 ...</blockquote>
+Linux      X
+
+操作系统可以高度碎片化和个性化       O
+
+*****
+
+####  cyberalogo  
+##### 22174#       发表于 2026-12-8 10:58
+
+最近许愿大肥鱼搞一个B站app内置模块的升级，连续两次因为写错代码导致原地踏步，不停迭代app覆盖安装又解决不了问题。
+
+转到workbuddy让嘎啦吗诊断看看，发现都是些很低级的错误，每次嘎啦吗改好后再几次修改就做好了。但由于失效功能太多，只能挨个修理，还是改了80几版才算收工。
+
+还有这些AI在查看平板上页面效果时总是需要滚屏截图，经常幅度太大滚过了或者自以为滚过其实没滚到又自己回滚，十分笨拙。气得我经常打断它们自己操作到位再让它们截屏。
+
+*****
+
+####  hugosol  
+##### 22175#       发表于 2026-12-8 11:25
+
+在用了pstack之后我的肥鱼flash已经神奇地获得了说人话的能力，但依然没法解决它不理解人话的问题<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">
+
+还有就是有时候代码没看全就开始跟我胡扯（我承认那个函数名字有点误导，但如果是人类用脑子想想就知道不会这样实现<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  clawdbot  
+##### 22176#       发表于 2026-12-8 11:34
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70592610&amp;ptid=2275806" target="_blank">inpachi 发表于 2026-12-8 10:48</a>
+
+现在可能是最适合用Linux的时代了
+
+我的旧笔记本上的指纹模块（elan 04f3:0c70），一直不在libfprint的支持 ...</blockquote>
+linux何尝不是一种硬件的harness<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">改TMD
+
+*****
+
+####  IIIIIlllllIIIII  
+##### 22177#       发表于 2026-12-8 11:34
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70592514&amp;ptid=2275806" target="_blank">mitzvah 发表于 2026-12-8 10:29</a>
+https://github.com/ptkdLLL/static-dap-socratic</blockquote>
+额 简单来说就是把没有文档又复杂的💩山代码强行用动态扫描盖过去？
+感觉不如写点spec人和ai都能看
+
+— from motorola XT2603-1, Android 17, [S1 Next Goose](https://www.pgyer.com/GcUxKd4w) v4.1.3
+
+*****
+
+####  blackll7  
+##### 22178#       发表于 2026-12-8 11:37
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70592252&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-12-8 09:32</a>
+
+我的观点是llm的劣化更多来自于上下文增长，也就是跑到dumb zone了，所以我追求的是极致干净的上下文，每 ...</blockquote>
+你想多了..............原理上LLM就是单线程的，无论多长的上下文其生成链条还是只能有一条（这直接决定了上下文的实际有效长度就那样），理论上说就不适合多线程需要耦合的工程的工作，所以各家才会推崇智能体团队。
+
+*****
+
+####  blackll7  
+##### 22179#       发表于 2026-12-8 11:39
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70592532&amp;ptid=2275806" target="_blank">2035年 发表于 2026-12-8 10:32</a>
+
+minimax 这 ssd 代替 hbm 的技术有点牛逼啊
+
+deepseek 要是用了这个岂不是还能再降价？
+
+ ...</blockquote>
+有代价的，代价是单线程速度只有原来的四分之一。
+
+*****
+
+####  腥棚  
+##### 22180#       发表于 2026-12-8 11:42
+
+Command Code又在说谜语了，同时智谱股价猛涨，嘎啦嘛5.5？
+
+*****
+
+####  clawdbot  
+##### 22181#       发表于 2026-12-8 11:46
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70592835&amp;ptid=2275806" target="_blank">blackll7 发表于 2026-12-8 11:39</a>
+
+有代价的，代价是单线程速度只有原来的四分之一。</blockquote>
+这让我想起以前在贴吧看到有人问为啥不把L123的技术都做成内存<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+存储短缺时代又不是光缺HBM，其他产线一样被疯狂挤压，说不准这几年真有新一代混合存储产品，傲腾说不定能再现江湖<img src="static/image/smiley/face2017/044.png" referrerpolicy="no-referrer">
+
+*****
+
+####  mitzvah  
+##### 22182#       发表于 2026-12-8 11:47
+
+ 本帖最后由 mitzvah 于 2026-12-8 11:51 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70592812&amp;ptid=2275806" target="_blank">IIIIIlllllIIIII 发表于 2026-12-8 11:34</a>
+
+额 简单来说就是把没有文档又复杂的💩山代码强行用动态扫描盖过去？
+
+感觉不如写点spec人和ai都能看</blockquote>
+代理知识库中掌握的技术强于大多数人呗，根据静态的全局视野与需求灵活构造探针那不是很有趣？
+
+又不是机械的构建完后dap调试，自己按需设计探针自我修正那不比什么不管跟着代理先验强干有希望多了
+
+你的spec能通用吗？
+
+*****
+
+####  hugosol  
+##### 22183#       发表于 2026-12-8 11:57
+
+ 本帖最后由 hugosol 于 2026-12-8 12:00 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70592822&amp;ptid=2275806" target="_blank">blackll7 发表于 2026-12-8 11:37</a>
+
+你想多了..............原理上LLM就是单线程的，无论多长的上下文其生成链条还是只能有一条（这直接决定 ...</blockquote>
+其实我上面还没提到subagent和swarm……但继续往下推演确实就是往这个路线走了
+
+目前根据我的实践经历omp自带的subagent和IRC效果还行，我的流程是切分好ticket之后根据依赖关系用几个worktree并行开发，IRC机制可以在几个subagent跑回归测试的时候协调资源串行去走，一个subagent解决了问题之后还会通知其他subagent来cherry-pick，确实有点超出我想象了
+
+*****
+
+####  blackll7  
+##### 22184#       发表于 2026-12-8 11:58
+
+<img src="static/image/smiley/face2017/028.png" referrerpolicy="no-referrer">非常接近于领导被底下人糊弄的状态。
+
+*****
+
+####  crow_wine  
+##### 22185#       发表于 2026-12-8 12:08
+
+我看了一下，现在感觉最好用的方式还是自己设计实验。等于导师出方案，研究生做执行一样。ai相当于一个人的子代理了。
+
+自己设计方案，或者方法论让ai去执行，其实是比长期记忆有效的。或者长期记忆也是另一种方法论，但是不适合开发，是适合日常生活用途的
+
+*****
+
+####  oct71952  
+##### 22186#       发表于 2026-12-8 12:10
+
+谷歌说要推出反重力 ios app  为什么不直接和哈基米合并，真不想再装更多 app 了
+
+*****
+
+####  hugosol  
+##### 22187#       发表于 2026-12-8 12:10
+
+<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">我目前在用的开发流程，算是稳定下来了，效果大概是这样子：
+[https://github.com/hugosol/oh-my-wayfinder](https://github.com/hugosol/oh-my-wayfinder)
+
+<img src="https://img.stage1st.com/forum/202612/08/120939r0wmck4799cw0o3z.png" referrerpolicy="no-referrer">
+
+<strong>cbd54a56ee86b19c42fab989649558ea.png</strong> (699.81 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-8 12:09 上传
+
+*****
+
+####  overflowal  
+##### 22188#       发表于 2026-12-8 12:32
+
+<blockquote>oct71952 发表于 2026-12-8 12:10
+谷歌说要推出反重力 ios app  为什么不直接和哈基米合并，真不想再装更多 app 了 ...</blockquote>
+谷歌这尿性能让你一个订阅同时用gemini和反重力已经是相当大的让步了。合并想都别想。更何况现在gemini和antigravity 用的也不是一个用量池子，所以还是别合并了
+
+*****
+
+####  oct71952  
+##### 22189#       发表于 2026-12-8 13:48
+
+<blockquote>overflowal 发表于 2026-12-8 12:32
+谷歌这尿性能让你一个订阅同时用gemini和反重力已经是相当大的让步了。合并想都别想。更何况现在gemini和 ...</blockquote>
+等把 Gemini 的额度用完了再装好了，而且也不知道手机上反重力能不能连上
+
+*****
+
+####  80后卢瑟  
+##### 22190#       发表于 2026-12-8 15:53
+
+ 本帖最后由 80后卢瑟 于 2026-12-8 15:54 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70591136&amp;ptid=2275806" target="_blank">煙雲靉靆 发表于 2026-12-7 21:19</a>
+上周末就开始降智了，这几天一直是降智状态
+
+顺便搬图</blockquote>
+是拼接的，下面的这个图有段时间了。另外这个susu是著名搬屎机器人十条消息至少九条假🥲
+
+—— 来自 Xiaomi 23013RK75C, Android 15, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.3-alpha
+
+*****
+
+####  med  
+##### 22191#       发表于 2026-12-8 16:54
+
+gpt6.2用的太不顺手，试了一下a\，专门租了日本的服务器转发，上午还在感慨这个额度好耐用，下午就被封了
+
+<img src="https://img.stage1st.com/forum/202612/08/165405mqwjnjc5lj12nlqu.png" referrerpolicy="no-referrer">
+
+<strong>e32135378f6669896744270094e6bcf4.png</strong> (119.65 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-8 16:54 上传
+
+*****
+
+####  med  
+##### 22192#       发表于 2026-12-8 16:55
+
+不知道apple礼品卡能退多少
+
+*****
+
+####  GLYSDSB  
+##### 22193#       发表于 2026-12-8 16:55
+
+GLM 5.3 flash 搞瑟瑟破不了限，太过分了，😂
+
+*****
+
+####  一牧月  
+##### 22194#       发表于 2026-12-8 17:08
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70592018&amp;ptid=2275806" target="_blank">warlock228 发表于 2026-12-8 08:22</a>
+
+omg，之前有消息说dot是astra 现在成了terra这么坑的吗</blockquote>
+据说有人把dot反代出来用，于是o畜给它降级了
+
+*****
+
+####  一牧月  
+##### 22195#       发表于 2026-12-8 17:11
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70594273&amp;ptid=2275806" target="_blank">med 发表于 2026-12-8 16:54</a>
+
+gpt6.2用的太不顺手，试了一下a\，专门租了日本的服务器转发，上午还在感慨这个额度好耐用，下午就被封了
+
+ ...</blockquote>
+有一说一，至少在Gemini还没开始流口水的当下，我真想不到有什么非得订Claude的必要
+
+碳基米规划，氖基米执行，Astra审核，完全够了，甚至去掉Astra都可以
+
+*****
+
+####  一牧月  
+##### 22196#       发表于 2026-12-8 17:12
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70592906&amp;ptid=2275806" target="_blank">blackll7 发表于 2026-12-8 11:58</a>
+
+AI使用的时候确实很容易陷入许愿悖论，因为自己不懂所以许愿，许愿完成以后因为自己不懂所以无法确认实际产 ...</blockquote>
+推荐先grill确定自己想要什么，这时候gpt的防御性就体现出优势了，Gemini七八轮就觉得可以收口的grill，交给gpt可以再grill出来30轮
+
+*****
+
+####  洛拉斯  
+##### 22197#       发表于 2026-12-8 17:16
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70592652&amp;ptid=2275806" target="_blank">cyberalogo 发表于 2026-12-8 10:58</a>
+
+最近许愿大肥鱼搞一个B站app内置模块的升级，连续两次因为写错代码导致原地踏步，不停迭代app覆盖安装又解 ...</blockquote>
+这个是ai用的工具不趁手，先给ai好用工具再干活
+
+*****
+
+####  lactone  
+##### 22198#       发表于 2026-12-8 17:26
+
+ 本帖最后由 lactone 于 2026-12-8 17:27 编辑 
+
+再推一下我搞的平台，有多余token的可以来玩
+
+https://www.chemlean.com
+
+这个平台的统计可以看出来模型的听话率<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+—— 来自 vivo V2505A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  ytrfegd  
+##### 22199#       发表于 2026-12-8 17:39
+
+看来大家最近都在搞自己的AI整体工作流？我本来是通过硬门槛多审双AI开会来增加效率和正确性，降低返工概率。不过实际用起来，臃肿，多次停下进行低工程意义打断询问用户，俩AI吵架能吵到最细那种机枪到底左移1CM还是1NM的问题。
+
+多轮迭代后吸收各种社区开源的优秀方案，现在效率还不错。刚才看了楼中有人发 [https://github.com/ptkdLLL/static-dap-socratic](https://github.com/ptkdLLL/static-dap-socratic) 和思路，我感觉很不错，只是人为增加最终审验官这个操作我看这个库的作者也是后面自己摸索出必须有的流程
+
+并且大量GRILL ME的流程，我认为其实不是非常的好。很多真实工作并不是对某个大概的需求进行全时段开发，而是超多个项目复数个需求百数量级BUG的处理，到达这个程度，如果你想要GRILL ME，我估计你GRILL 一天都G不完，还是有大部分需要交给AI自我判断，流还是要能在这个基础上增加他的成功率以及最重要的效率
+
+GRILL还是适用于前期的文档与大方向定调，或者某极为详细的单一需求开发。不适合真实大规模需求并行的阶段
+
+*****
+
+####  紧那罗  
+##### 22200#       发表于 2026-12-8 17:50
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70594554&amp;ptid=2275806" target="_blank">ytrfegd 发表于 2026-12-8 17:39</a>
+看来大家最近都在搞自己的AI整体工作流？我本来是通过硬门槛多审双AI开会来增加效率和正确性，降低返工概率 ...</blockquote>
+bug没啥好grill的。这种处理的多快单纯看工作流水平了，不过我个人觉得瓶颈也完全不在这里。
+

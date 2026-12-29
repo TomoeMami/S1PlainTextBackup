@@ -744,3 +744,70 @@ https://b23.tv/FAR21Lj
 爽文入脑，主角半点苦都吃不得</blockquote>
 本集不管是鼠和10生人都在吃苦，一个死妹妹然后找不可思议去打结尾不知道是被附身了还是怎么了，一个妹妹不见了发狂摆烂，本来就是相似的两个人，都有自己极端的情况，这样都能对着三骑哈气也是难绷
 
+
+*****
+
+####  大耳兽  
+##### 398#       发表于 2026-12-29 12:56
+
+猪牛为什么不和其他骑士一起后面应该会解释吧。
+
+*****
+
+####  moudianzi  
+##### 399#       发表于 2026-12-29 13:06
+
+ 本帖最后由 moudianzi 于 2026-12-29 13:12 编辑 
+
+这集12支回忆、麦斯重生、结尾猪牛露脸和三骑确认，观感都挺好的
+
+除了中间爆发前的那段有点难绷，依然直接让没法变身的老鼠肉身冲锋进场
+
+以及，我现在只好奇到底哪个12支先凉凉<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">好几个都有flag，却居然都活过一阶段，感情那么深，随便死一个应该就炸团了吧
+
+*****
+
+####  挺好的  
+##### 400#       发表于 2026-12-29 14:44
+
+ 本帖最后由 挺好的 于 2026-12-29 14:55 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70671749&amp;ptid=2278175" target="_blank">大耳兽 发表于 2026-12-29 12:56</a>
+
+猪牛为什么不和其他骑士一起后面应该会解释吧。</blockquote>
+感觉是百年前猪牛是站鼠的，直接脱离十二支了
+
+<img src="https://img.stage1st.com/forum/202612/29/145521l00troboutpo11cq.png" referrerpolicy="no-referrer">
+
+<strong>image.png</strong> (187.35 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-29 14:55 上传
+
+<img src="https://img.stage1st.com/forum/202612/29/144428mgguz2gyduids29i.png" referrerpolicy="no-referrer">
+
+<strong>image.png</strong> (139.06 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-29 14:44 上传
+
+
+*****
+
+####  zakki  
+##### 401#       发表于 2026-12-29 14:49
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70671749&amp;ptid=2278175" target="_blank">大耳兽 发表于 2026-12-29 12:56</a>
+猪牛为什么不和其他骑士一起后面应该会解释吧。</blockquote>
+因为这俩人是现代人，和这帮人本质不熟，至于老猪牛为什么没一起休眠，又有啥目的得等剧情揭晓了
+
+*****
+
+####  zakki  
+##### 402#       发表于 2026-12-29 14:56
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70672199&amp;ptid=2278175" target="_blank">挺好的 发表于 2026-12-29 14:44</a>
+感觉是百年前猪牛是站鼠的，直接脱离十二支了</blockquote>
+不一定是站鼠的，我感觉可能是稀人降临派，收集骑乘蛋，拥有恐龙腰带
+
