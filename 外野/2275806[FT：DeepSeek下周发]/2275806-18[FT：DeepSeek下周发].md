@@ -3427,3 +3427,145 @@ OAI自己上个月gpt过生日的时候发过付费用户破亿，加上白嫖�
 
 我就说api怎么老报500，原来是服务器炸了
 
+
+*****
+
+####  1096beam  
+##### 25450#       发表于 2026-12-29 16:29
+
+我看的版本可是开源AI沦为黑客攻击的工具<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  colice  
+##### 25451#       发表于 2026-12-29 16:31
+
+不是哪个网站统计来着，看token，A➗ + OA + 谷歌才等于ds吧。
+ds弱是弱了，使用率低就过分了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+—— 来自 HUAWEI HBN-AL00, Android 16, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  cube  
+##### 25452#       发表于 2026-12-29 16:33
+
+DS短暂的崩溃导致其他大模型负担陡然加重，哪来的开源AI占有率低。
+
+*****
+
+####  当光停止  
+##### 25453#       发表于 2026-12-29 16:34
+
+ 本帖最后由 当光停止 于 2026-12-29 16:46 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70672749&amp;ptid=2275806" target="_blank">colice 发表于 2026-12-29 16:31</a>
+
+不是哪个网站统计来着，看token，A➗ + OA + 谷歌才等于ds吧。
+
+ds弱是弱了，使用率低就过分了</blockquote>
+openrouter的统计。这些信息只是反应这个世界上最大转发站的流量，o、a、g之类自家订阅或者走azure、vertex、aws，这几个占大头的途径不走这个网站。
+
+*****
+
+####  黄泉川此方  
+##### 25454#       发表于 2026-12-29 16:36
+
+<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">说明闭源token精选煤，开源词元是水洗煤
+
+*****
+
+####  warlock228  
+##### 25455#       发表于 2026-12-29 16:37
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70672749&amp;ptid=2275806" target="_blank">colice 发表于 2026-12-29 16:31</a>
+不是哪个网站统计来着，看token，A➗ + OA + 谷歌才等于ds吧。
+ds弱是弱了，使用率低就过分了</blockquote>
+OAI自己上个月gpt过生日的时候发过付费用户破亿，加上白嫖的用户据说是超10亿了
+
+*****
+
+####  moekyo  
+##### 25456#       发表于 2026-12-29 16:38
+
+你们不觉得 S1 本身也卡了吗<img src="static/image/smiley/face2017/091.png" referrerpolicy="no-referrer">
+
+*****
+
+####  当光停止  
+##### 25457#       发表于 2026-12-29 16:38
+
+<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">至于开源模型市场占用率低。
+
+那某某平台网站被ai攻击，需要用ai进行大量操作的时候，a处最好真的不会触发拒答。
+
+别ai没用几次，大棋倒下得一套一套的。
+
+*****
+
+####  土豆章鱼烧  
+##### 25458#       发表于 2026-12-29 16:38
+
+我就说api怎么老报500，原来是服务器炸了
+
+*****
+
+####  warlock228  
+##### 25459#       发表于 2026-12-29 16:41
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70672787&amp;ptid=2275806" target="_blank">当光停止 发表于 2026-12-29 16:38</a>
+至于开源模型市场占用率低。
+
+那某某平台网站被ai攻击，需要用ai进行大量操作的时候，a处最好真的不会触发拒 ...</blockquote>
+7月那次抱抱脸事件吧，那次嘎啦嘛确实一战成名，但现在闭源也有网安型号的，一般开源本地模无审查版只会作为最后的兜底吧
+
+*****
+
+####  魔神赵日天  
+##### 25460#       发表于 2026-12-29 16:41
+
+status页面说修好了，但api还是动不动500
+
+—— 来自 [鹅球](https://www.pgyer.com/GcUxKd4w) v3.3.96
+
+*****
+
+####  cube  
+##### 25461#       发表于 2026-12-29 16:42
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70672761&amp;ptid=2275806" target="_blank">当光停止 发表于 2026-12-29 16:34</a>
+
+openrouter的统计。这些信息只是反应这个世界上最大转发站的流量，o、a、g之类自家订阅或者走azure、vert ...</blockquote>
+谷歌公布过之前gemini的周流量的，不如deepseek两天。
+
+不过在谷歌新模型发布，重回第一梯队后，谷歌账户的使用量有了明显的增长。
+
+*****
+
+####  holmesjerry  
+##### 25462#       发表于 2026-12-29 16:44
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70672749&amp;ptid=2275806" target="_blank">colice 发表于 2026-12-29 16:31</a>
+不是哪个网站统计来着，看token，A➗ + OA + 谷歌才等于ds吧。
+ds弱是弱了，使用率低就过分了</blockquote>
+拿openrouter吞吐量作为【世界上所有提供ai的服务的总流量】来讨论本身就是一种赢学
+
+就好比评价软件下载量只看某个单独市场的下载量（比如腾讯应用宝）一样，没有任何意义。毕竟每家手机厂自己的数据是套不进这个统计口径里的
+
+*****
+
+####  colice  
+##### 25463#       发表于 2026-12-29 16:45
+
+那就图一乐，以官方口径为准了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+—— 来自 HUAWEI HBN-AL00, Android 16, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  夜雨夜雨夜雨  
+##### 25464#       发表于 2026-12-29 16:45
+
+Ds的使用量，得官方+各种第三方平台加起来吧。其实没法完全算清楚。
+
+——来自 [S1 Orange](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2244111) 1.5.9beta
+
