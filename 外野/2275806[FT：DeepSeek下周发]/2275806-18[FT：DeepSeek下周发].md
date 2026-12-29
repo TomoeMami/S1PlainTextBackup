@@ -4053,3 +4053,23 @@ gpt pro的额度真的只有plus的5倍吗 好耐用啊<img src="static/image/sm
 
 原神今天也更新角色mv了，还是有机会的<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  overflowal  
+##### 25516#       发表于 2026-12-29 21:15
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70673864&amp;ptid=2275806" target="_blank">zifuhun 发表于 2026-12-29 21:05</a>
+gpt pro的额度真的只有plus的5倍吗 好耐用啊</blockquote>
+是十倍。所以你知道plus被砍成什么样了<img src="static/image/smiley/face/141.gif" referrerpolicy="no-referrer">
+
+*****
+
+####  赤星ビスコ  
+##### 25517#       发表于 2026-12-29 21:17
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70673774&amp;ptid=2275806" target="_blank">空彦秋 发表于 2026-12-29 20:42</a>
+
+有没有老哥教下如何让GPT帮忙搞GalGame移植，不想套个模拟器的壳儿了。我让GPT搞，他让我提供一些游戏脚本 ...</blockquote>
+先让ds帮你解包游戏脚本
+
