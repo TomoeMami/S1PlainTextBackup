@@ -12,6 +12,8 @@ from typing import Dict, Optional
 import requests
 from bs4 import BeautifulSoup
 
+from s1_request import S1ChallengeError, sync_get
+
 # ---------- 常量 ----------
 ROOT_DIR = Path("/home/riko/S1PlainTextBackup")
 DATA_FILE = ROOT_DIR / "RefreshingData.json"
@@ -174,6 +176,8 @@ def main():
     thread_data = load_existing_data(DATA_FILE)
 
     session = requests.Session()
+    session.headers.update(HEADERS)
+    session.cookies.update(cookies)
     now = time.time()
 
     for forum_name, forum_id in FORUM_DICT.items():
@@ -184,9 +188,9 @@ def main():
         # 抓取第一页
         url = f'https://stage1st.com/2b/forum-{forum_id}-1.html'
         try:
-            response = session.get(url, headers=HEADERS, cookies=cookies, timeout=15)
+            response = sync_get(session, url, timeout=15)
             response.raise_for_status()
-        except requests.RequestException as e:
+        except (requests.RequestException, S1ChallengeError) as e:
             print(f"请求板块 {forum_name} 失败: {e}")
             continue
 

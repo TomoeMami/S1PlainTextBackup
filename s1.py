@@ -12,6 +12,8 @@ from typing import Any, Dict, Tuple, List
 import aiohttp
 from bs4 import BeautifulSoup
 
+from s1_request import async_get
+
 # 常量配置
 HEADERS = {
     'User-agent': 'Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.113 Safari/537.36'
@@ -173,7 +175,7 @@ with open(thdata_path, "r", encoding='utf-8-sig') as f:
     thdata = json.load(f)
 
 
-async def UpdateThread(threaddict: dict, semaphore: asyncio.Semaphore, session: aiohttp.ClientSession):
+async def UpdateThread(threaddict: dict, semaphore: asyncio.Semaphore, session: aiohttp.ClientSession, challenge_lock: asyncio.Lock):
     tid = threaddict['id']
     try:
         if not threaddict['update']:
@@ -206,9 +208,8 @@ async def UpdateThread(threaddict: dict, semaphore: asyncio.Semaphore, session: 
             url = f'https://stage1st.com/2b/thread-{tid}-1-1.html'
             
             async with semaphore:
-                async with session.get(url, headers=HEADERS) as response:
-                    # 使用 text() 并指定 errors='replace'，防止 BS4 抛出编码警告提示
-                    result = await response.text(encoding='utf-8', errors='replace')
+                # 自动处理 JS 挑战页（acw_sc__v2）
+                result = await async_get(session, url, HEADERS, lock=challenge_lock)
                     
             namelist, replylist, totalpage, newtitles = parse_html(result)
             titles = threaddict['title']
@@ -225,9 +226,7 @@ async def UpdateThread(threaddict: dict, semaphore: asyncio.Semaphore, session: 
             for thread in range(lastpage + 1, totalpage + 1):
                 rurl = f'https://stage1st.com/2b/thread-{tid}-{thread}-1.html'
                 async with semaphore:
-                    async with session.get(rurl, headers=HEADERS) as response:
-                        # 同样进行安全的 UTF-8 文本解码
-                        rdata = await response.text(encoding='utf-8', errors='replace')
+                    rdata = await async_get(session, rurl, HEADERS, lock=challenge_lock)
                 rnamelist, rreplylist, _, _ = parse_html(rdata)
                 ThreadContent, lastreply = FormatStr(rnamelist, rreplylist, threaddict['totalreply'])
                 contentdict[str(lastreply)] = {
@@ -272,8 +271,9 @@ async def main():
     # trust_env=False：绕过本地代理，避免大响应体经代理时被中途截断
     # 显式超时：防止个别连接挂起时无限等待
     timeout = aiohttp.ClientTimeout(total=60, sock_read=30)
+    challenge_lock = asyncio.Lock()
     async with aiohttp.ClientSession(cookies=cookies, trust_env=False, timeout=timeout) as session:
-        tasks = [UpdateThread(threaddicts[tid], semaphore, session) for tid in threaddicts]
+        tasks = [UpdateThread(threaddicts[tid], semaphore, session, challenge_lock) for tid in threaddicts]
         await asyncio.gather(*tasks)
         
     # 所有协程执行完毕后，统一一次性将更新写回磁盘
