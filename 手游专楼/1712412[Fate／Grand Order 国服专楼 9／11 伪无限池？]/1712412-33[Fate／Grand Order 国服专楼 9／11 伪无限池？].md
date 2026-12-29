@@ -1355,3 +1355,22 @@ MuMu-20261228-000827-547.jpg
 
 50抽二宝了，今年最欧，来个好的收尾。今年保底了好几次，剑心二宝抽了我1700+， 娄希 抽了930.
 
+
+*****
+
+####  sandro  
+##### 48500#       发表于 2026-12-29 22:58
+
+怎么这次福袋都没人抽吗
+
+
+*****
+
+####  qixinno1  
+##### 48501#       发表于 2026-12-29 23:04
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70674282&amp;ptid=1712412" target="_blank">sandro 发表于 2026-12-29 22:58</a>
+
+怎么这次福袋都没人抽吗</blockquote>
+<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">我抽了 NEW了个因陀罗 水C呆+1
+

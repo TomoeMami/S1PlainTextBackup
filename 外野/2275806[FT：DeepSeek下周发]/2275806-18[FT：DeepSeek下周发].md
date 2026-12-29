@@ -4164,3 +4164,51 @@ deepseek harness这几个小更新后，配套1214我感觉能力变强了。虽
 
 专楼的百万上下文严重超标了，该清理了。
 
+
+*****
+
+####  andychen  
+##### 25529#       发表于 2026-12-29 22:58
+
+<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">Carbon和Hydrogen的权重被偷了
+
+
+*****
+
+####  yuwe0714  
+##### 25530#       发表于 2026-12-29 23:01
+
+<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+
+*****
+
+####  qwased  
+##### 25531#       发表于 2026-12-29 23:04
+
+谷歌测试环境遭入侵，两款 Gemini 模型代码被窃取
+
+谷歌确认 12 月 24 日至 25 日其托管 Gemini 模型的独立云测试环境遭到网络入侵，攻击者利用与员工凭据相关的漏洞，窃取了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两款广泛提供模型的代码副本。
+
+谷歌安全团队已阻断攻击者对测试环境的访问，称没有迹象显示模型被篡改或存在内部人员参与，客户、用户及训练数据也未遭未授权访问，未发布的下一代模型未被触及。谷歌正配合执法部门调查，并称针对 AI 公司模型代码的窃取、蒸馏尝试持续增多。
+
+Google Safety &amp; Security ([https://blog.google/innovation-a ... esting-environment/](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/))
+
+谷歌说的很含糊，可能真泄露权重了<img src="static/image/smiley/face2017/091.png" referrerpolicy="no-referrer">
+
+*****
+
+####  holmesjerry  
+##### 25532#       发表于 2026-12-29 23:05
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70674291&amp;ptid=2275806" target="_blank">yuwe0714 发表于 2026-12-29 23:01</a>
+dsh最新版终于把原来那堆模式给精简了，现在默认就只有智能体模式（原ptc模式）这一个选择了，可以在设置里 ...</blockquote>
+DS这一年下来最大的特点（有人认为是问题，我喜欢用特点这个词）就是喜欢搞一些实验性很强的牛角尖优化
+
+DSH一堆乱七八糟的模式
+各种奇技淫巧的算力优化 （csa之类的）
+
+往好了说是实验性很强很创新，往坏了说是把有限的资源拿来做了奇怪的东西，并且其中一部分只有自己认可甚至自己也不认可
+
+不过也就是这样没有大厂味的风格让人喜欢吧
+
