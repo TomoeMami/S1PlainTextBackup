@@ -4129,3 +4129,14 @@ deepseek harness这几个小更新后，配套1214我感觉能力变强了。虽
 
 [论坛助手,iPhone](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2029836)
 
+
+*****
+
+####  phorcys02  
+##### 25525#       发表于 2026-12-29 22:05
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70673774&amp;ptid=2275806" target="_blank">空彦秋 发表于 2026-12-29 20:42</a>
+
+有没有老哥教下如何让GPT帮忙搞GalGame移植，不想套个模拟器的壳儿了。我让GPT搞，他让我提供一些游戏脚本 ...</blockquote>
+全部交给1214搞就行...1214干这个毫无问题。
+
