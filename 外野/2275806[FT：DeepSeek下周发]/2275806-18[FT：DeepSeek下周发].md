@@ -3816,3 +3816,34 @@ kimi 是国模读图里输入分辨率压缩最少的，ds 还是压缩太狠了
 小大=minimax</blockquote>
 嗷，谢谢。另外问下大家都用的是什么？我GPT,WORKBUDDY,COMMAND CODE,DEEPSEEK HARNESS开了四个用，感觉有点折腾不过来了。
 
+
+*****
+
+####  lambl  
+##### 25490#       发表于 2026-12-29 19:30
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70672839&amp;ptid=2275806" target="_blank">colice 发表于 2026-12-29 16:45</a>
+
+那就图一乐，以官方口径为准了
+
+—— 来自 HUAWEI HBN-AL00, Android 16, 鹅球 v4.1.2</blockquote>
+官方自己就公布过啊，之前就说单集群一天tokens的吞吐量是155万亿tokens了，当然里面96%是缓存可以复用的，你真要算实际上消耗的，也可以看另外个数据，DS在2026年11月披露过，dsh日活跃用户154万，日消耗Token约92万亿，单单这个就差不多是O+A的加起来了，还不算第三方用它API，像WB这些的，在这些官方API之外，才是openrouter，所以大肥鱼基本就是现在世界第一的模型调用了。QWEN这些小模型可以个人部署的不好统计，但是真算起来，估计也不会比大肥鱼低，所以不管你怎么算，闭源都没可能跟开源比市占率。
+
+*****
+
+####  lilisipis  
+##### 25491#       发表于 2026-12-29 19:36
+
+ 本帖最后由 lilisipis 于 2026-12-29 19:38 编辑 
+
+GitHub又有神秘数学成果放出了，直击数学界大一框架-郎兰兹纲领了，真的震惊瘫坐了。不知道是aog哪家的成果
+
+bili_poster-1798544274420.png
+(261.8 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-29 19:38 上传
+
+<img src="https://img.stage1st.com/forum/202612/29/193811k488rku98jjc7t8r.png" referrerpolicy="no-referrer">
+
