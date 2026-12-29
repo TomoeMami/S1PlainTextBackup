@@ -10,8 +10,6 @@ Cookie 后重新加载，而 requests / aiohttp 不会执行 JS，因此需要�
 import re
 from typing import Optional
 
-from yarl import URL
-
 S1_BASE = "https://stage1st.com/"
 S1_DOMAIN = ".stage1st.com"
 
@@ -57,7 +55,21 @@ def _sync_set_cookie(session, token: str) -> None:
 
 
 async def _async_set_cookie(session, token: str) -> None:
+    # 延迟导入：同步路径（requests）不应强制依赖 aiohttp 的 yarl
+    from yarl import URL
     session.cookie_jar.update_cookies({"acw_sc__v2": token}, URL(S1_BASE))
+
+
+def _sync_request(session, method: str, url: str, headers=None, *, timeout=None, **kwargs):
+    """使用 requests.Session 发起请求，遇到挑战页时自动解算 Cookie 并重试。"""
+    response = None
+    for _ in range(kwargs.pop("max_attempts", 3)):
+        response = session.request(method, url, headers=headers, timeout=timeout, **kwargs)
+        arg1 = extract_arg1(response.text)
+        if arg1 is None:
+            return response
+        _sync_set_cookie(session, solve_arg1(arg1))
+    raise S1ChallengeError(f"请求 {url} 时多次重试仍停在 JS 挑战页")
 
 
 def sync_get(session, url: str, headers=None, *, timeout=None, max_attempts: int = 3):
@@ -65,14 +77,15 @@ def sync_get(session, url: str, headers=None, *, timeout=None, max_attempts: int
 
     返回值与 ``session.get`` 的响应对象一致。
     """
-    response = None
-    for _ in range(max_attempts):
-        response = session.get(url, headers=headers, timeout=timeout)
-        arg1 = extract_arg1(response.text)
-        if arg1 is None:
-            return response
-        _sync_set_cookie(session, solve_arg1(arg1))
-    raise S1ChallengeError(f"请求 {url} 时多次重试仍停在 JS 挑战页")
+    return _sync_request(session, "GET", url, headers, timeout=timeout, max_attempts=max_attempts)
+
+
+def sync_post(session, url: str, *, data=None, headers=None, timeout=None, max_attempts: int = 3):
+    """使用 requests.Session 发起 POST，遇到挑战页时自动解算 Cookie 并重试。
+
+    返回值与 ``session.post`` 的响应对象一致。
+    """
+    return _sync_request(session, "POST", url, headers, timeout=timeout, data=data, max_attempts=max_attempts)
 
 
 async def async_get(session, url: str, headers=None, *, lock=None, max_attempts: int = 3) -> str:

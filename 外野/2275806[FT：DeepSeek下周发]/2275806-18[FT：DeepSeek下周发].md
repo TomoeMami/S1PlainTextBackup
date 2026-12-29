@@ -3348,3 +3348,82 @@ ai可以左脚踩右脚一飞冲天，国模差距不扩大到无法追赶都算
 
 <img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">不是有AI赢学楼吗，开源AI占有率低是是哪个异闻带来的
 
+
+*****
+
+####  1096beam  
+##### 25450#       发表于 2026-12-29 16:29
+
+我看的版本可是开源AI沦为黑客攻击的工具<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  colice  
+##### 25451#       发表于 2026-12-29 16:31
+
+不是哪个网站统计来着，看token，A➗ + OA + 谷歌才等于ds吧。
+ds弱是弱了，使用率低就过分了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+—— 来自 HUAWEI HBN-AL00, Android 16, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  cube  
+##### 25452#       发表于 2026-12-29 16:33
+
+DS短暂的崩溃导致其他大模型负担陡然加重，哪来的开源AI占有率低。
+
+*****
+
+####  当光停止  
+##### 25453#       发表于 2026-12-29 16:34
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70672749&amp;ptid=2275806" target="_blank">colice 发表于 2026-12-29 16:31</a>
+
+不是哪个网站统计来着，看token，A➗ + OA + 谷歌才等于ds吧。
+
+ds弱是弱了，使用率低就过分了</blockquote>
+openrouter的统计。这些信息只是反应这个世界上最大转发站的流量，o、a、g之类自家订阅或者走azure、vertex、aws这些占大头的不走这个网站。
+
+*****
+
+####  黄泉川此方  
+##### 25454#       发表于 2026-12-29 16:36
+
+<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">说明闭源token精选煤，开源词元是水洗煤
+
+*****
+
+####  warlock228  
+##### 25455#       发表于 2026-12-29 16:37
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70672749&amp;ptid=2275806" target="_blank">colice 发表于 2026-12-29 16:31</a>
+不是哪个网站统计来着，看token，A➗ + OA + 谷歌才等于ds吧。
+ds弱是弱了，使用率低就过分了</blockquote>
+OAI自己上个月gpt过生日的时候发过付费用户破亿，加上白嫖的用户据说是超10亿了
+
+*****
+
+####  moekyo  
+##### 25456#       发表于 2026-12-29 16:38
+
+你们不觉得 S1 本身也卡了吗<img src="static/image/smiley/face2017/091.png" referrerpolicy="no-referrer">
+
+*****
+
+####  当光停止  
+##### 25457#       发表于 2026-12-29 16:38
+
+<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">至于开源模型市场占用率低。
+
+那某某平台网站被ai攻击，需要用ai进行大量操作的时候，a处最好真的不会触发拒答。
+
+别ai没用几次，大棋倒下得一套一套的。
+
+*****
+
+####  土豆章鱼烧  
+##### 25458#       发表于 2026-12-29 16:38
+
+我就说api怎么老报500，原来是服务器炸了
+

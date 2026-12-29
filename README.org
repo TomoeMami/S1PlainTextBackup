@@ -2,7 +2,7 @@
 
 本仓库用来存放S1部分高楼的纯文本备份，以约1500楼为一份文件，请善用搜索功能。
 
-本仓库仅存放3日内超过1页有回复的新帖子。若3天内没有回复，该帖子的纯文本备份会被挪到2025至今历史存档中。
+本仓库仅存放3日内超过1页有回复的新帖子。若3天内没有回复，该帖子的纯文本备份会被挪到历史存档中。
 
 * 历史年份存档
 
@@ -10,8 +10,6 @@
 |[[https://github.com/TomoeMami/S1PlainTextArchive2022][2022]]|[[https://github.com/TomoeMami/S1PlainTextArchive2023][2023]]|[[https://github.com/TomoeMami/S1PlainTextArchive2024][2024]]|[[https://github.com/TomoeMami/S1PlainTextArchive2025][2025]]
 |[[https://github.com/TomoeMami/S1PlainTextArchive2026][2026年至今]] ||
 
-* 重要更新
-2026年11月29日，S1论坛正式加上需要一段时间验证一次的反爬，本REPO即日起停止更新。
 ** 目前支持的特殊效果
 
 - 粗体

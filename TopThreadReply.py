@@ -8,6 +8,8 @@ from collections import Counter
 
 import requests
 
+from s1_request import sync_get, sync_post
+
 # 配置常量
 ROOT_PATH = "./"
 FORUM_URL = "https://stage1st.com/2b/forum.php"
@@ -119,7 +121,7 @@ def build_reply_content(today: str, today_cn: str, board_names: list[str]) -> st
 
 def get_formhash(session: requests.Session) -> str:
     """从指定帖子获取 formhash。"""
-    resp = session.get(VIEW_THREAD_URL, headers=HEADERS, timeout=REQUEST_TIMEOUT)
+    resp = sync_get(session, VIEW_THREAD_URL, headers=HEADERS, timeout=REQUEST_TIMEOUT)
     content = resp.text  # 使用文本而非 bytes
     match = re.search(r'<input type="hidden" name="formhash" value="([^"]+)"', content)
     if not match:
@@ -138,7 +140,7 @@ def post_reply(session: requests.Session, formhash: str, message: str):
         "wysiwyg": 1,
         "usesig": 1,
     }
-    resp = session.post(url, data=data, headers=HEADERS, timeout=REQUEST_TIMEOUT)
+    resp = sync_post(session, url, data=data, headers=HEADERS, timeout=REQUEST_TIMEOUT)
     print(f"回帖状态码: {resp.status_code}")
     return resp
 
