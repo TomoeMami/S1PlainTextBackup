@@ -1456,3 +1456,13 @@ MuMu-20261228-000827-547.jpg
 
 明年基本没有什么雷霆大提现了吧
 
+
+*****
+
+####  khxooo  
+##### 48511#       发表于 2026-12-30 12:33
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70675665&amp;ptid=1712412" target="_blank">GALLADE 发表于 2026-12-30 11:30</a>
+明年基本没有什么雷霆大提现了吧</blockquote>
+没了，也就5月和11月有不限职介的柱子战
+

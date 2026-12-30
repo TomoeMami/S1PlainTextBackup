@@ -4766,3 +4766,31 @@ AI新人，免费用户玩哈基米hydrogen，它说话要比5.6sol（还是太�
 因为再私人定 ...</blockquote>
 当代二游买的还真就是个孝子共振<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  IIIIIlllllIIIII  
+##### 25579#       发表于 2026-12-30 12:28
+
+deepseek就像里奥
+
+“性能会随着使用者的能力而千差万别”
+
+— from motorola XT2603-1, Android 17, [S1 Next Goose](https://www.pgyer.com/GcUxKd4w) v4.1.4
+
+*****
+
+####  bartholo4  
+##### 25580#       发表于 2026-12-30 12:29
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70675426&amp;ptid=2275806" target="_blank">夜雨夜雨夜雨 发表于 2026-12-30 10:50</a>
+
+还是需要程序员的，只是不需要那么多了。不然真出了事，ai公司可不担责。
+
+——来自 S1 Orange 1.5.9beta ...</blockquote>
+参考安全法律金融
+
+实行注册制
+
+注册认证的人员 才能接触能力到过一定限度的模型
+

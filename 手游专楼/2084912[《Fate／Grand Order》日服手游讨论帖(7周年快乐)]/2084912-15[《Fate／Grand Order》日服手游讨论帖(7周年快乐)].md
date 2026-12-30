@@ -1467,3 +1467,11 @@ https://www.famitsu.com/article/202612/97545
 到年末总结环节了？今年不算送的一个也是抽了十二个new五星，但前半年一个都没有，全是6月份开始欧上来的
 <img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">一定是梅塔特隆给我儿童节礼物的时候给我好运加持了
 
+
+*****
+
+####  khxooo  
+##### 22063#       发表于 2026-12-30 12:34
+
+73池，就这样吧，国服那边太重要了。
+
