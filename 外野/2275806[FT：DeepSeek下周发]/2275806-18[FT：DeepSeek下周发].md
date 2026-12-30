@@ -5487,3 +5487,49 @@ DS长眼睛之前就喜欢摇Kimi代看 ...</blockquote>
 
 我怀疑是小学现在喜欢搞脑经急转弯题目导致的
 
+
+*****
+
+####  宅男的爱  
+##### 25642#       发表于 2026-12-30 21:48
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678261&amp;ptid=2275806" target="_blank">唠叨 发表于 2026-12-30 21:37</a>
+
+为什么不试试豆姐  你不会以为豆姐糖到这都干不了吧</blockquote>
+主要是豆包现在免费也有额度，对话里Pro即将合并到工作
+
+如果付费+工作模式，又变成国模海选池了……
+
+*****
+
+####  Asukalangley33  
+##### 25643#       发表于 2026-12-30 21:49
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678277&amp;ptid=2275806" target="_blank">The_Ether_ 发表于 2026-12-30 21:42</a>
+
+高考去年的模型都能乱刷了吧，不是搞竞赛为什么还要折腾。让我想到前段时间看到的高中生午休发帖问怎么翻 ...</blockquote>
+小B崽子前些天拿AI做题被我姐敲过
+
+重点要求其实是要有很详细的解题思路，和对应做错原因的讲解
+
+老姐好给他讲明白
+
+我姐的做题水平只能用悲剧来形容，高考分数只有我一半的含金量<img src="static/image/smiley/face2017/220.png" referrerpolicy="no-referrer">
+
+
+*****
+
+####  宅男的爱  
+##### 25644#       发表于 2026-12-30 21:53
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678301&amp;ptid=2275806" target="_blank">Asukalangley33 发表于 2026-12-30 21:49</a>
+
+小B崽子前些天拿AI做题被我姐敲过
+
+重点要求其实是要有很详细的解题思路，和对应做错原因的讲解</blockquote>
+不过可以订阅一个月豆包帮你姐验验货
+
+豆包订阅的国模池很全，Kimi我是用的API，我不知道Kimi自己的订阅里有没有别家模型
+
+前面回答如果有误导，致歉
+
