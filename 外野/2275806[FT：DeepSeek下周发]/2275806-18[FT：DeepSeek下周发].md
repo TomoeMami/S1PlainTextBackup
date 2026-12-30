@@ -5608,3 +5608,20 @@ DS长眼睛之前就喜欢摇Kimi代看 ...</blockquote>
 12月30日，据央视新闻旗下玉渊潭天，智谱等国产大模型企业正在推进国产芯片适配工作，并在实际模型开发中取 ...</blockquote>
 最令人乐观的一集，比起美国利用AI重建生产线，中国用AI加速芯片国产化才更有条件
 
+
+*****
+
+####  火箭助推电锯  
+##### 25649#       发表于 2026-12-31 00:11
+
+明天发v4.1pro的概率都比GLM5.5的概率大得多<img src="static/image/smiley/face2017/029.png" referrerpolicy="no-referrer">
+
+*****
+
+####  qwased  
+##### 25650#       发表于 2026-12-31 00:13
+
+希望国模尽快获得足够的算力吧，grok靠着老马那20w b300也追上来了，grok4.8的灰测看着挺吓人的<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+LLM这玩意只要有算力有数据真没什么护城河吧
+

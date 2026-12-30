@@ -1727,3 +1727,31 @@ gpu是Adreno722
 
 天使帝国2有点可惜只是角色和字高清化了，实属精品作者了，恭喜他圆梦
 
+
+*****
+
+####  月神侠  
+##### 73#         楼主| 发表于 2026-12-31 00:13
+
+苍龙逐日原作者小小猪归来
+
+<img src="https://img.stage1st.com/forum/202612/31/001158ip0p5k8pe087pg08.jpg" referrerpolicy="no-referrer">" src="static/image/common/none.gif" width="800" zoomfile="https://img.stage1st.com/forum/202612/31/001158ip0p5k8pe087pg08.jpg">
+
+<strong>微信图片_20261231000942_291_206.jpg</strong> (348.33 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 00:11 上传
+
+<img src="https://img.stage1st.com/forum/202612/31/001159kqc6jqpspujmlo6f.jpg" referrerpolicy="no-referrer">
+
+<strong>微信图片_20261231000943_292_206.jpg</strong> (519.87 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 00:11 上传
+
+<img src="static/image/smiley/face2017/139.png" referrerpolicy="no-referrer">泪目了，苍龙逐日原作者小小猪归来，今夜我们都是小猪
+
+这就是AI的意义，让我们实现小时候的梦想<img src="static/image/smiley/face2017/138.png" referrerpolicy="no-referrer"> 
+
