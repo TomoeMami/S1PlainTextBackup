@@ -5789,3 +5789,13 @@ anthropic这波不黑的白的一起上？连本国的蒸馏都打击不了，�
 
 —— 来自 HONOR BRT-AN00, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
 
+
+*****
+
+####  andychen  
+##### 25665#       发表于 2026-12-31 02:59
+
+蒸馏这事本来就是大家都在搞，顺便说一句别以为OAG三家只是互蒸，之前同样有他们蒸开源模型的证据。所以在公开场合只有A这种打心里觉得自己干啥都是正义的公司在那大声聒噪什么蒸馏攻击，O和G对待蒸馏都是时不时出来说两句。平时不会天天挂嘴边的
+
+话说Microsoft AI的负责人今天又出来发表了一波灭中言论，有兴趣的可以去看看<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
