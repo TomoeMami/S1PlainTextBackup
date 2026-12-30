@@ -1143,3 +1143,39 @@ se的游戏分两派，重视的游戏都是教你玩的，不如ff7重置版，
 另外，通关之后作者自己加的打东吴的剧情相当没意思，且没有难度，我还以为会整出更狠的花活呢。 ...</blockquote>
 作者这部分还没调整，连城战buff都还没加呢。后续不知道会不会再弄
 
+
+*****
+
+####  月神侠  
+##### 67#         楼主| 发表于 2026-12-30 17:33
+
+1.1.0版本更新了，试试看呗<img src="static/image/smiley/face2017/072.png">
+
+战斗界面buff和debuff提示
+
+阵法详细效果展示，计策效果和算法解释，计策命中率、成功率显示
+
+行军界面恢复计策可连续施展，不会自动返回
+
+通关后伐吴线可开船大地图随意移动，游遍吞食天地，原存档兼容
+
+黑衣关羽
+
+BUG修复
+
+<img src="https://img.stage1st.com/forum/202612/30/173320emkez5pime5uu53w.png" referrerpolicy="no-referrer">
+
+<strong>591e124bc67d86a3ac801c4f4c6e9b4647273433.png</strong> (379.18 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-30 17:33 上传
+
+<img src="https://img.stage1st.com/forum/202612/30/173320bekmkae440o37kcm.png" referrerpolicy="no-referrer">
+
+<strong>d6153ae8702838cd9d2886e7677ecf5847273433.png</strong> (46.63 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-30 17:33 上传
+
