@@ -4528,3 +4528,70 @@ Muse这玩意面向C端是挺好用的。
 
 <img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">现在信息还没完全流通，等流通够了真的做程序的人真要来一曲刘欢的重头再来了
 
+
+*****
+
+####  夜雨夜雨夜雨  
+##### 25559#       发表于 2026-12-30 10:50
+
+还是需要程序员的，只是不需要那么多了。不然真出了事，ai公司可不担责。<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">
+
+——来自 [S1 Orange](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2244111) 1.5.9beta
+
+*****
+
+####  D.C.alFine  
+##### 25560#       发表于 2026-12-30 10:51
+
+<img src="https://img.stage1st.com/forum/202612/30/105154jx0h7bi0uixnnzbn.png" referrerpolicy="no-referrer">
+
+<strong>screenshot_20261230_104845_com.zhihu.hmos.png</strong> (377.36 KB, 下载次数: 0)
+
+下载附件
+
+由手机上传
+2026-12-30 10:51 上传
+
+
+*****
+
+####  死神只爱吃苹果  
+##### 25561#       发表于 2026-12-30 10:55
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70674862&amp;ptid=2275806" target="_blank">泰坦失足 发表于 2026-12-30 08:53</a>
+
+Muse这玩意面向C端是挺好用的。
+
+我想记录每天吃了多少东西和对应的营养。AI助手很轻松的就随手拍下食物能量 ...</blockquote>
+这个确实，我也发现了，tailscale + ai自己定制东西 可以消灭任何 那种私人定制的第三方app
+
+因为再私人定制，也比不上你自己对自己需求的了解
+
+我最近就在想 手机上做一个web接口 tailscale连自己电脑，上面放一个什么可触碰的女仆，
+
+各种定制角色，定制xp，擦边互动啥的，那手游公司不要活了，直接把他们饭碗砸烂
+
+不知道有多少人能有这个意识，还是说手游玩家还是甘愿花钱赌博+买共识讨论圈子
+
+*****
+
+####  xell2alex  
+##### 25562#       发表于 2026-12-30 10:55
+
+请教一下，反重力是不是没有原生的computer use能力？如果想实现这点有没有路径？能力过得去就行，不和codex比
+
+*****
+
+####  shinjiikari  
+##### 25563#       发表于 2026-12-30 10:55
+
+禀报大佬们，AI新人的我也算是浅浅地玩上AI了
+
+workbuddy国际版，找了个破甲让kimi-k3.1pro写小黄文，一个多小时就把300积分登得只有10积分了，不过爽！<img src="static/image/smiley/face2017/072.png" referrerpolicy="no-referrer">
+
+antigravity 找了个破甲让hydrogen写小黄文，一个多小时就把周额度用到50%了，不过爽！<img src="static/image/smiley/face2017/072.png" referrerpolicy="no-referrer">
+
+codex 找不到破甲，没法让5.6sol写小黄文，不爽！<img src="static/image/smiley/face2017/130.png" referrerpolicy="no-referrer">
+
+目测男主设定是正太还是不行，所有AI都拒绝写作 <img src="static/image/smiley/face2017/130.png" referrerpolicy="no-referrer">
+
