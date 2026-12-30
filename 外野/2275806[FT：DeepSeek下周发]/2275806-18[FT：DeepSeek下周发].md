@@ -4671,3 +4671,15 @@ codex 找不到破甲，没法让5.6sol写小黄文，不爽！<img src="static/
 
 <img src="static/image/smiley/face2017/091.png" referrerpolicy="no-referrer"> deepseek给视觉的token还是有点少
 
+
+*****
+
+####  a3322505a  
+##### 25570#       发表于 2026-12-30 11:19
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70675459&amp;ptid=2275806" target="_blank">xell2alex 发表于 2026-12-30 10:55</a>
+请教一下，反重力是不是没有原生的computer use能力？如果想实现这点有没有路径？能力过得去就行，不和code ...</blockquote>
+叫哈基米写轮眼大肥鱼DSH的CU啊，我用着还行。
+
+—— 来自 OnePlus PKR110, Android 16, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
