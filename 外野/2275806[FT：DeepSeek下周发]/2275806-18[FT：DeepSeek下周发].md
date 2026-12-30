@@ -5229,3 +5229,65 @@ x上能拿到个屁ds的消息
 
 <img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  D.C.alFine  
+##### 25621#       发表于 2026-12-30 19:28
+
+不过加甲倒是能和4.1p放不出来对上
+
+
+*****
+
+####  煙雲靉靆  
+##### 25622#       发表于 2026-12-30 19:31
+
+ 本帖最后由 煙雲靉靆 于 2026-12-30 19:33 编辑 
+<blockquote>yuwe0714 发表于 2026-12-30 19:22
+昨天ds调整安全审查默认开启，感觉甲真的厚了，让它读取一下一个已经被破解的游戏的报错报告，已经搞清楚原 ...</blockquote>
+
+谣言，本来就有审查，只不过改了下文档描述罢了。
+
+这是我之前chat_demo刚出的时候研究chat_demo审核管控字段截的API文档图，可以看到没加safety_check默认就是safety_check为low，和现在是一样的。
+
+<img src="https://img.stage1st.com/forum/202612/30/192647lk89fkfpp2b2bqwo.png" referrerpolicy="no-referrer">
+
+<strong>Screenshot_2026_1117_071550.png</strong> (362.97 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-30 19:26 上传
+
+真正值得注意的是官方API对DSH的特殊处理。DSH每个请求会带三个东西：专有user-agent、 x-deepseek-harness-user-id、x-deepseek-harness-session-id，用来标识该请求来自DSH的会话。
+
+API只要识别到会话来自DSH，就会额外加一层风控。之前iwara关键字会卡审核就是这么来的。
+
+*****
+
+####  startraveller  
+##### 25623#       发表于 2026-12-30 19:33
+
+好像X上一堆人发GLM5.5明天压轴登场诶
+
+*****
+
+####  yuwe0714  
+##### 25624#       发表于 2026-12-30 19:33
+
+<blockquote>煙雲靉靆 发表于 2026-12-30 19:31
+谣言，本来就有审查，只不过改了下文档描述罢了。
+
+这是我之前chat_demo刚出的时候研究chat_demo审核管控 ...</blockquote>
+原来如此，那我编辑了，免得产生误导传播
+
+
+*****
+
+####  lactone  
+##### 25625#       发表于 2026-12-30 19:34
+
+唐杰叔叔能不能把下半年最令人失望国模的称号扔给qwen<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+—— 来自 vivo V2505A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
+
