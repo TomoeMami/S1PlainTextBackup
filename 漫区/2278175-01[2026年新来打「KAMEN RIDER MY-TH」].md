@@ -832,3 +832,13 @@ https://b23.tv/FAR21Lj
 
 4.合成的不可思议战力提升，狗确实打不过
 
+
+*****
+
+####  JOHNCHCHAN  
+##### 404#       发表于 2026-12-30 12:59
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70665427&amp;ptid=2278175" target="_blank">himfsz 发表于 2026-12-27 17:50</a>
+狗也弱过头了吧，已经啥都打不过了，老虎不知道在干啥，最能打的就在旁边看主角和队友挨揍吗？ ...</blockquote>
+前段时才看了狗哥参演的火遮眼，一个动作演员整天在子供特摄里演趴地惨叫也是难崩
+
