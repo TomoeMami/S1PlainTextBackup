@@ -5585,3 +5585,26 @@ DS长眼睛之前就喜欢摇Kimi代看 ...</blockquote>
 
 天塌了， TIBO 不重置了，今天刚把周额度烧完，未来一周没事做了<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  profklugstein  
+##### 25647#       发表于 2026-12-30 23:59
+
+12月30日，据央视新闻旗下玉渊潭天，智谱等国产大模型企业正在推进国产芯片适配工作，并在实际模型开发中取得成效。
+
+近期，就会有好消息发布。（原句）
+
+—— 来自 Xiaomi 24117RK2CC, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
+
+
+*****
+
+####  飞剪号  
+##### 25648#       发表于 2026-12-31 00:01
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678603&amp;ptid=2275806" target="_blank">profklugstein 发表于 2026-12-30 23:59</a>
+
+12月30日，据央视新闻旗下玉渊潭天，智谱等国产大模型企业正在推进国产芯片适配工作，并在实际模型开发中取 ...</blockquote>
+最令人乐观的一集，比起美国利用AI重建生产线，中国用AI加速芯片国产化才更有条件
+
