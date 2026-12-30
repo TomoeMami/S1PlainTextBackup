@@ -1343,3 +1343,13 @@ VI]1$8YJGYUJ6JGI~0H0U9F_tmb.jpg
 
 —— 来自 [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.1-alpha
 
+
+*****
+
+####  Abomination  
+##### 5136#       发表于 2026-12-30 21:29
+
+等到了电光船，但想不到既不是hp也不是en而是mp船，而且还附加了作品船。
+
+原本一开始畅想一队电光(海牛)一队突破(神高达)，结果海牛已经差不多退环境了<img src="static/image/smiley/face2017/180.png" referrerpolicy="no-referrer">算了先抽再说，现在还差11k钻才够300抽还行。
+
