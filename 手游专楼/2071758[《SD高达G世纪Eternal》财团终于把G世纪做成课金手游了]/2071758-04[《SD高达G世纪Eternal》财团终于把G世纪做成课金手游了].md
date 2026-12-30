@@ -1216,3 +1216,50 @@ ex打完万年板凳机也能上场还是挺爽的，特别平时没突破的红
 
 一波上面不带MAP其实也无所谓，专心打杂兵就完事了，后面拖个炮灰盾去吸大炮；二波下面拉满四个双BUFF双援攻输出去打露娜直接秒了就进下一波了；三波把剩下的MAP调前面配合其他输出一回合把有援攻的杂兵打了就完事了，没太冒进BOSS会分开随便打。
 
+
+*****
+
+####  洛克萨斯  
+##### 5127#       发表于 2026-12-30 16:57
+
+<img src="https://img.stage1st.com/forum/202612/30/165653glf4ekk3kgqppfys.png" referrerpolicy="no-referrer">
+
+<strong>image.png</strong> (189.26 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-30 16:56 上传
+
+<img src="https://img.stage1st.com/forum/202612/30/165700xooko2om020ulcoo.png" referrerpolicy="no-referrer">
+
+<strong>image.png</strong> (136.22 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-30 16:57 上传
+
+<img src="https://img.stage1st.com/forum/202612/30/165712uu91wjtu8wvfiu8v.png" referrerpolicy="no-referrer">
+
+<strong>image.png</strong> (154.87 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-30 16:57 上传
+
+*****
+
+####  ティグル  
+##### 5128#       发表于 2026-12-30 16:59
+
+这下知道哪个角色是内部爱了
+
+
+*****
+
+####  blue321  
+##### 5129#       发表于 2026-12-30 17:01
+
+我靠，这限定黄机越来越离谱了<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">
+
+----发送自 [HONOR AGT-AN00,Android 15](http://stage1.5j4m.com/?1.52)
+
