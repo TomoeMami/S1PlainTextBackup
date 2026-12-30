@@ -5159,3 +5159,39 @@ mmd 各种游戏已经有的动作模组移植之类的。
  ...</blockquote>
 我恨不得给你点个赞 <img src="static/image/smiley/face2017/002.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  夜雨夜雨夜雨  
+##### 25614#       发表于 2026-12-30 18:16
+
+另一个思路是生成之后过几天再看。
+印象没那么深了，看着就有感觉了。
+
+——来自 [S1 Orange](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2244111) 1.5.9beta
+
+*****
+
+####  D.C.alFine  
+##### 25615#       发表于 2026-12-30 18:17
+
+<img src="https://img.stage1st.com/forum/202612/30/181745w8bwjvsbulc8qmw2.png" referrerpolicy="no-referrer">
+
+<strong>screenshot_20261230_181251_com.huawei.hmos.browser.png</strong> (114.84 KB, 下载次数: 0)
+
+下载附件
+
+由手机上传
+2026-12-30 18:17 上传
+
+绷
+
+*****
+
+####  andychen  
+##### 25616#       发表于 2026-12-30 18:17
+
+既然看不起aa榜，为什么还要天天往这边搬aa榜多少分
+
+野榜直接无视不好吗
+
