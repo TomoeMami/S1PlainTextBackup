@@ -5799,3 +5799,15 @@ anthropic这波不黑的白的一起上？连本国的蒸馏都打击不了，�
 
 话说Microsoft AI的负责人今天又出来发表了一波灭中言论，有兴趣的可以去看看<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  御姐贾  
+##### 25666#       发表于 2026-12-31 03:29
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678738&amp;ptid=2275806" target="_blank">zerona 发表于 2026-12-31 01:10</a>
+人画的你看b站视频就知道为什么慢了，而且我知道的不少画漫画的日本漫画家都一身职业病。我是希望他们能 ...</blockquote>
+现在就是用我这个碳基小模型，蒸馏过去30年的阅本经验，用ai实现我的脑洞的好时代<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+—— 来自 Xiaomi M2011K2C, Android 14, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
