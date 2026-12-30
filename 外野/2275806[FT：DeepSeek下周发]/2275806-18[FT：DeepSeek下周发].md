@@ -5446,3 +5446,44 @@ DS长眼睛之前就喜欢摇Kimi代看 ...</blockquote>
 火鸡科学家入魔之作</blockquote>
 这是索隐派(
 
+
+*****
+
+####  唠叨  
+##### 25639#       发表于 2026-12-30 21:37
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678150&amp;ptid=2275806" target="_blank">Asukalangley33 发表于 2026-12-30 21:06</a>
+
+问下KIMI 3.2FLASH这种情况会好一些么？
+
+老姐要给外甥辅导作业，把卷子用IPAD拍一张照片扔进去</blockquote>
+为什么不试试豆姐  你不会以为豆姐糖到这都干不了吧
+
+
+*****
+
+####  The_Ether_  
+##### 25640#       发表于 2026-12-30 21:42
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678150&amp;ptid=2275806" target="_blank">Asukalangley33 发表于 2026-12-30 21:06</a>
+
+问下KIMI 3.2FLASH这种情况会好一些么？
+
+老姐要给外甥辅导作业，把卷子用IPAD拍一张照片扔进去</blockquote>
+高考去年的模型都能乱刷了吧，不是搞竞赛为什么还要折腾。让我想到前段时间看到的高中生午休发帖问怎么翻墙买chatgpt来辅导自己学习了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+
+*****
+
+####  Asukalangley33  
+##### 25641#       发表于 2026-12-30 21:44
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678261&amp;ptid=2275806" target="_blank">唠叨 发表于 2026-12-30 21:37</a>
+
+为什么不试试豆姐  你不会以为豆姐糖到这都干不了吧</blockquote>
+唐包真不行
+
+她之前就是用唐包，总是莫名其妙错一些题目，给搞烦了才上DS的
+
+我怀疑是小学现在喜欢搞脑经急转弯题目导致的
+

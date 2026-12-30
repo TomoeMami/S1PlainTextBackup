@@ -1353,3 +1353,13 @@ VI]1$8YJGYUJ6JGI~0H0U9F_tmb.jpg
 
 原本一开始畅想一队电光(海牛)一队突破(神高达)，结果海牛已经差不多退环境了<img src="static/image/smiley/face2017/180.png" referrerpolicy="no-referrer">算了先抽再说，现在还差11k钻才够300抽还行。
 
+
+*****
+
+####  马桶3  
+##### 5137#       发表于 2026-12-30 21:43
+
+hell第一关就把我卡住了，想用w系列劲敌来打，结论是打不了，W系ssr只有一个双盾，要保两路杂兵必须上路支援+刀机硬堕正义，但是输出不够堕不掉，下路更是敌方双盾死保自由，我方傻逼AI永远点自由触发援防，成功治好了我的低血压<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">
+
+—— 来自 [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.1-alpha
+
