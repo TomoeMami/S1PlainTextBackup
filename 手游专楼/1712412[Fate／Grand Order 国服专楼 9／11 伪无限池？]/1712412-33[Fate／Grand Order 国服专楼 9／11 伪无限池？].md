@@ -1622,3 +1622,29 @@ MuMu-20261228-000827-547.jpg
 
 你们好歹还猛出四星，我600石冠呆外就出了俩金方块
 
+
+*****
+
+####  khxooo  
+##### 48521#       发表于 2026-12-30 16:40
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70677121&amp;ptid=1712412" target="_blank">orangee 发表于 2026-12-30 16:17</a>
+最终千石加一堆护符抽干，三宝收工了，好在后面池子直到泳装都没想抽的了
+
+—— 来自 OnePlus PGP110, An ...</blockquote>
+我现在等蛇女房和横飞姬，看横飞姬抽的如何再决定是不是抽羊弓，横飞姬那烧鸡我馋得很，可惜日服命定那次没中<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">
+
+
+*****
+
+####  hyhaha  
+##### 48522#       发表于 2026-12-30 16:42
+
+我有个专门抽呆毛的小号，这次抽前120抽就把5星礼装满破了，琢磨着不对要吃井了赶紧跑
+
+过了1个半小时再上线继续抽，果然吃井
+
+我现在觉得井这个机制就是该来就会来，逃不掉
+
+要不下次试试间隔到第二天
+
