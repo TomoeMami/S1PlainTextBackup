@@ -4754,3 +4754,15 @@ codex 找不到破甲，没法让5.6sol写小黄文，不爽！<img src="static/
 
 AI新人，免费用户玩哈基米hydrogen，它说话要比5.6sol（还是太正式了）强好多，能充分理解我意图，甚至我没想到的它也帮补充了。我想hydrogen都这么强了，neon 这类还不得上天，准备搞个订阅 
 
+
+*****
+
+####  哈尔路尼亚  
+##### 25578#       发表于 2026-12-30 12:27
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70675454&amp;ptid=2275806" target="_blank">死神只爱吃苹果 发表于 2026-12-30 10:55</a>
+这个确实，我也发现了，tailscale + ai自己定制东西 可以消灭任何 那种私人定制的第三方app
+
+因为再私人定 ...</blockquote>
+当代二游买的还真就是个孝子共振<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
