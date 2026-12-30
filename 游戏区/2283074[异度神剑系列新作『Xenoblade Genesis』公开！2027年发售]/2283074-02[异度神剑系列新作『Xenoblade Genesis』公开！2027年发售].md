@@ -414,3 +414,14 @@ image_edit_29404e43a2fc78d869d515c05048fd30_0.png
 
 2026-12-30 06:37 上传
 
+
+*****
+
+####  whzfjd  
+##### 2132#       发表于 2026-12-30 11:58
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70670095&amp;ptid=2283074" target="_blank">浅井惠 发表于 2026-12-28 21:41</a>
+
+希望这次的xb是我期待已久的xb2plus</blockquote>
+我感觉倒是老粉梦中翘首的 xb1-2 而不是 xb2-2（
+

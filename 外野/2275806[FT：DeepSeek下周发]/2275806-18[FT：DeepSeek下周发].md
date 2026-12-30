@@ -4727,3 +4727,20 @@ codex 找不到破甲，没法让5.6sol写小黄文，不爽！<img src="static/
 让 6.3 astra 优化一个 ue5 切片死活上不去 1080p 60fps，我说你有 nanite 开 nanite，没 nanite 做 LOD 砍 ...</blockquote>
 这种时候就是需要外力介入了，如果是清晰的实现路径始终达不到，就得加入外部审计来看看问题是不是出在碳基模型这边<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  hugosol  
+##### 25575#       发表于 2026-12-30 12:06
+
+是这样的，tailscale已经解决手机连接服务端agent的问题了，想要什么手机应用直接pi-roam vibe一个出来（或者装别人做好的插件），感觉未来就是这样了<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+*****
+
+####  蒜灵  
+##### 25576#       发表于 2026-12-30 12:07
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70670561&amp;ptid=2275806" target="_blank">mitzvah 发表于 2026-12-29 02:36</a>
+聪明点的做法是闷声发大财继续从那些企业中偷资料，尤其是老钟，自有一群**爸自己的商业秘密白白送给他， ...</blockquote>
+懂了，达里奥曲线救国<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+

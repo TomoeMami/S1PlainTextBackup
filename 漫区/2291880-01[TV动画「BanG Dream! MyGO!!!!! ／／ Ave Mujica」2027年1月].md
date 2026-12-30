@@ -1540,3 +1540,13 @@ BD Remux 为 1080p/23.976fps，视频码率约29.5Mbps（约B站的18倍）；�
 距离TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」播出还有9天！</blockquote>
        [https://www.bilibili.com/video/BV1Be2Nz7Eoa](https://www.bilibili.com/video/BV1Be2Nz7Eoa)
 
+
+*****
+
+####  奇迹的魔女  
+##### 67#       发表于 2026-12-30 12:06
+
+能打二创的脸就行，假药好死
+
+想起之前游戏有人抗议怎么大古队员对爱音态度还是那么差的讨伐
+
