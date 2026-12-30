@@ -4744,3 +4744,13 @@ codex 找不到破甲，没法让5.6sol写小黄文，不爽！<img src="static/
 聪明点的做法是闷声发大财继续从那些企业中偷资料，尤其是老钟，自有一群**爸自己的商业秘密白白送给他， ...</blockquote>
 懂了，达里奥曲线救国<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  shinjiikari  
+##### 25577#       发表于 2026-12-30 12:08
+
+我X 竟然被和谐了，看来要小心了 和谐发言 <img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
+
+AI新人，免费用户玩哈基米hydrogen，它说话要比5.6sol（还是太正式了）强好多，能充分理解我意图，甚至我没想到的它也帮补充了。我想hydrogen都这么强了，neon 这类还不得上天，准备搞个订阅 
+
