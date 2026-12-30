@@ -5738,3 +5738,33 @@ grok能追上来怎么说都是好事
 
 2026-12-31 01:16 上传
 
+
+*****
+
+####  2017.05.04  
+##### 25661#       发表于 2026-12-31 01:48
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678730&amp;ptid=2275806" target="_blank">D.C.alFine 发表于 2026-12-31 01:05</a>
+
+绷，感觉说不定可以从牢马那买数据(</blockquote>
+
+<img src="https://img.stage1st.com/forum/202612/31/014801mznnako8wcds4ach.png" referrerpolicy="no-referrer">
+
+<strong>s1p-paste-1798652884409.png</strong> (79.91 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 01:48 上传
+
+<img src="static/image/smiley/face2017/066.png" referrerpolicy="no-referrer">
+
+*****
+
+####  Yeelolo  
+##### 25662#       发表于 2026-12-31 01:48
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678738&amp;ptid=2275806" target="_blank">zerona 发表于 2026-12-31 01:10</a>
+
+人画的你看b站视频就知道为什么慢了，而且我知道的不少画漫画的日本漫画家都一身职业病。我是希望他们能 ...</blockquote>
+对于一些创作者来说 创作过程可能比成品更有意思 不过赚钱的话另说<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
