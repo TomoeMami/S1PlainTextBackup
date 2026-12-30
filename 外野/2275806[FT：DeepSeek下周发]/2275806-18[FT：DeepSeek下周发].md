@@ -4683,3 +4683,26 @@ codex 找不到破甲，没法让5.6sol写小黄文，不爽！<img src="static/
 
 —— 来自 OnePlus PKR110, Android 16, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
 
+
+*****
+
+####  来都来了  
+##### 25571#       发表于 2026-12-30 11:27
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70675454&amp;ptid=2275806" target="_blank">死神只爱吃苹果 发表于 2026-12-30 10:55</a>
+这个确实，我也发现了，tailscale + ai自己定制东西 可以消灭任何 那种私人定制的第三方app
+
+因为再私人定 ...</blockquote>
+你这个需求很好搞的，用AI分分钟搓出来。实际上我已经用TailScale这么搞了
+
+
+*****
+
+####  profklugstein  
+##### 25572#       发表于 2026-12-30 11:33
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70675438&amp;ptid=2275806" target="_blank">D.C.alFine 发表于 2026-12-30 10:51</a></blockquote>
+按这个理论，不是可以杀光所有资本家包括她老板<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+—— 来自 Xiaomi 24117RK2CC, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
+
