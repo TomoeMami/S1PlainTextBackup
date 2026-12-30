@@ -5388,3 +5388,61 @@ DS长眼睛之前就喜欢摇Kimi代看 ...</blockquote>
 
 —— 来自 Xiaomi 25019PNF3C, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
 
+
+*****
+
+####  D.C.alFine  
+##### 25633#       发表于 2026-12-30 21:23
+
+<img src="https://img.stage1st.com/forum/202612/30/212305f9upj5swpp5u5jsx.png" referrerpolicy="no-referrer">
+
+<strong>IMG_20261230_212237.png</strong> (50.08 KB, 下载次数: 0)
+
+下载附件
+
+由手机上传
+2026-12-30 21:23 上传
+
+*****
+
+####  ycjiang1337  
+##### 25634#       发表于 2026-12-30 21:24
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678216&amp;ptid=2275806" target="_blank">D.C.alFine 发表于 2026-12-30 21:23</a></blockquote>
+草，不愧是全公司嘉豪串子
+
+*****
+
+####  飞剪号  
+##### 25635#       发表于 2026-12-30 21:25
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678216&amp;ptid=2275806" target="_blank">D.C.alFine 发表于 2026-12-30 21:23</a></blockquote>
+火鸡科学家入魔之作
+
+*****
+
+####  Yeelolo  
+##### 25636#       发表于 2026-12-30 21:25
+
+这是完全魔了
+
+
+*****
+
+####  果壳中的松鼠  
+##### 25637#       发表于 2026-12-30 21:26
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678216&amp;ptid=2275806" target="_blank">D.C.alFine 发表于 2026-12-30 21:23</a></blockquote>
+过一生 难道不是过了一月再出生，也就是二月发吗<img src="static/image/smiley/face2017/065.png" referrerpolicy="no-referrer">
+
+—— 来自 [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.1-alpha
+
+*****
+
+####  D.C.alFine  
+##### 25638#       发表于 2026-12-30 21:27
+
+<blockquote>飞剪号 发表于 2026-12-30 21:25
+火鸡科学家入魔之作</blockquote>
+这是索隐派(
+
