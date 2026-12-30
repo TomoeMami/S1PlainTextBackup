@@ -5641,3 +5641,15 @@ grok能追上来怎么说都是好事
 
 20w B300 国模还是有摸到的希望的，但是 grok 系的信用分在我这真的不高
 
+
+*****
+
+####  lactone  
+##### 25653#       发表于 2026-12-31 00:40
+
+现在推上马老板在怒斥anthropic呢
+
+好像anthropic抓包grok搞蒸馏
+
+—— 来自 HONOR BRT-AN00, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
+
