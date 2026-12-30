@@ -1568,3 +1568,17 @@ MuMu-20261228-000827-547.jpg
 
 —— 来自 OnePlus PGP110, Android 15, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
 
+
+*****
+
+####  khxooo  
+##### 48516#       发表于 2026-12-30 15:35
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70676872&amp;ptid=1712412" target="_blank">orangee 发表于 2026-12-30 15:27</a>
+这池子四星是调了吗，怎么感觉出得乱七八糟四星一大堆
+
+—— 来自 OnePlus PGP110, Android 15, 鹅球 v4.1. ...</blockquote>
+没有，本来就没有UP四星，加上这次投入的石头都是几百起步，当然出各种四星。
+
+不过我个人体感4星剑阶真是有隐形UP，小号抽的时候各种金剑搞你心态<img src="static/image/smiley/face2017/086.png" referrerpolicy="no-referrer">
+
