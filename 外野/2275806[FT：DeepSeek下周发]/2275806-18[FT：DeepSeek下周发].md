@@ -5213,3 +5213,11 @@ x上能拿到个屁ds的消息
 
 —— 来自 HONOR WKL-AN20, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
 
+
+*****
+
+####  zypyong  
+##### 25619#       发表于 2026-12-30 18:29
+
+什么时候能看到 carbon 被放出来
+
