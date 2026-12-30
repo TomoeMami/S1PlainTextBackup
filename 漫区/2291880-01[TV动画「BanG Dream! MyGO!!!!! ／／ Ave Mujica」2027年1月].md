@@ -1507,3 +1507,36 @@ BD Remux 为 1080p/23.976fps，视频码率约29.5Mbps（约B站的18倍）；�
 
 2026-12-30 03:43 上传
 
+
+*****
+
+####  堀内爱里衣  
+##### 66#       发表于 2026-12-30 11:42
+
+       
+
+<img src="https://img.stage1st.com/forum/202612/30/114144yz5vjc8qfwgj2f2f.jpg" referrerpolicy="no-referrer">
+
+<strong>2026-12-30_11-39-33.jpg</strong> (230.81 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-30 11:41 上传
+
+       [https://x.com/bang_dream_info/status/2138108060636008953](https://x.com/bang_dream_info/status/2138108060636008953)
+
+       [https://www.youtube.com/watch?v=y7TkV6c5dQY](https://www.youtube.com/watch?v=y7TkV6c5dQY)
+
+       <[strong>TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」播出倒计时（椎名立希篇）</strong>](https://www.bilibili.com/video/BV1Be2Nz7Eoa) <blockquote>
+
+<img src="https://img.stage1st.com/forum/202612/30/114145ep6js7tttvdvd7ls.jpg" referrerpolicy="no-referrer">
+
+<strong>df6f761639d1b00f08dcc0cbebf7332843246590.jpg</strong> (234.78 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-30 11:41 上传
+
+距离TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」播出还有9天！</blockquote>
+       [https://www.bilibili.com/video/BV1Be2Nz7Eoa](https://www.bilibili.com/video/BV1Be2Nz7Eoa)
+

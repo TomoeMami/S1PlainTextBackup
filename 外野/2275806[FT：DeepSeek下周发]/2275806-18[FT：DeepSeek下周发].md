@@ -4706,3 +4706,13 @@ codex 找不到破甲，没法让5.6sol写小黄文，不爽！<img src="static/
 
 —— 来自 Xiaomi 24117RK2CC, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
 
+
+*****
+
+####  whzfjd  
+##### 25573#       发表于 2026-12-30 11:40
+
+让 6.3 astra 优化一个 ue5 切片死活上不去 1080p 60fps，我说你有 nanite 开 nanite，没 nanite 做 LOD 砍资源，死活原地打转。
+
+让饱受嫌弃的反重力看了眼，似乎成功砍出了 1080p 80fps，并轻轻指出了核心瓶颈：我在 AGENTS.md 写死不准砍的（网上薅的）二游角色复刻管线。原来崇祯就是我。
+
