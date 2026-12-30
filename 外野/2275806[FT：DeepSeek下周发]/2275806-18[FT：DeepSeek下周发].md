@@ -4794,3 +4794,33 @@ deepseek就像里奥
 
 注册认证的人员 才能接触能力到过一定限度的模型
 
+
+*****
+
+####  startraveller  
+##### 25581#       发表于 2026-12-30 12:42
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70675886&amp;ptid=2275806" target="_blank">shinjiikari 发表于 2026-12-30 12:08</a>
+我X 竟然被和谐了，看来要小心了 和谐发言 
+
+AI新人，免费用户玩哈基米hydrogen，它说话要比5.6sol（还是太 ...</blockquote>
+hydrogen不是下架了吗
+
+*****
+
+####  蒜灵  
+##### 25582#       发表于 2026-12-30 12:43
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70676078&amp;ptid=2275806" target="_blank">startraveller 发表于 2026-12-30 12:42</a>
+hydrogen不是下架了吗</blockquote>
+没有，只有氩基米下架了
+
+*****
+
+####  warlock228  
+##### 25583#       发表于 2026-12-30 12:43
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70676078&amp;ptid=2275806" target="_blank">startraveller 发表于 2026-12-30 12:42</a>
+hydrogen不是下架了吗</blockquote>
+agy里面还在，免费网页端问答被氦基米顶替了
+
