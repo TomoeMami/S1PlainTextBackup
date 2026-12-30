@@ -1492,3 +1492,14 @@ MuMu-20261230-224127-161.jpg
 
 <img src="https://img.stage1st.com/forum/202612/30/224108o88en1hy8nth0ct8.jpg" referrerpolicy="no-referrer">
 
+
+*****
+
+####  qixinno1  
+##### 22065#       发表于 2026-12-30 23:04
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678415&amp;ptid=2084912" target="_blank">khxooo 发表于 2026-12-30 22:44</a>
+
+总结一下吧，包括福袋，今年才20个五星NEW，期间应该有歪过几个常驻吧，不过都忘记了。其中最遗憾的是黑花 ...</blockquote>
+<img src="static/image/smiley/face2017/254.png" referrerpolicy="no-referrer">你是真的狗啊
+
