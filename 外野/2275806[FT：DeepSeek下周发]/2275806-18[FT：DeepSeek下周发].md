@@ -5344,3 +5344,47 @@ Qwen3.5image啥时候开源啊
 
 本来想给她用GEMINI的，她说搞科技上网太麻烦<img src="static/image/smiley/face2017/013.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  宅男的爱  
+##### 25630#       发表于 2026-12-30 21:11
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678150&amp;ptid=2275806" target="_blank">Asukalangley33 发表于 2026-12-30 21:06</a>
+
+问下KIMI 3.2FLASH这种情况会好一些么？
+
+老姐要给外甥辅导作业，把卷子用IPAD拍一张照片扔进去</blockquote>
+移动端，论视力，是个人就比DS强没办法……
+
+DS长眼睛之前就喜欢摇Kimi代看
+
+
+*****
+
+####  Asukalangley33  
+##### 25631#       发表于 2026-12-30 21:15
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678170&amp;ptid=2275806" target="_blank">宅男的爱 发表于 2026-12-30 21:11</a>
+
+移动端，论视力，是个人就比DS强没办法……
+
+DS长眼睛之前就喜欢摇Kimi代看 ...</blockquote>
+那要她订个KIMI得了
+
+也就不到一堂英语班的钱<img src="static/image/smiley/face2017/013.png" referrerpolicy="no-referrer">
+
+
+*****
+
+####  大暴死  
+##### 25632#       发表于 2026-12-30 21:15
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678150&amp;ptid=2275806" target="_blank">Asukalangley33 发表于 2026-12-30 21:06</a>
+问下KIMI 3.2FLASH这种情况会好一些么？
+
+老姐要给外甥辅导作业，把卷子用IPAD拍一张照片扔进去</blockquote>
+输出为html
+
+—— 来自 Xiaomi 25019PNF3C, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
+
