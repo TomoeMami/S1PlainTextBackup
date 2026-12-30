@@ -4855,3 +4855,79 @@ agy里面还在，免费网页端问答被氦基米顶替了
 
 不过看好明年能搞出通用模型一招吃遍天的解决方案
 
+
+*****
+
+####  soloviki  
+##### 25587#       发表于 2026-12-30 14:28
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70675169&amp;ptid=2275806" target="_blank">harry3 发表于 2026-12-30 09:47</a>
+就是文本OCR最烂，这里多模态大模型sota都打不过远古OCR，远古OCR sota也菜，实际上看甲方最终能接受什么 ...</blockquote>
+正好我这也有个类似的OCR需求 从工作台垂直上方的监控摄像头画面 识别台面上的管盖上的标签文字 或者手写文字
+如果现在大模型的OCR都很烂的话 有没可能流程里嵌进来个靠谱点的古法OCR软件 用他输出的识别结果接后边的流程
+
+—— 来自 [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.4-alpha
+
+*****
+
+####  noneoneone  
+##### 25588#       发表于 2026-12-30 14:29
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70675474&amp;ptid=2275806" target="_blank">死神只爱吃苹果 发表于 2026-12-30 10:59</a>
+
+满足自己私人的xp就行
+
+这东西不是做给别人玩的，自己最懂自己的xp</blockquote>
+就算二游只看XP这一面，自己用AI满足自己XP也有两个问题：
+
+一是对自己太了解了，容易索然无味。
+
+二是AI目前还没法像人一样创造兴趣点。
+
+<img src="https://img.stage1st.com/forum/202612/30/141932myaiv05mxa55zzmm.gif" referrerpolicy="no-referrer">
+
+<strong>Namtch.gif</strong> (1.24 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-30 14:19 上传
+
+
+*****
+
+####  mitzvah  
+##### 25589#       发表于 2026-12-30 14:31
+
+ 本帖最后由 mitzvah 于 2026-12-30 14:33 编辑 
+
+自己产本子产涩图根本没法用的好伐，我宁愿下载别人的ai涩图也不愿自己生的
+
+乃至娱乐这东西，我觉得也是别人做的比自己强
+
+
+*****
+
+####  发呆的龙虾  
+##### 25590#       发表于 2026-12-30 14:34
+
+只有我觉得别人的满足不了自己的XP，还是自己AI产的好么。<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+—— 来自 HUAWEI TET-AN00, Android 12, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.4-alpha
+
+
+*****
+
+####  死神只爱吃苹果  
+##### 25591#       发表于 2026-12-30 14:37
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70676585&amp;ptid=2275806" target="_blank">noneoneone 发表于 2026-12-30 14:29</a>
+
+就算二游只看XP这一面，自己用AI满足自己XP也有两个问题：
+
+一是对自己太了解了，容易索然无味。
+
+二是AI目 ...</blockquote>
+网上一堆动作 随便换吧。
+
+mmd 各种游戏已经有的动作模组移植之类的。
+
