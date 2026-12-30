@@ -5131,3 +5131,31 @@ mmd 各种游戏已经有的动作模组移植之类的。
 —— 来自 vivo V2505A, Android 17, 鹅球 v4.1.4</blockquote>
 外网关于ds的消息基本都是造谣<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  D.C.alFine  
+##### 25611#       发表于 2026-12-30 18:05
+
+看了下是个中转站，那ds确实是衣食父母
+
+*****
+
+####  squallx2  
+##### 25612#       发表于 2026-12-30 18:05
+
+<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">TIBO说连续重置结束辣？  那下次是元旦？
+
+
+*****
+
+####  shinjiikari  
+##### 25613#       发表于 2026-12-30 18:07
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70677405&amp;ptid=2275806" target="_blank">毒品 发表于 2026-12-30 17:28</a>
+
+就写小黄文来说确实是把自己的xp表达出来的过程很爽，真写完了就不想看了
+
+ ...</blockquote>
+我恨不得给你点个赞 <img src="static/image/smiley/face2017/002.png" referrerpolicy="no-referrer">
+
