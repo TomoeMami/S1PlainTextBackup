@@ -5768,3 +5768,14 @@ grok能追上来怎么说都是好事
 人画的你看b站视频就知道为什么慢了，而且我知道的不少画漫画的日本漫画家都一身职业病。我是希望他们能 ...</blockquote>
 对于一些创作者来说 创作过程可能比成品更有意思 不过赚钱的话另说<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  qwased  
+##### 25663#       发表于 2026-12-31 02:01
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678747&amp;ptid=2275806" target="_blank">unrealMeeSeeks 发表于 2026-12-31 01:18</a>
+
+我发现这个反重力用我的api、tripo积分什么的根本不心疼不请示</blockquote>
+可能是压缩了上下文之后他把agents.md的约束全忘了<img src="static/image/smiley/face2017/047.png" referrerpolicy="no-referrer">狗屎反重力就是这样的
+
