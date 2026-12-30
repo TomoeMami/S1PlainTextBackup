@@ -1595,3 +1595,22 @@ MuMu-20261228-000827-547.jpg
 —— 来自 OnePlus PGP110, Android 15, 鹅球 v4.1. ...</blockquote>
 我每次抽热门卡池翻车都是这样（包括这次），五星UP迟迟不见，四星全刷出来了。机制上一发十连必出四星以上，可见四星和五星也并非完全的独立事件。
 
+
+*****
+
+####  plok201  
+##### 48518#       发表于 2026-12-30 16:16
+
+虽然卡池玄学各有说法，但是有个共识就是连续出4星就是锁住了吧，只能等，头脑一热就很容易四星全刷
+
+*****
+
+####  orangee  
+##### 48519#       发表于 2026-12-30 16:17
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70677058&amp;ptid=1712412" target="_blank">JOHNCHCHAN 发表于 2026-12-30 16:02</a>
+我每次抽热门卡池翻车都是这样（包括这次），五星UP迟迟不见，四星全刷出来了。机制上一发十连必出四星以 ...</blockquote>
+最终千石加一堆护符抽干，三宝收工了，
+
+—— 来自 OnePlus PGP110, Android 15, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+

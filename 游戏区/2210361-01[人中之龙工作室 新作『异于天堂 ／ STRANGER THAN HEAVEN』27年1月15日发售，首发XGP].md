@@ -3744,3 +3744,11 @@ PS端被狂刷一星的游戏不多
 话说搞完这个 横山还会出啥 如龙4还会重置吗。。。。。。</blockquote>
 极3滨崎豪结局改了 要出极4桐生这块得重写了
 
+
+*****
+
+####  clover293  
+##### 396#       发表于 2026-12-30 16:15
+
+啥时候让龙司打赢复活赛啊<img src="static/image/smiley/face2017/034.png" referrerpolicy="no-referrer">
+

@@ -5004,3 +5004,15 @@ mmd 各种游戏已经有的动作模组移植之类的。
 
 —— 来自 HONOR WKL-AN20, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
 
+
+*****
+
+####  YoumuChan  
+##### 25599#       发表于 2026-12-30 16:15
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70675718&amp;ptid=2275806" target="_blank">whzfjd 发表于 2026-12-30 11:40</a>
+让 6.3 astra 优化一个 ue5 切片死活上不去 1080p 60fps，我说你有 nanite 开 nanite，没 nanite 做 LOD 砍 ...</blockquote>
+论理解用户意图这一块
+
+— from Sony XQ-DQ54, Android 15, [S1 Next Goose](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
