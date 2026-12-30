@@ -5050,3 +5050,11 @@ mmd 各种游戏已经有的动作模组移植之类的。
 
 所以其实我特别喜欢可灵，你让它发挥它真的很会胡乱发挥，尤其是之前只能首尾帧的时候，就传了个首帧随便说两句它自己又是镜头切来切去又是情节发展又是组织对话的，味道还很对<img src="static/image/smiley/face2017/035.png" referrerpolicy="no-referrer">尤其是那种原图就有暗示的它会顺着下去（虽然不能nsfw）
 
+
+*****
+
+####  毒品  
+##### 25603#       发表于 2026-12-30 17:28
+
+<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer"> 就写小黄文来说确实是把自己的xp表达出来的过程很爽，真写完了就不想看了
+
