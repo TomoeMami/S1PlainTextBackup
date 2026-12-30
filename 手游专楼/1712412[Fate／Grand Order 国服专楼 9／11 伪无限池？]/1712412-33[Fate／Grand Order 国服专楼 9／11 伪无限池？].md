@@ -1430,3 +1430,21 @@ MuMu-20261228-000827-547.jpg
 
 —— 来自 Xiaomi M332BF, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.3
 
+
+*****
+
+####  dawning  
+##### 48508#       发表于 2026-12-30 09:05
+
+明年还能拿40多个梦火，看来不用焦虑梦火，
+
+【梦火清零怎么办？2027全梦火获得详解攻略~（包含新年活动）】 
+[https://www.bilibili.com/video/B ... c84f5c05285d82b9912](https://www.bilibili.com/video/BV1Ts1Zz3EXG/?share_source=copy_web&amp;vd_source=0028e92098f1dc84f5c05285d82b9912)
+
+*****
+
+####  苍蓝之枪  
+##### 48509#       发表于 2026-12-30 09:09
+
+攒石统计的难道把梦火算进去了？梦火提现还挺麻烦的
+
