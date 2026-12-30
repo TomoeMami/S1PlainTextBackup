@@ -5322,3 +5322,25 @@ Qwen3.5image啥时候开源啊
 外网关于ds的消息基本都是造谣</blockquote>
 内网也一样<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  Asukalangley33  
+##### 25629#       发表于 2026-12-30 21:06
+
+问下KIMI 3.2FLASH这种情况会好一些么？
+
+老姐要给外甥辅导作业，把卷子用IPAD拍一张照片扔进去
+
+能像实际做卷子一样填好，把解题思路和过程写在卷子空白位置
+
+输出成PDF或者JPEG
+
+用DS直接出答案和过程倒是很快，但是要改照片的话就非常慢
+
+而且“写”在试卷上的内容和输出出来的简化太多
+
+更重要的是偶尔会雷霆大思考跑老久
+
+本来想给她用GEMINI的，她说搞科技上网太麻烦<img src="static/image/smiley/face2017/013.png" referrerpolicy="no-referrer">
+
