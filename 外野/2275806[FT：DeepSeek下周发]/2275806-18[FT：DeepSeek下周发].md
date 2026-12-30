@@ -4824,3 +4824,13 @@ hydrogen不是下架了吗</blockquote>
 hydrogen不是下架了吗</blockquote>
 agy里面还在，免费网页端问答被氦基米顶替了
 
+
+*****
+
+####  shinjiikari  
+##### 25584#       发表于 2026-12-30 12:56
+
+问下，反重力2.43.1 的模型列表中，我看不到helium，只有hydrogen，你们也这样吗？而且还把所有模型都列出来，搞得我一免费用户什么都能用似的 <img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
+
+我非要下个“某补丁”才正确显示只能用hydrogen和helium 
+
