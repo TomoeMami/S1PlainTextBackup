@@ -4595,3 +4595,32 @@ codex 找不到破甲，没法让5.6sol写小黄文，不爽！<img src="static/
 
 目测男主设定是正太还是不行，所有AI都拒绝写作 <img src="static/image/smiley/face2017/130.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  体制  
+##### 25564#       发表于 2026-12-30 10:57
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70675454&amp;ptid=2275806" target="_blank">死神只爱吃苹果 发表于 2026-12-30 10:55</a>
+这个确实，我也发现了，tailscale + ai自己定制东西 可以消灭任何 那种私人定制的第三方app
+
+因为再私人定 ...</blockquote>
+用你这想法做手游的很多，全部暴死了。
+你根本没关注现在国内卷的3d二次元手游是什么概念。
+
+—— 来自 [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.4-alpha
+
+*****
+
+####  死神只爱吃苹果  
+##### 25565#       发表于 2026-12-30 10:59
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70675467&amp;ptid=2275806" target="_blank">体制 发表于 2026-12-30 10:57</a>
+
+用你这想法做手游的很多，全部暴死了。
+
+你根本没关注现在国内卷的3d二次元手游是什么概念。</blockquote>
+满足自己私人的xp就行
+
+这东西不是做给别人玩的，自己最懂自己的xp
+
