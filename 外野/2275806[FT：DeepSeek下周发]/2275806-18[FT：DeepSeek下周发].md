@@ -4931,3 +4931,54 @@ agy里面还在，免费网页端问答被氦基米顶替了
 
 mmd 各种游戏已经有的动作模组移植之类的。
 
+
+*****
+
+####  lilisipis  
+##### 25592#       发表于 2026-12-30 14:47
+
+产xp作品出来前脑子已经过了一遍，根本兴奋不起来。还是别人的有感觉。就像握几把别人的手和自己的手感觉不一样
+
+
+*****
+
+####  clawdbot  
+##### 25593#       发表于 2026-12-30 14:53
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70676670&amp;ptid=2275806" target="_blank">lilisipis 发表于 2026-12-30 14:47</a>
+
+产xp作品出来前脑子已经过了一遍，根本兴奋不起来。还是别人的有感觉。就像握几把别人的手和自己的手感觉不 ...</blockquote>
+怎么听起来有点给给的
+
+
+*****
+
+####  梁日浮  
+##### 25594#       发表于 2026-12-30 14:54
+
+是的，产xp作，现在能稍微爽一爽的方式就是用之前好几个月写好的东西来出图，因为已经忘了内容了，再看还是能有一些爽感的，但也没那么多，主要是在抽卡过程中，爽感就已经消磨殆尽了。
+
+*****
+
+####  mitzvah  
+##### 25595#       发表于 2026-12-30 14:54
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70676610&amp;ptid=2275806" target="_blank">发呆的龙虾 发表于 2026-12-30 14:34</a>
+
+只有我觉得别人的满足不了自己的XP，还是自己AI产的好么。
+
+—— 来自 HUAWEI TET-AN00, Android 12, 鹅球  ...</blockquote>
+这个似乎就是看个体的倾向，有些人能接受，有些人就完全不行，从Rp社区来看，其实能接受的那类也确实不少
+
+
+*****
+
+####  andychen  
+##### 25596#       发表于 2026-12-30 14:56
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70676580&amp;ptid=2275806" target="_blank">soloviki 发表于 2026-12-30 14:28</a>
+正好我这也有个类似的OCR需求 从工作台垂直上方的监控摄像头画面 识别台面上的管盖上的标签文字 或者手写 ...</blockquote>
+当然可以
+实际上考虑到成本，稳定性等问题，我现在还是不推荐一切都交给多模态模型处理的
+这一年虽然llm的多模态能力进步很大，但orc，sst，tts这些专态模型进步也不小
+
