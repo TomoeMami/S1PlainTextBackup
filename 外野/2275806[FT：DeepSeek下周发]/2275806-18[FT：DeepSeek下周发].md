@@ -5195,3 +5195,21 @@ mmd 各种游戏已经有的动作模组移植之类的。
 
 野榜直接无视不好吗
 
+
+*****
+
+####  火箭助推电锯  
+##### 25617#       发表于 2026-12-30 18:20
+
+热知识：X上关于deepseek的任何流言都不可信。<img src="static/image/smiley/face2017/050.png" referrerpolicy="no-referrer">
+
+
+*****
+
+####  土豆章鱼烧  
+##### 25618#       发表于 2026-12-30 18:22
+
+x上能拿到个屁ds的消息
+
+—— 来自 HONOR WKL-AN20, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
+
