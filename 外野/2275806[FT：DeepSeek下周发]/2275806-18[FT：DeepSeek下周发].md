@@ -4442,3 +4442,42 @@ Muse这玩意面向C端是挺好用的。
 好像依旧做不好，因为ocr太无人在意了，成品你得检包装文本吧，还是端侧，就算你有网直连gpt不考虑延时效 ...</blockquote>
 状态固定的话YOLO就行啊，多模态之前就很成熟了，尤其物流用的更多，如果还要文本解析那就复杂一些，但也有解决方案，就是搭建自动化的部分贵
 
+
+*****
+
+####  harry3  
+##### 25555#       发表于 2026-12-30 09:47
+
+ 本帖最后由 harry3 于 2026-12-30 09:51 编辑 
+<blockquote>z<a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70675158&amp;ptid=2275806" target="_blank">clawdbot 发表于 2026-12-30 09:45</a>
+
+状态固定的话YOLO就行啊，多模态之前就很成熟了，尤其物流用的更多，如果还要文本解析那就复杂一些，但也 ...</blockquote>
+就是文本OCR最烂，这里多模态大模型sota都打不过远古OCR，远古OCR sota也菜，实际上看甲方最终能接受什么样的错误率了，
+
+自动化的部分很便宜，plc+能踢出来就行随便找个路边小厂都可以做
+
+*****
+
+####  Baccano  
+##### 25556#       发表于 2026-12-30 09:49
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70674348&amp;ptid=2275806" target="_blank">lilisipis 发表于 2026-12-29 23:14</a>
+
+没有传统行业的坛友吗，反正我感觉肥鱼完全可以干掉90%的信息化乙方和我50%的工作量。一堆92硕的同事在那天 ...</blockquote>
+400万的集团级MES终止招标，找了三个人自研，效果比400万的好。<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  相见恨晚  
+##### 25557#       发表于 2026-12-30 09:54
+
+<img src="https://img.stage1st.com/forum/202612/30/095251tdz6zdzxs2l8iqz6.png" referrerpolicy="no-referrer">
+
+<strong>f9fb3fc1-a3fc-4f91-950e-7684db060ac1.png</strong> (37.6 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-30 09:52 上传
+
+别的地方看到说先给一句话可以让五小时提前，为啥一句话搞了这么多积分啊
+
