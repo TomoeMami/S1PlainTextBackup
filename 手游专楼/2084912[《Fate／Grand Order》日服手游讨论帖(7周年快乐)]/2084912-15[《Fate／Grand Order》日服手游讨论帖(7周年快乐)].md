@@ -1475,3 +1475,20 @@ https://www.famitsu.com/article/202612/97545
 
 73池，就这样吧，国服那边太重要了。
 
+
+*****
+
+####  khxooo  
+##### 22064#       发表于 2026-12-30 22:44
+
+总结一下吧，包括福袋，今年才20个五星NEW，期间应该有歪过几个常驻吧，不过都忘记了。其中最遗憾的是黑花和水千利休的卡池，这两个卡池我是一只吃苹果一直肝，都是肝到凌晨都在凑石头的，可惜还不出来。然后吃大保底的小王哈，现在重新看了看，估计是连续两个福袋都双黄，导致小王哈池子还债的<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">
+
+MuMu-20261230-224127-161.jpg
+(544.23 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-30 22:41 上传
+
+<img src="https://img.stage1st.com/forum/202612/30/224108o88en1hy8nth0ct8.jpg" referrerpolicy="no-referrer">
+
