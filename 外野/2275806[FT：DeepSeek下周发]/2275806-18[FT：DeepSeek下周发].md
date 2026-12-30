@@ -4410,3 +4410,14 @@ Muse这玩意面向C端是挺好用的。
 
 我想记录每天吃了多少东西和对应的营养。AI助手很轻松的就随手拍下食物能量表计算这一顿的输入，但是ios siri和接入苹果健康的AI助手（dot/muse）都没法通过语音输入记录回苹果健康里。让dot去调研是否有同时支持 GPT插件/MuseMCP 的进食数据服务，并且要求是免 费可以导出。结果发现都不好用。其实可以Muse/Dot+TailScale和对应的V P S里保存/或者Git Repo，太过于高射炮打蚊子且我在别的工作电脑可能会登录V P S和Github CLI。最后发现可以muse创建一个space记录这种数据，有点像ChatGPT Site，但是主要让个人使用充当Dashboard
 
+
+*****
+
+####  harry3  
+##### 25552#       发表于 2026-12-30 09:35
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70674676&amp;ptid=2275806" target="_blank">qq460262849 发表于 2026-12-30 07:14</a>
+
+我就是做传统制造业的，一直想弄一个成品打包前的视觉全检，现成的方案太贵，就等大肥鱼进化到可以教我怎么 ...</blockquote>
+好像依旧做不好，因为ocr太无人在意了，成品你得检包装文本吧，还是端侧，就算你有网直连gpt不考虑延时效果也差
+
