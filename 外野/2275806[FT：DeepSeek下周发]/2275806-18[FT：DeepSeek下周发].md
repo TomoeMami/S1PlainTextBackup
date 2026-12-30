@@ -5291,3 +5291,16 @@ API只要识别到会话来自DSH，就会额外加一层风控。之前iwara关
 
 —— 来自 vivo V2505A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
 
+
+*****
+
+####  煙雲靉靆  
+##### 25626#       发表于 2026-12-30 19:53
+
+<blockquote>zypyong 发表于 2026-12-30 18:29
+什么时候能看到 carbon 被放出来</blockquote>
+
+<img src="static/image/smiley/face2017/002.png" referrerpolicy="no-referrer">阴谋论一下：整个事件完全是达里奥谋划的假旗行动，目的是嫁祸中国的AI实验室好宣扬他们那套开源威胁 论以及顺便给谷歌上上眼药，因为谷歌先前和A➗大唱反调让达里奥不爽了。
+
+至于权重，我看也不会真的有权重文件泄露到网上，因为实际上都在A➗手里，而A➗的目的已经达到了，所以没必要真把这个权重泄露出来。
+
