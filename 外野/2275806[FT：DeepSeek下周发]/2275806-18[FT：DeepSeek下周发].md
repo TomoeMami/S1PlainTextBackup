@@ -5071,3 +5071,63 @@ mmd 各种游戏已经有的动作模组移植之类的。
 
 —— 来自 Xiaomi M2011K2C, Android 14, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
 
+
+*****
+
+####  lactone  
+##### 25605#       发表于 2026-12-30 17:50
+
+外网在传dsv4.1pro的aa榜58分<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+—— 来自 vivo V2505A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
+
+
+*****
+
+####  colice  
+##### 25606#       发表于 2026-12-30 17:52
+
+在做一个重装机兵+辐射的页游，质量不怎么样，不过也能把我的想法基本实现。近段时间多出来的额度都扔里面去了。
+虽然游戏不怎么样吧，但是一步步实现自己的想法的过程比打游戏有意思<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+—— 来自 HUAWEI HBN-AL00, Android 16, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  zxc786  
+##### 25607#       发表于 2026-12-30 17:53
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70677454&amp;ptid=2275806" target="_blank">lactone 发表于 2026-12-30 17:50</a>
+
+外网在传dsv4.1pro的aa榜58分
+
+—— 来自 vivo V2505A, Android 17, 鹅球 v4.1.4</blockquote>
+<img src="static/image/smiley/face2017/044.png" referrerpolicy="no-referrer">59分的话大概跟neon差不多？
+
+*****
+
+####  nxmonitor  
+##### 25608#       发表于 2026-12-30 17:53
+
+不会提前送测都是假的
+
+
+*****
+
+####  wandeeees  
+##### 25609#       发表于 2026-12-30 17:56
+
+这每隔一两天就有一堆路边社消息，就没准的<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">
+
+*****
+
+####  mrkikokiko  
+##### 25610#       发表于 2026-12-30 17:56
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70677454&amp;ptid=2275806" target="_blank">lactone 发表于 2026-12-30 17:50</a>
+
+外网在传dsv4.1pro的aa榜58分
+
+—— 来自 vivo V2505A, Android 17, 鹅球 v4.1.4</blockquote>
+外网关于ds的消息基本都是造谣<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
