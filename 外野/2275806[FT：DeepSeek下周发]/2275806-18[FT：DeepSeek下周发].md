@@ -5819,3 +5819,336 @@ anthropic这波不黑的白的一起上？连本国的蒸馏都打击不了，�
 
 GLM5.5正在X上疯狂造势，今天发布的概率很大
 
+
+*****
+
+####  宅男的爱  
+##### 25668#       发表于 2026-12-30 21:53
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678301&amp;ptid=2275806" target="_blank">Asukalangley33 发表于 2026-12-30 21:49</a>
+
+小B崽子前些天拿AI做题被我姐敲过
+
+重点要求其实是要有很详细的解题思路，和对应做错原因的讲解</blockquote>
+不过可以订阅一个月豆包帮你姐验验货
+
+豆包订阅的国模池很全，Kimi我是用的API，我不知道Kimi自己的订阅里有没有别家模型
+
+前面回答如果有误导，致歉
+
+*****
+
+####  纸皮  
+##### 25669#       发表于 2026-12-30 22:38
+
+ 本帖最后由 纸皮 于 2026-12-30 22:50 编辑 
+
+正好我常用的建筑特化平台竟然首发上了QWENimage3.5
+
+正好简单测评一下建筑生图效果，还是之前的题目，都使用平台自带的肥鱼帮写提示词，涉及创作的都是模型自己决定，也发在这里
+
+1.纯体块，自由创作，小学：
+
+发散风格保守，不太懂建筑
+
+画面扭曲度比gptimage2.5高，比2好一点
+
+2.略详细体块，办公建筑，自由创作，现代风格：
+
+比小学的效果、扭曲、发散能力都好很多，值得一提的是透过玻璃看到的室内效果不错
+
+也没有GPT那个恶心的平均密度感，应该是对现代风格较为擅长，只看这题和我考察的目的（限定条件的发散能力，用作灵感启发），甚至可以算综合第一名
+
+创作欲望比较强（但比不过bananapro），又比较能遵循指令，但是可以看得出来也不怎么懂建筑，可能是以平面设计的能力泛化的？
+
+3.改图，删除所有玻璃：
+
+能删，外部构件完整保留，有一些涂抹感，新画的内部扭曲，比gptimage2.5强
+
+可以看出来对未修改部分的稳定性还是可以的（比不上豆姐）
+
+4.转角度，提供图1参照图2转角度：
+
+能转，体量有点不对，画面细节扭曲
+
+看来空间理解能力一般，用起来真的很像gptimage2-2.5
+
+5.另补一个最近的活儿，给简单造型门卫小楼渲染图，风格修改得更加现代
+
+正式我用banana3做的，它在这种限制情况下虽然发散不积极，但也够用
+
+豆姐一如既往的基本不爱发散，不适合这种场景
+
+qwen发散积极，但不懂建筑，出现了若干次分层问题，也不太能遵循门卫楼的风格需求，比banana3更多抽卡之后，抽到了一些不错的灵感，有点像风味bananapro
+
+总结一下
+
+建筑方面我认为是gptimage2.5略弱水平的模型（没有测分析图），建筑审美方面比它略好，或许在其他领域也差不多，值得用的模型
+
+在现代风格建筑设计上有亮眼表现，如果也能切中你的使用领域就好了
+
+扭曲也是2.5弱的水平，改图有豆姐的情况下不值得用
+
+﹍﹍﹍
+
+评分
+
+ 参与人数 1战斗力 +1
+
+|昵称|战斗力|理由|
+|----|---|---|
+
+ wly5556 + 1感谢分享，很有帮助
+
+查看全部评分
+
+*****
+
+####  UncleDracula  
+##### 25670#       发表于 2026-12-30 23:20
+
+天塌了， TIBO 不重置了，今天刚把周额度烧完，未来一周没事做了<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
+
+*****
+
+####  profklugstein  
+##### 25671#       发表于 2026-12-30 23:59
+
+12月30日，据央视新闻旗下玉渊潭天，智谱等国产大模型企业正在推进国产芯片适配工作，并在实际模型开发中取得成效。
+
+近期，就会有好消息发布。（原句）
+
+—— 来自 Xiaomi 24117RK2CC, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
+
+*****
+
+####  飞剪号  
+##### 25672#       发表于 2026-12-31 00:01
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678603&amp;ptid=2275806" target="_blank">profklugstein 发表于 2026-12-30 23:59</a>
+
+12月30日，据央视新闻旗下玉渊潭天，智谱等国产大模型企业正在推进国产芯片适配工作，并在实际模型开发中取 ...</blockquote>
+最令人乐观的一集，比起美国利用AI重建生产线，中国用AI加速芯片国产化才更有条件
+
+*****
+
+####  火箭助推电锯  
+##### 25673#       发表于 2026-12-31 00:11
+
+明天发v4.1pro的概率都比GLM5.5的概率大得多<img src="static/image/smiley/face2017/029.png" referrerpolicy="no-referrer">
+
+*****
+
+####  qwased  
+##### 25674#       发表于 2026-12-31 00:13
+
+希望国模尽快获得足够的算力吧，grok靠着老马那20w b300也追上来了，grok4.8的灰测看着挺吓人的<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+LLM这玩意只要有算力有数据真没什么护城河吧
+
+*****
+
+####  赤星ビスコ  
+##### 25675#       发表于 2026-12-31 00:19
+
+grok能追上来怎么说都是好事
+
+*****
+
+####  狭义文具爱好者  
+##### 25676#       发表于 2026-12-31 00:35
+
+ 本帖最后由 狭义文具爱好者 于 2026-12-31 00:37 编辑 
+
+20w B300 国模还是有摸到的希望的，但是 grok 系的信用分在我这真的不高。在模型出来之前 llm 这块任何消息都没什么意义，不管是灰测还是炒作
+
+远了不说，6.3astra 和 ada，在 claude 证明了黎曼猜想的那个晚上谁能想到？谁能想到再 levent 宣称自己证明 bsd 后，gpt 迅速借过了 bsd 并给出了 lean
+
+*****
+
+####  lactone  
+##### 25677#       发表于 2026-12-31 00:40
+
+现在推上马老板在怒斥anthropic呢
+
+好像anthropic抓包grok搞蒸馏
+
+—— 来自 HONOR BRT-AN00, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
+
+*****
+
+####  The_Ether_  
+##### 25678#       发表于 2026-12-31 01:01
+
+<img src="https://img.stage1st.com/forum/202612/31/010048lsrwtvw49y7gw4zw.jpeg" referrerpolicy="no-referrer">" src="static/image/common/none.gif" referrerpolicy="no-referrer">
+
+<strong>HazC4VSbQAAfw82.jpeg</strong> (252.53 KB, 下载次数: 1)
+
+下载附件
+
+2026-12-31 01:00 上传
+
+<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">有点搞
+
+*****
+
+####  二十二颗牛油果  
+##### 25679#       发表于 2026-12-31 01:03
+
+支持grok崛起好吧，看了下3d场景能力强于gemini，仅次于oa两家，再加上支持zfb，性价比还更高
+
+要是真的等gpt到期就转投grok了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  D.C.alFine  
+##### 25680#       发表于 2026-12-31 01:05
+
+<img src="https://img.stage1st.com/forum/202612/31/010510vez7u5wqcghhkw7n.jpg" referrerpolicy="no-referrer">
+
+<strong>09627fe0-2a6c-47df-9533-0709fb7f50d2.jpg</strong> (243.37 KB, 下载次数: 0)
+
+下载附件
+
+由手机上传
+2026-12-31 01:05 上传
+
+绷，感觉说不定可以从牢马那买数据(
+
+
+*****
+
+####  Yeelolo  
+##### 25681#       发表于 2026-12-31 01:09
+
+就得**方方蒸<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  zerona  
+##### 25682#       发表于 2026-12-31 01:10
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70677430&amp;ptid=2275806" target="_blank">御姐贾 发表于 2026-12-30 17:40</a>
+
+看个人吧，我就是看自己做的越做越兴奋，越画越想画
+
+原来只是脑海里一个模糊的概念，现在能落到现实具象化 ...</blockquote>
+人画的你看b站视频就知道为什么慢了，而且我知道的不少画漫画的日本漫画家都一身职业病。我是希望他们能利用ai的，但是除非真都让ai干，加上人工立马慢几倍。
+
+*****
+
+####  四氧化三铅  
+##### 25683#       发表于 2026-12-31 01:11
+
+ 本帖最后由 四氧化三铅 于 2026-12-31 01:13 编辑 
+
+在小黑马上发布新版本之际，A÷泼了这么大的脏水，难怪马斯克气的脏话都说出来了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+<img src="https://img.stage1st.com/forum/202612/31/011330gpbjlbl3jbnhozj4.webp" referrerpolicy="no-referrer">" src="static/image/common/none.gif" referrerpolicy="no-referrer">
+
+<strong>me_ykrank_s1next_alpha_1798650810582_1.webp</strong> (130.09 KB, 下载次数: 1)
+
+下载附件
+
+2026-12-31 01:13 上传
+
+*****
+
+####  unrealMeeSeeks  
+##### 25684#       发表于 2026-12-31 01:18
+
+我发现这个反重力用我的api、tripo积分什么的根本不心疼不请示
+
+<img src="https://img.stage1st.com/forum/202612/31/011605a6sujye2fuiyllu4.webp" referrerpolicy="no-referrer">" src="static/image/common/none.gif" referrerpolicy="no-referrer">
+
+<strong>me_ykrank_s1next_1798650964977_1.webp</strong> (161.71 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 01:16 上传
+
+*****
+
+####  2017.05.04  
+##### 25685#       发表于 2026-12-31 01:48
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678730&amp;ptid=2275806" target="_blank">D.C.alFine 发表于 2026-12-31 01:05</a>
+
+绷，感觉说不定可以从牢马那买数据(</blockquote>
+
+<img src="https://img.stage1st.com/forum/202612/31/014801mznnako8wcds4ach.png" referrerpolicy="no-referrer">
+
+<strong>s1p-paste-1798652884409.png</strong> (79.91 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 01:48 上传
+
+<img src="static/image/smiley/face2017/066.png" referrerpolicy="no-referrer">
+
+*****
+
+####  Yeelolo  
+##### 25686#       发表于 2026-12-31 01:48
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678738&amp;ptid=2275806" target="_blank">zerona 发表于 2026-12-31 01:10</a>
+
+人画的你看b站视频就知道为什么慢了，而且我知道的不少画漫画的日本漫画家都一身职业病。我是希望他们能 ...</blockquote>
+对于一些创作者来说 创作过程可能比成品更有意思 不过赚钱的话另说<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  qwased  
+##### 25687#       发表于 2026-12-31 02:01
+
+ 本帖最后由 qwased 于 2026-12-31 02:02 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678747&amp;ptid=2275806" target="_blank">unrealMeeSeeks 发表于 2026-12-31 01:18</a>
+
+我发现这个反重力用我的api、tripo积分什么的根本不心疼不请示</blockquote>
+可能是压缩了上下文之后他把agents.md的约束全忘了<img src="static/image/smiley/face2017/047.png" referrerpolicy="no-referrer">狗屎反重力就是这样的
+
+建议自己搭一下记忆系统或者用别人做好的反重力压缩回灌上下文的脚本
+
+*****
+
+####  lactone  
+##### 25688#       发表于 2026-12-31 02:07
+
+anthropic这波不黑的白的一起上？连本国的蒸馏都打击不了，还怎么打击⏰蒸馏<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+—— 来自 HONOR BRT-AN00, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
+
+*****
+
+####  andychen  
+##### 25689#       发表于 2026-12-31 02:59
+
+蒸馏这事本来就是大家都在搞，顺便说一句别以为OAG三家只是互蒸，之前同样有他们蒸开源模型的证据。所以在公开场合只有A这种打心里觉得自己干啥都是正义的公司在那大声聒噪什么蒸馏攻击，O和G对待蒸馏都是时不时出来说两句。平时不会天天挂嘴边的
+
+话说Microsoft AI的负责人今天又出来发表了一波灭中言论，有兴趣的可以去看看<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  御姐贾  
+##### 25690#       发表于 2026-12-31 03:29
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678738&amp;ptid=2275806" target="_blank">zerona 发表于 2026-12-31 01:10</a>
+人画的你看b站视频就知道为什么慢了，而且我知道的不少画漫画的日本漫画家都一身职业病。我是希望他们能 ...</blockquote>
+现在就是用我这个碳基小模型，蒸馏过去30年的阅本经验，用ai实现我的脑洞的好时代<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+—— 来自 Xiaomi M2011K2C, Android 14, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+*****
+
+####  qwased  
+##### 25691#       发表于 2026-12-31 05:07
+
+GLM5.5正在X上疯狂造势，今天发布的概率很大
+
+*****
+
+####  腥棚  
+##### 25692#       发表于 2026-12-31 06:34
+
+好像说是k3.2flash只有335B，有点牛批啊
+
