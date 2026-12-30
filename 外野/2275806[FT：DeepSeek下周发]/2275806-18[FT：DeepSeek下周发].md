@@ -5312,3 +5312,13 @@ API只要识别到会话来自DSH，就会额外加一层风控。之前iwara关
 
 Qwen3.5image啥时候开源啊
 
+
+*****
+
+####  蒜灵  
+##### 25628#       发表于 2026-12-30 20:10
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70677475&amp;ptid=2275806" target="_blank">mrkikokiko 发表于 2026-12-30 17:56</a>
+外网关于ds的消息基本都是造谣</blockquote>
+内网也一样<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
