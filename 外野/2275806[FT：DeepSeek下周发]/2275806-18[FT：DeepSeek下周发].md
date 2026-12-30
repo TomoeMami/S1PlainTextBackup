@@ -5779,3 +5779,13 @@ grok能追上来怎么说都是好事
 我发现这个反重力用我的api、tripo积分什么的根本不心疼不请示</blockquote>
 可能是压缩了上下文之后他把agents.md的约束全忘了<img src="static/image/smiley/face2017/047.png" referrerpolicy="no-referrer">狗屎反重力就是这样的
 
+
+*****
+
+####  lactone  
+##### 25664#       发表于 2026-12-31 02:07
+
+anthropic这波不黑的白的一起上？连本国的蒸馏都打击不了，还怎么打击⏰蒸馏<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+—— 来自 HONOR BRT-AN00, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
+
