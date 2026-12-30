@@ -5695,3 +5695,30 @@ grok能追上来怎么说都是好事
 
 绷，感觉说不定可以从牢马那买数据(
 
+
+*****
+
+####  Yeelolo  
+##### 25657#       发表于 2026-12-31 01:09
+
+就得**方方蒸<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  zerona  
+##### 25658#       发表于 2026-12-31 01:10
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70677430&amp;ptid=2275806" target="_blank">御姐贾 发表于 2026-12-30 17:40</a>
+
+看个人吧，我就是看自己做的越做越兴奋，越画越想画
+
+原来只是脑海里一个模糊的概念，现在能落到现实具象化 ...</blockquote>
+人画的你看b站视频就知道为什么慢了，而且我知道的不少画漫画的日本漫画家都一身职业病。我是希望他们能利用ai的，但是除非真都让ai干，加上人工立马慢几倍。
+
+*****
+
+####  四氧化三铅  
+##### 25659#       发表于 2026-12-31 01:11
+
+在小黑马上发布新版本之际，A÷泼这么大的脏水，难怪马斯克气的脏话都说出来了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
