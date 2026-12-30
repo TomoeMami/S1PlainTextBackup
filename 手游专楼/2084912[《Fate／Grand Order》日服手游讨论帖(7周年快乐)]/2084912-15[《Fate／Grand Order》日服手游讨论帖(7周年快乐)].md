@@ -1503,3 +1503,14 @@ MuMu-20261230-224127-161.jpg
 总结一下吧，包括福袋，今年才20个五星NEW，期间应该有歪过几个常驻吧，不过都忘记了。其中最遗憾的是黑花 ...</blockquote>
 <img src="static/image/smiley/face2017/254.png" referrerpolicy="no-referrer">你是真的狗啊
 
+
+*****
+
+####  khxooo  
+##### 22066#       发表于 2026-12-30 23:40
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678473&amp;ptid=2084912" target="_blank">qixinno1 发表于 2026-12-30 23:04</a>
+
+你是真的狗啊</blockquote>
+哪里狗了？？？？？？
+
