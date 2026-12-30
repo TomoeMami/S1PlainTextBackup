@@ -5653,3 +5653,45 @@ grok能追上来怎么说都是好事
 
 —— 来自 HONOR BRT-AN00, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
 
+
+*****
+
+####  The_Ether_  
+##### 25654#       发表于 2026-12-31 01:01
+
+<img src="https://img.stage1st.com/forum/202612/31/010048lsrwtvw49y7gw4zw.jpeg" referrerpolicy="no-referrer">" src="static/image/common/none.gif" referrerpolicy="no-referrer">
+
+<strong>HazC4VSbQAAfw82.jpeg</strong> (252.53 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 01:00 上传
+
+<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">有点搞
+
+*****
+
+####  二十二颗牛油果  
+##### 25655#       发表于 2026-12-31 01:03
+
+支持grok崛起好吧，看了下3d场景能力强于gemini，仅次于oa两家，再加上支持zfb，性价比还更高
+
+要是真的等gpt到期就转投grok了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+
+*****
+
+####  D.C.alFine  
+##### 25656#       发表于 2026-12-31 01:05
+
+<img src="https://img.stage1st.com/forum/202612/31/010510vez7u5wqcghhkw7n.jpg" referrerpolicy="no-referrer">
+
+<strong>09627fe0-2a6c-47df-9533-0709fb7f50d2.jpg</strong> (243.37 KB, 下载次数: 0)
+
+下载附件
+
+由手机上传
+2026-12-31 01:05 上传
+
+绷，感觉说不定可以从牢马那买数据(
+
