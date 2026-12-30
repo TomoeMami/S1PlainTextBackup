@@ -4624,3 +4624,50 @@ codex 找不到破甲，没法让5.6sol写小黄文，不爽！<img src="static/
 
 这东西不是做给别人玩的，自己最懂自己的xp
 
+
+*****
+
+####  洛拉斯  
+##### 25566#       发表于 2026-12-30 11:07
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70675467&amp;ptid=2275806" target="_blank">体制 发表于 2026-12-30 10:57</a>
+
+用你这想法做手游的很多，全部暴死了。
+
+你根本没关注现在国内卷的3d二次元手游是什么概念。</blockquote>
+现在3d手游自己做外观mod太简单了
+
+
+*****
+
+####  死神只爱吃苹果  
+##### 25567#       发表于 2026-12-30 11:11
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70675522&amp;ptid=2275806" target="_blank">洛拉斯 发表于 2026-12-30 11:07</a>
+
+现在3d手游自己做外观mod太简单了</blockquote>
+手游现在在逆向/自己+mod这块是个什么情况
+
+是本质上基于PC版本的手游客户端改的吗，还是手机上的直接拿来逆向/修改？
+
+*****
+
+####  qwased  
+##### 25568#       发表于 2026-12-30 11:11
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70675459&amp;ptid=2275806" target="_blank">xell2alex 发表于 2026-12-30 10:55</a>
+请教一下，反重力是不是没有原生的computer use能力？如果想实现这点有没有路径？能力过得去就行，不和code ...</blockquote>
+有吧，我看反重力里面甚至还专门弄了个负责cu的氢<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">不过我也没琢磨过
+
+
+*****
+
+####  med  
+##### 25569#       发表于 2026-12-30 11:13
+
+低估deepeseek了
+
+看了一下隔壁具身的博士用SAM+deepseek的api+一点点数据+一点点harness，也可以很流畅操作宇树给试管倒水这些操作了
+
+<img src="static/image/smiley/face2017/091.png" referrerpolicy="no-referrer"> deepseek给视觉的token还是有点少
+
