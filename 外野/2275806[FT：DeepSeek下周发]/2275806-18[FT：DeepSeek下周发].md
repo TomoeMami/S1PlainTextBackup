@@ -5016,3 +5016,22 @@ mmd 各种游戏已经有的动作模组移植之类的。
 
 — from Sony XQ-DQ54, Android 15, [S1 Next Goose](https://www.pgyer.com/GcUxKd4w) v4.1.1
 
+
+*****
+
+####  狭义文具爱好者  
+##### 25600#       发表于 2026-12-30 16:20
+
+阿里发了 qwen image 3.5 和一个 tts 模型
+
+
+*****
+
+####  leina0602  
+##### 25601#       发表于 2026-12-30 16:23
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70676670&amp;ptid=2275806" target="_blank">lilisipis 发表于 2026-12-30 14:47</a>
+
+产xp作品出来前脑子已经过了一遍，根本兴奋不起来。还是别人的有感觉。就像握几把别人的手和自己的手感觉不 ...</blockquote>
+还真是，跟挠痒痒一样，自己挠跟别人挠感觉完全不同
+
