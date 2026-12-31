@@ -6754,3 +6754,14 @@ astra6.3做项目还是太权威了，neon写代码还是不行，给6.3大人�
 
 现在有个挺火的rts Defilade也是等距视角, 虽然游戏本身一般, 但靠ai美术最终呈现的场面和视觉效果都很好
 
+
+*****
+
+####  colice  
+##### 25751#       发表于 2026-12-31 16:17
+
+害，别的地方还有点想法，地图那一块我确实没想法。<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+地图这一块我想说给个背景故事让AI去抽卡来着，没想到抽出来的卡都烂成那样，都给他参考样本了<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
+
+—— 来自 HUAWEI HBN-AL00, Android 16, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
