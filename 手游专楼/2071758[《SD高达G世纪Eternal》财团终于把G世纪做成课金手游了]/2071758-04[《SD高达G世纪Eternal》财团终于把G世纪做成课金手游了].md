@@ -1383,3 +1383,16 @@ EX boss关就可以看出这AI的傻逼程度了
 
 —— 来自 Xiaomi 23049RAD8C, Android 15, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
 
+
+*****
+
+####  电脑死机  
+##### 5140#       发表于 2026-12-31 08:47
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678809&amp;ptid=2071758" target="_blank">真贝尔奈普斯 发表于 2026-12-31 03:09</a>
+
+投降喵，打不过ex难度最后boss战，有必闪的技能就是不用
+
+—— 来自 Xiaomi 23049RAD8C, Android 15, 鹅球  ...</blockquote>
+刚过了，全家ur除了死骑基本都是1破，也一样过去了，1波死骑冲上去打残boss，2波下路3个双援护开路F91削血V2AB收人头，一个EX+地图炮收了露娜，3波上路1号位魔鬼高达很舒服，传说冲上来进了3双援护+1盾的kill zone随便打，下路1号位ssp v2ab，用ur V2AB和死骑轻松砸死废鸟，李疯子开sp癫婆机立功
+
