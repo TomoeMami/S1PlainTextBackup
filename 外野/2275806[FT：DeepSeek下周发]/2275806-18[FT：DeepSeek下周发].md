@@ -6533,3 +6533,13 @@ a/模型现在除了一发的面向行为艺术和面向个人用户的玩乐外
 ClaudeCode上传代码都跟Zcode什么坐一桌了，能混成现在这样互联网公敌的样子也是没谁了 ...</blockquote>
 未必能坐一桌，还有10个小时，万一唐圣发了旮旯码5.5呢<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  profr  
+##### 25729#       发表于 2026-12-31 14:00
+
+【【AI十项高难】GPT 6.3Astra：意气风发啊，做题龙！世上最不吃压力之AI，再过两代有望及格】[https://www.bilibili.com/video/B ... d451bc0dfcd3dcddbbb](https://www.bilibili.com/video/BV1FV2Sz6EJy?vd_source=1b47c862b24bcd451bc0dfcd3dcddbbb)
+
+这个十项高难方能瞥见6.3astra高智商的一角，不知国产模型哪家能率先在这个级别的难度上开花
+

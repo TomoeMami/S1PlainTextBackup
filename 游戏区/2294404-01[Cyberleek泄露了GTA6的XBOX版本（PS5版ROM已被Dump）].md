@@ -2861,3 +2861,11 @@ vodka跑路也正常吧
 差点的试试tequila或者vodka，画面没那么完美。 ...</blockquote>
 tequila好像剛出了1.0明天1.1,不知怎麼樣
 
+
+*****
+
+####  乔迪奥  
+##### 288#       发表于 2026-12-31 14:02
+
+<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">又有高手吗，，这周刚从lmb换成了龙舌兰，
+
