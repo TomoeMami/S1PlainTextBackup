@@ -6940,3 +6940,13 @@ glm和ds今年我觉得应该是内部技术路线遇到了一些难题导致下
 
 kimi3.2flash干起活儿来真实不错，说什么做什么，不跑偏
 
+
+*****
+
+####  mrkikokiko  
+##### 25770#       发表于 2026-12-31 20:20
+
+[https://github.com/pingdotgg/t3code/pull/69624](https://github.com/pingdotgg/t3code/pull/69624)
+
+今天t3code 合并了一个pr，是智谱实习生提的，pr里说是6.3写的，glm 5.5 review的<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
