@@ -19,3 +19,13 @@ PV2：[https://youtu.be/81NKxsWgdvM](https://youtu.be/81NKxsWgdvM)
 「宵物語 まよいスネイル」予告映像
 [https://youtu.be/HKoHrjF4JBg](https://youtu.be/HKoHrjF4JBg)
 
+
+*****
+
+####  KDConan  
+##### 1041#       发表于 2026-12-31 21:58
+
+物语居然有（像样的）背景了<img src="static/image/smiley/face2017/025.png" referrerpolicy="no-referrer">
+
+—— 来自 Xiaomi 24117RK2CC, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.3
+

@@ -1666,3 +1666,11 @@ EX boss关就可以看出这AI的傻逼程度了
 
 二周年能凑不到6W了<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  nagamasa  
+##### 5166#       发表于 2026-12-31 21:57
+
+突然反应过来，是GARNiDELiA版权问题只能播ed吗<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
