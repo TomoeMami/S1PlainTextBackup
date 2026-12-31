@@ -1522,3 +1522,14 @@ MuMu-20261230-224127-161.jpg
 
 最终成果540池
 
+
+*****
+
+####  alucardcz  
+##### 22068#       发表于 2026-12-31 14:29
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678579&amp;ptid=2084912" target="_blank">khxooo 发表于 2026-12-30 23:40</a>
+
+哪里狗了？？？？？？</blockquote>
+<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">都狗成天狗了   知道20个new的含金量有多高吗
+

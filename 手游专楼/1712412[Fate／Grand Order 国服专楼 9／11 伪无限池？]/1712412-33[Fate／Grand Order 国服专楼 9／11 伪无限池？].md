@@ -1672,3 +1672,13 @@ MuMu-20261228-000827-547.jpg
 
 推断依据是程序员才懒得加戏写码
 
+
+*****
+
+####  鸩Tsubasa  
+##### 48525#       发表于 2026-12-31 14:37
+
+bgo反正我是放一段时间不玩，再登上去抽一抽基本上几十抽就出货，大号冠呆保底了，又拿几年没登的小号上去30抽就出了<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">
+
+—— 来自 OPPO PKJ110, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
