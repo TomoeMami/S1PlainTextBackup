@@ -7307,3 +7307,18 @@ kimi k2.5和minimax m4的技术报告中的图被指出随机数造假<img src="
 
 不过也可能还是GLM5.4，只是统一把思维链藏了。
 
+
+*****
+
+####  warlock228  
+##### 25802#       发表于 2027-1-1 02:12
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70683156&amp;ptid=2275806" target="_blank">Tomorrow_D 发表于 2026-12-31 22:59</a>
+试了一下GPT，以前基本没用过，感觉GPT 6.3 Astra有点像那些自己会做题但是给别人讲不明白题的学霸
+
+让6.3  ...</blockquote>
+<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">6.3算好了，起码没有龙语，而且偶尔会突发恶疾说话很俏皮而且开始串
+你点下面哪那个6.2才是龙语集大成，真正的不知所云瞪大眼看都觉得一定是乱码
+
+其实还是可以在个性化给下一个默认使用eli5对我讲解的规定
+
