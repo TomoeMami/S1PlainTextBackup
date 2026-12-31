@@ -1655,3 +1655,62 @@ MuMu-20261230-224127-161.jpg
 由手机上传
 2026-12-31 22:41 上传
 
+
+*****
+
+####  alucardcz  
+##### 22078#       发表于 2026-12-31 22:53
+
+<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">橙子。。
+
+*****
+
+####  壳壳牛  
+##### 22079#       发表于 2026-12-31 22:53
+
+啊？为何？
+
+钱包...钱包要死了...
+
+*****
+
+####  Jamaisvu  
+##### 22080#       发表于 2026-12-31 22:53
+
+ 本帖最后由 Jamaisvu 于 2026-12-31 22:54 编辑 
+
+苍崎橙子来了！魔夜厨圆满了！
+
+<img src="https://img.stage1st.com/forum/202612/31/225439lbm0qmuzmqgh0676.png" referrerpolicy="no-referrer">
+
+<strong>IMG_20261231_225428.png</strong> (138.63 KB, 下载次数: 0)
+
+下载附件
+
+由手机上传
+2026-12-31 22:54 上传
+
+话说这脸好像眼镜斯卡哈啊233
+
+
+*****
+
+####  qixinno1  
+##### 22081#       发表于 2026-12-31 22:55
+
+<img src="static/image/smiley/face2017/002.png" referrerpolicy="no-referrer">没石头 随缘了
+
+*****
+
+####  xiongxingyu  
+##### 22082#       发表于 2026-12-31 22:55
+
+这个是真没想到，空境联动没来，Extra联动没来，魔夜联动没来，结果新年直接空降了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  Jamaisvu  
+##### 22083#       发表于 2026-12-31 22:55
+
+不知道橙子适不适合打冠位战，水摩根满绊后刚把120级有珠挂上去，别突然失业了...
+
