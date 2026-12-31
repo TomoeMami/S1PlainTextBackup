@@ -7058,3 +7058,18 @@ https://github.com/pingdotgg/t3code/pull/69624
 
 <img src="https://img.stage1st.com/forum/202612/31/215409ti6ti8j2jj22i72j.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  四氧化三铅  
+##### 25780#       发表于 2026-12-31 22:24
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70682742&amp;ptid=2275806" target="_blank">莱茵哈鲁特 发表于 2026-12-31 21:54</a>
+
+混元娘也转正了啊
+
+国内的模型还是挺跟时尚潮流的</blockquote>
+我的意见就是没活硬整，千问怎么说也是小模型的神，腾讯先把模型性能弄起来在争这些花活，否则只会给人感觉不务正业，全花在营销上了。
+
+<img src="static/image/smiley/face2017/049.png" referrerpolicy="no-referrer">
+
