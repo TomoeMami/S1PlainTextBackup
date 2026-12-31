@@ -1570,3 +1570,14 @@ EX boss关就可以看出这AI的傻逼程度了
 我只有两个齿轮，搞不了满破，打算搞个一破........命运和完美背包最好？</blockquote>
 <img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">给命运一个然后收手呗，贝利用开发机，留着齿轮等2周年吧
 
+
+*****
+
+####  洛克萨斯  
+##### 5158#       发表于 2026-12-31 17:53
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70680937&amp;ptid=2071758" target="_blank">plok201 发表于 2026-12-31 16:57</a>
+
+给命运一个然后收手呗，贝利用开发机，留着齿轮等2周年吧</blockquote>
+突了命运2，剩下等周年了，刚拿去打强敌来袭20层，输出确实高，完美背包给我最大印象不是输出，是硬度，好他妈硬，0破都能吃一堆伤害
+
