@@ -3812,3 +3812,14 @@ PS端被狂刷一星的游戏不多
 
 ----发送自 [STAGE1 App for Android.](http://stage1.5j4m.com/?1.52)
 
+
+*****
+
+####  flyzzhj  
+##### 402#       发表于 2026-12-31 11:34
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70679539&amp;ptid=2210361" target="_blank">八木爱月 发表于 2026-12-31 10:58</a>
+
+审判系列砍了 现在这个异于天堂又不知道反响如何 会不会出续作 极4不出的话难道出如龙9？  ...</blockquote>
+这个出完不出如龙9出什么？
+

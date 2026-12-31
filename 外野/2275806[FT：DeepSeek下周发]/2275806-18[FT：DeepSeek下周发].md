@@ -6208,3 +6208,15 @@ WorkBuddy能破甲吗？正好想汉化几个galgame
 —— 来自 鹅球 v4.1.4</blockquote>
 汉化galgame也不需要破甲，h场景先用机翻，然后让ai校对
 
+
+*****
+
+####  makourisu-2  
+##### 25698#       发表于 2026-12-31 11:30
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70679652&amp;ptid=2275806" target="_blank">olo12138 发表于 2026-12-31 11:22</a>
+WorkBuddy能破甲吗？正好想汉化几个galgame
+
+—— 来自 鹅球 v4.1.4</blockquote>
+你要是不担心数据安全的话，现在可以买个首月9.9的cherry studio包月，开启本地网关之后交给dsh用，说是额度等于80元谷价deepseek<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">我买来整理小说格式用了
+
