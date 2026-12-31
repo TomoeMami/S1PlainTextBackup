@@ -6243,3 +6243,14 @@ A社的思路很难以理解吗，怎么一堆人给他加戏，反蒸馏和各�
 
 —— 来自 [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
 
+
+*****
+
+####  fsckamui  
+##### 25701#       发表于 2026-12-31 12:02
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70679718&amp;ptid=2275806" target="_blank">间宮夏生 发表于 2026-12-31 11:41</a>
+
+A社的思路很难以理解吗，怎么一堆人给他加戏，反蒸馏和各种查账号，都是明牌的，尤其是反蒸馏，蒸馏本质上 ...</blockquote>
+“A是非常注重商业的公司”这是截至目前，2026年最好笑的笑话。本质宗教组织别用什么商业来洗地了
+
