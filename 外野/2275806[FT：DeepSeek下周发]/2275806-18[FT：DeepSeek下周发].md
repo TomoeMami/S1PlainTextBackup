@@ -6152,3 +6152,59 @@ GLM5.5正在X上疯狂造势，今天发布的概率很大
 
 好像说是k3.2flash只有335B，有点牛批啊
 
+
+*****
+
+####  makourisu-2  
+##### 25693#       发表于 2026-12-31 11:18
+
+WorkBuddy正在限时免费，hy4.1flash，ds4.1flash和glm5.3flash有个8小时周期的免费额度
+
+
+*****
+
+####  olo12138  
+##### 25694#       发表于 2026-12-31 11:22
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70679637&amp;ptid=2275806" target="_blank">makourisu-2 发表于 2026-12-31 11:18</a>
+WorkBuddy正在限时免费，hy4.1flash，ds4.1flash和glm5.3flash有个8小时周期的免费额度 ...</blockquote>
+WorkBuddy能破甲吗？正好想汉化几个galgame
+
+—— 来自 [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
+
+
+*****
+
+####  二十二颗牛油果  
+##### 25695#       发表于 2026-12-31 11:24
+
+qwen新出的image3.5也很顶
+
+感觉把刚冒头的muse image2给爆了
+
+简单测了下感觉在真实画面这一块是当前最强
+
+*****
+
+####  chuchoselph  
+##### 25696#       发表于 2026-12-31 11:25
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70679547&amp;ptid=2275806" target="_blank">飞剪号 发表于 2026-12-31 10:59</a>
+
+说明A/的护城河根本就只是一条小水沟，所以他们不仅害怕开源模型追上来，也害怕闭源模型追上来 ...</blockquote>
+他有个几把护城河，他就是单纯卡多罢了
+
+说难听点A÷明牌不爱招中国人，那技术落后很正常<img src="static/image/smiley/face2017/220.png" referrerpolicy="no-referrer">
+
+
+*****
+
+####  赤星ビスコ  
+##### 25697#       发表于 2026-12-31 11:26
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70679652&amp;ptid=2275806" target="_blank">olo12138 发表于 2026-12-31 11:22</a>
+WorkBuddy能破甲吗？正好想汉化几个galgame
+
+—— 来自 鹅球 v4.1.4</blockquote>
+汉化galgame也不需要破甲，h场景先用机翻，然后让ai校对
+
