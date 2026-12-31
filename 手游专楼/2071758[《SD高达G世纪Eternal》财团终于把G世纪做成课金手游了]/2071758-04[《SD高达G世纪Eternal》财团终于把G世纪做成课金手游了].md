@@ -1674,3 +1674,20 @@ EX boss关就可以看出这AI的傻逼程度了
 
 突然反应过来，是GARNiDELiA版权问题只能播ed吗<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  plok201  
+##### 5167#       发表于 2026-12-31 22:15
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70682613&amp;ptid=2071758" target="_blank">gpx234mqx 发表于 2026-12-31 21:24</a>
+
+44电光石火船即没hp回复也没en回复，太见鬼了
+
+15%减伤有毛病啊，根本没有用处 ...</blockquote>
+<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">应该是给PVP用的，PVP高星那些跑第一，加个减伤防止被反杀吧，反杀会死那些有回HP也没用
+
+可惜加那么点mp，没几台能用得上，真的得把资源留到周年池才行
+
+就命运2这强度，SF和IJ还有台迦楼罗肯定是大膨胀
+
