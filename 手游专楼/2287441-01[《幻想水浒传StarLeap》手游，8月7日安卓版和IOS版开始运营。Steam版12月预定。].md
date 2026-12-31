@@ -1107,3 +1107,13 @@ steam开服以后是互通吗还是独立的
 
 —— 來自 realme RMX5200, Android 16, [鵝球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
 
+
+*****
+
+####  真贝尔奈普斯  
+##### 97#       发表于 2026-12-31 10:55
+
+都12月最后一天了，有说要延期到什么时候么<img src="static/image/smiley/face2017/002.png" referrerpolicy="no-referrer">
+
+—— 来自 Xiaomi 23049RAD8C, Android 15, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
