@@ -6797,3 +6797,21 @@ glm5.5呢<img src="static/image/smiley/face2017/257.png" referrerpolicy="no-refe
 
 —— 来自 vivo V2505A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
 
+
+*****
+
+####  煙雲靉靆  
+##### 25755#       发表于 2026-12-31 17:17
+
+GLM5.5和DeepSeekV4.1Pro，俩滚木模型
+
+
+*****
+
+####  warlock228  
+##### 25756#       发表于 2026-12-31 17:23
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70680651&amp;ptid=2275806" target="_blank">gzGaryC 发表于 2026-12-31 15:47</a>
+codex的项目记忆具体是指什么</blockquote>
+就是个性化里面的codex记忆，不是chatGPT记忆，分开两个设置来的，项目又多又杂最好关掉codex记忆并点那个删除记忆按钮，长期单一类型的项目比如自媒体和办公出差不多东西的可以开，我这种搞单位的旧屎山什么软件在项目里头的还是关掉的好，怪不得前天我让重构个旧屎山然后astra动不动不停的对照验证边界不停的在转来转去烧了80%周额度测试demo写了4个一个程序本体界面功能都写不出来，后面让哈基米猫骑龙一鞭子下去半天就把重构第一版端上来了，要不是tibo天天重置我都要开骂了
+
