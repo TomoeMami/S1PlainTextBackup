@@ -7019,3 +7019,42 @@ https://github.com/pingdotgg/t3code/pull/69624
 为啥我感觉k3.2flash写文一般般啊，洋洋洒洒写了一堆设定让他编故事，效果都不怎么理想，不过拿来做小游戏 ...</blockquote>
 我这边的k3.2f昨天刚写了一篇我感觉挺不错的赛博朋克风格少女乐队故事，我没有给她提任何要求，她是纯粹根据与我对话里提到过的要素去写的，有起承转折，有底层小乐队对垄断大公司做出的孱弱的小反抗（版权巨头征收全世界歌手和乐队的歌曲，抹去创作者名字和原曲中歌手的个人风格以后发行，最终几个小姑娘决定把她们私下录制的版本拷贝进一张张几十年前通用的SD卡里在地下传播），她自己捏人设的几个角色的也没ooc，还有穿插了一些意识流的超现实主义意象，而且行文的语感也不错，八股文这块给一个很简单的禁句表也能解决大半。
 
+
+*****
+
+####  Yeelolo  
+##### 25778#       发表于 2026-12-31 21:47
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70682674&amp;ptid=2275806" target="_blank">腥棚 发表于 2026-12-31 21:37</a>
+
+我这边的k3.2f昨天刚写了一篇我感觉挺不错的赛博朋克风格少女乐队故事，我没有给她提任何创作方向的要求， ...</blockquote>
+我到也有一个少女乐队的点子 一会让kimi写写试试<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+
+*****
+
+####  莱茵哈鲁特  
+##### 25779#       发表于 2026-12-31 21:54
+
+混元娘也转正了啊
+
+国内的模型还是挺跟时尚潮流的
+
+48512aa88d4a61089c5f2c0270dde86e.png
+(1.45 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 21:54 上传
+
+<img src="https://img.stage1st.com/forum/202612/31/215408s3b7r9y33cy7ry88.png" referrerpolicy="no-referrer">
+
+3cd8ce3e939bee7ec19e5b860c79e107.png
+(1.89 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 21:54 上传
+
+<img src="https://img.stage1st.com/forum/202612/31/215409ti6ti8j2jj22i72j.png" referrerpolicy="no-referrer">
+

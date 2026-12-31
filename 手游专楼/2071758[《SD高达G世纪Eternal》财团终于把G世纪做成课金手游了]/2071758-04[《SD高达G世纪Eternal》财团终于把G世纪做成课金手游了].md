@@ -1656,3 +1656,13 @@ EX boss关就可以看出这AI的傻逼程度了
 
 先刷hard3做世界树吧
 
+
+*****
+
+####  blue321  
+##### 5165#       发表于 2026-12-31 21:50
+
+又没忍住，100抽抽完只有一个GSELF……
+
+二周年能凑不到6W了<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">
+
