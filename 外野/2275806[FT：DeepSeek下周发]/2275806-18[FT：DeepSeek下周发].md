@@ -6887,3 +6887,11 @@ glm和ds今年我觉得应该是内部技术路线遇到了一些难题导致下
 
 卧槽在豆包里把DS换成了KIMI，才发现原来这段时间DS免费用啊
 
+
+*****
+
+####  毒品  
+##### 25764#       发表于 2026-12-31 18:58
+
+<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer"> 3.2flash 搞瑟  瑟很不错啊，文笔和gemini有一拼，点子也不错
+
