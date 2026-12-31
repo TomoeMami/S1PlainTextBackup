@@ -13545,10 +13545,10 @@
     "update": false
   },
   "2288813": {
-    "totalreply": 52130,
+    "totalreply": 52155,
     "title": "[【B92】VUP综合讨论楼]",
     "newtitle": "[【B92】VUP综合讨论楼]",
-    "lastedit": 1798743484,
+    "lastedit": 1798744085,
     "category": "虚拟主播区专楼",
     "active": true,
     "update": false
@@ -15210,10 +15210,10 @@
     "update": false
   },
   "2271287": {
-    "totalreply": 387,
+    "totalreply": 388,
     "title": "[【2026】格斗游戏节奏楼]",
     "newtitle": "[【2026】格斗游戏节奏楼]",
-    "lastedit": 1798732087,
+    "lastedit": 1798743604,
     "category": "游戏区",
     "active": true,
     "update": false
@@ -15318,11 +15318,20 @@
     "update": false
   },
   "2297152": {
-    "totalreply": 41,
+    "totalreply": 42,
     "title": "[官方高清重置版终于被扫进历史垃圾堆]",
     "newtitle": "[官方高清重置版终于被扫进历史垃圾堆]",
-    "lastedit": 1798741565,
+    "lastedit": 1798743964,
     "category": "游戏区",
+    "active": true,
+    "update": false
+  },
+  "2297179": {
+    "totalreply": 42,
+    "title": "[你认为这一波人工智能发展浪潮的上限在哪]",
+    "newtitle": "[你认为这一波人工智能发展浪潮的上限在哪]",
+    "lastedit": 1798743605,
+    "category": "外野",
     "active": true,
     "update": false
   }
