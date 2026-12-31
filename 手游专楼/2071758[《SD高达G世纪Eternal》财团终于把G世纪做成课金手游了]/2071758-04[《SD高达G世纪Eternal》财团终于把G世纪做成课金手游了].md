@@ -1559,3 +1559,14 @@ EX boss关就可以看出这AI的傻逼程度了
 
 <img src="static/image/smiley/face2017/004.gif" referrerpolicy="no-referrer">刚自己没想法，只想要个命运2
 
+
+*****
+
+####  plok201  
+##### 5157#       发表于 2026-12-31 16:57
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70680745&amp;ptid=2071758" target="_blank">洛克萨斯 发表于 2026-12-31 16:07</a>
+
+我只有两个齿轮，搞不了满破，打算搞个一破........命运和完美背包最好？</blockquote>
+<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">给命运一个然后收手呗，贝利用开发机，留着齿轮等2周年吧
+
