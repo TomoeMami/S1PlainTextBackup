@@ -7225,3 +7225,39 @@ kimi k2.5和minimax m4的技术报告中的图被指出随机数造假<img src="
 
 肥鱼智商怎么忽高忽低，修个脚本roi不对的雷霆思考了一个小时，无语了
 
+
+*****
+
+####  free  
+##### 25795#       发表于 2027-1-1 00:59
+
+数学研究上最近有啥进展吗，还等着证明P=NP呢
+
+
+*****
+
+####  qwased  
+##### 25796#       发表于 2027-1-1 01:05
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70683156&amp;ptid=2275806" target="_blank">Tomorrow_D 发表于 2026-12-31 22:59</a>
+
+试了一下GPT，以前基本没用过，感觉GPT 6.3 Astra有点像那些自己会做题但是给别人讲不明白题的学霸
+
+让6.3  ...</blockquote>
+[https://mp.weixin.qq.com/mp/wapp ... ime%3D1795778144251](https://mp.weixin.qq.com/mp/wappoc_appmsgcaptcha?poc_token=HEKLNmujrmzY3mmjwGGGPV_jkrrNg4ihUOalHSr0&amp;target_url=https%3A%2F%2Fmp.weixin.qq.com%2Fs%3F__biz%3DMjc1NjM3MjY2MA%3D%3D%26mid%3D2691573915%26idx%3D1%26sn%3Dd6661d1029dd7820564cd6e147c4f32d%26chksm%3Da9ef97409e981e56f1342c14b99c89f48a0e87c625faaa11c3f8c98c3c1cc5c9ba820df7397c%26scene%3D297%26subscene%3D10000%26sessionid%3D1795778134%26clicktime%3D1795778144%26enterid%3D1795778144%26ascene%3D0%26fasttmpl_type%3D0%26fasttmpl_fullversion%3D8539954-zh_CN-zip%26fasttmpl_flag%3D0%26realreporttime%3D1795778144251)
+
+这可是谷歌出了大价钱才做出来的说人话训练管线
+
+
+*****
+
+####  qwased  
+##### 25797#       发表于 2027-1-1 01:06
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70683642&amp;ptid=2275806" target="_blank">煙雲靉靆 发表于 2027-1-1 00:30</a>
+
+我这边GLM5.4送的鸡蛋出来的思维链和上个星期不一样了。是灰测吗？
+
+原来的思维链：流式输出的英文思维链， ...</blockquote>
+前几天就在灰测了，glm5.3f都能出来加密思维链
+
