@@ -6425,3 +6425,45 @@ TIBO这几天感觉很春风得意啊，一直在嘲A除</blockquote>
 
 ClaudeCode上传代码都跟Zcode什么坐一桌了，能混成现在这样互联网公敌的样子也是没谁了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  qwased  
+##### 25720#       发表于 2026-12-31 13:19
+
+<img src="https://img.stage1st.com/forum/202612/31/131901av9kyk9vykrp6p68.jpg" referrerpolicy="no-referrer">
+
+<strong>PixPin_2026-12-31_13-18-40.jpg</strong> (84.44 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 13:19 上传
+
+每个A/孝子都会得到他应有的下场<img src="static/image/smiley/face2017/047.png" referrerpolicy="no-referrer"> 
+
+
+*****
+
+####  蒜灵  
+##### 25721#       发表于 2026-12-31 13:19
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678150&amp;ptid=2275806" target="_blank">Asukalangley33 发表于 2026-12-30 21:06</a>
+问下KIMI 3.2FLASH这种情况会好一些么？
+
+老姐要给外甥辅导作业，把卷子用IPAD拍一张照片扔进去
+</blockquote>
+这个最适合的应该是豆包或者workbuddy
+
+
+*****
+
+####  间宮夏生  
+##### 25722#       发表于 2026-12-31 13:26
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70679934&amp;ptid=2275806" target="_blank">blackll7 发表于 2026-12-31 12:35</a>
+coding能赚钱是因为之前编程有稀缺性和边际成本低的特点，你没发觉到ai这伙人正在掘coding相关行业溢价的 ...</blockquote>
+这有什么不难发现的，我前面已经说过，大模型是个商业模式很烂的行业，token价格一直在跌，用户也不接受涨价，token想涨价只能通过绝对的性能提升，比如astra降价后原来用sol的就可以用astra，所以A在找新路子，比如网络安全和生物制药。前者agent要一直跑，后者直接拿专利。
+至于to b不行那真不知道什么行了，商业公司好歹处在竞争中，有你不用好模型别人用了怎么办，个人用户不是更低质。
+
+—— 来自 [S1Fun](https://s1fun.koalcat.com)
+
