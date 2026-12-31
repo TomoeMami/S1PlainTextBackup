@@ -2897,3 +2897,16 @@ tequila好像剛出了1.0明天1.1,不知怎麼樣
 我最开始觉得LMB就能玩了，但是水的反射和移动视角时候的帧率还是不行，改成了tequila也没见多少改善，转动 ...</blockquote>
 4k 表现怎么样
 
+
+*****
+
+####  wthall  
+##### 292#       发表于 2026-12-31 14:59
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70680437&amp;ptid=2294404" target="_blank">山岚夜雨 发表于 2026-12-31 14:52</a>
+
+4k 表现怎么样</blockquote>
+4K30帧，x2帧生成，会有少数地方掉到58~59，不过体感还是非常稳，特别是画面转动时候的流畅感，不是LMB和tequila能比的，
+
+就是第一次打开游戏游戏会一直渲染着色器，这时候会一卡一卡的，直接关了游戏让他在后台工作就行了，等全部渲染好了，之后就不用等了
+

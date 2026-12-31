@@ -6589,3 +6589,47 @@ opus5.6什么德行我的判断没用，要付钱的企业主判断才有用，�
 
 —— 来自 [S1Fun](https://s1fun.koalcat.com)
 
+
+*****
+
+####  demonbane  
+##### 25735#       发表于 2026-12-31 15:04
+
+还重置啊？已被榨干的说
+
+
+*****
+
+####  mrkikokiko  
+##### 25736#       发表于 2026-12-31 15:06
+
+这么串，莫非真要发了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+a6ba2c507ea43ce1b6dbf379c96b1df1.jpg
+(4.63 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 15:05 上传
+
+<img src="https://img.stage1st.com/forum/202612/31/150523el3s5an3yhv24zbv.jpg" referrerpolicy="no-referrer">
+
+*****
+
+####  ycjiang1337  
+##### 25737#       发表于 2026-12-31 15:07
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70680485&amp;ptid=2275806" target="_blank">mrkikokiko 发表于 2026-12-31 15:06</a>
+
+这么串，莫非真要发了</blockquote>
+DS的人应该不知道智谱什么时候发吧
+
+*****
+
+####  lactone  
+##### 25738#       发表于 2026-12-31 15:07
+
+我感觉如果真的k3.2flash只有300多b的话，那说明kimi内部有个强pro做教师
+
+—— 来自 vivo V2505A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
+
