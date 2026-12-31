@@ -1097,3 +1097,13 @@ steam开服以后是互通吗还是独立的
 
 话说还有3天就2027了，说好的本月steam版怎么还不端上来？<img src="static/image/smiley/face2017/004.gif" referrerpolicy="no-referrer">
 
+
+*****
+
+####  琉歌  
+##### 96#       发表于 2026-12-31 09:39
+
+目前感觉EVENT RPG文案的笔力都还不错，每周没这个番追真的要退坑了<img src="static/image/smiley/face2017/002.png" referrerpolicy="no-referrer">
+
+—— 來自 realme RMX5200, Android 16, [鵝球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
