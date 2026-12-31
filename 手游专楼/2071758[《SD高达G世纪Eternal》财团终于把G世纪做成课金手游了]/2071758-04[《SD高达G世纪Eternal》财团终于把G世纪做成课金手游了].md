@@ -1551,3 +1551,11 @@ EX boss关就可以看出这AI的傻逼程度了
 不过Gself要配合贝利才强，而贝 ...</blockquote>
 我只有两个齿轮，搞不了满破，打算搞个一破........命运和完美背包最好？
 
+
+*****
+
+####  螺旋的小夜曲  
+##### 5156#       发表于 2026-12-31 16:41
+
+<img src="static/image/smiley/face2017/004.gif" referrerpolicy="no-referrer">刚自己没想法，只想要个命运2
+

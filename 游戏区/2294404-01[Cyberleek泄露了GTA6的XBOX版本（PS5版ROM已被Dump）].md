@@ -2910,3 +2910,14 @@ tequila好像剛出了1.0明天1.1,不知怎麼樣
 
 就是第一次打开游戏游戏会一直渲染着色器，这时候会一卡一卡的，直接关了游戏让他在后台工作就行了，等全部渲染好了，之后就不用等了
 
+
+*****
+
+####  山岚夜雨  
+##### 293#       发表于 2026-12-31 16:46
+
+ 本帖最后由 山岚夜雨 于 2026-12-31 16:47 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70680464&amp;ptid=2294404" target="_blank">wthall 发表于 2026-12-31 14:59</a>
+4K30帧，x2帧生成到60帧，会有少数地方掉到58~59，不过体感还是非常稳，特别是画面转动时候的流畅感，不是 ...</blockquote>
+除了内存我是 32g 别的配置和你一模一样，我用的是 vodka（新版），开到 dlss 质量常常玩半个小时显存一超就掉帧，看起来我该试试换启动器了 我每天都在问 ai 有没有更好的，ai 都建议说我这个已经说最优的不用换<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">
+
