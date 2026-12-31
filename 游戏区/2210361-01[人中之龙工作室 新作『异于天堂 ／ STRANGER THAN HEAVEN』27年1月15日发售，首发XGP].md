@@ -3839,3 +3839,17 @@ PS端被狂刷一星的游戏不多
 
 反正如龙正作是4年一作，理论上应该是28年出9，但是为了异于天堂今年本来应该有的龙组发布会没开，后年会不会有就不好说了
 
+
+*****
+
+####  duo_wolf  
+##### 405#       发表于 2026-12-31 19:08
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70679640&amp;ptid=2210361" target="_blank">黑上シグマ 发表于 2026-12-31 11:18</a>
+不做极4，可以换个名字做4IF啊，或者出个大道寺英杰传，不然那么多人抓进大道寺干嘛
+
+----发送自 STAGE1 A ...</blockquote>
+看你这一说我突然想到，这异于天堂最后大东真创立的别不是东城会而是大道寺哦<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+—— 来自 Sony XQ-DQ72, Android 15, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+

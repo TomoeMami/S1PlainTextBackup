@@ -6895,3 +6895,11 @@ glm和ds今年我觉得应该是内部技术路线遇到了一些难题导致下
 
 <img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer"> 3.2flash 搞瑟  瑟很不错啊，文笔和gemini有一拼，点子也不错
 
+
+*****
+
+####  无论东西  
+##### 25765#       发表于 2026-12-31 19:12
+
+3.2f文笔真行吗？感觉比氦还人机味重啊
+
