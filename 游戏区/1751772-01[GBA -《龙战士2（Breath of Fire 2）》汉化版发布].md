@@ -590,3 +590,11 @@ Master(必须打开)
 
 等个3和4的完全汉化  <img src="static/image/smiley/face2017/186.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  turtlejk  
+##### 53#       发表于 2027-1-1 04:41
+
+我超 经典 我也期待3和4的汉化
+
