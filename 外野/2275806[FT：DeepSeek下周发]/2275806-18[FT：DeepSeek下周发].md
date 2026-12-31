@@ -6958,3 +6958,45 @@ kimi3.2flash干起活儿来真实不错，说什么做什么，不跑偏
 
 自己搞的小游戏3D俯视角，让neon整了好久总是感觉不对劲，索性让小大M4试试，好像干得还不错。
 
+
+*****
+
+####  Yeelolo  
+##### 25772#       发表于 2026-12-31 20:54
+
+会不会有新年攻势
+
+*****
+
+####  soloviki  
+##### 25773#       发表于 2026-12-31 20:55
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70682375&amp;ptid=2275806" target="_blank">Yeelolo 发表于 2026-12-31 20:54</a>
+会不会有新年攻势</blockquote>
+1231不如0101好听是吧<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+—— 来自 [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.4-alpha
+
+*****
+
+####  shinjiikari  
+##### 25774#       发表于 2026-12-31 20:55
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70681338&amp;ptid=2275806" target="_blank">毒品 发表于 2026-12-31 18:58</a>
+
+3.2flash 搞瑟  瑟很不错啊，文笔和gemini有一拼，点子也不错</blockquote>
+真嘟假嘟，能上正太吗？不然我高低想试试<img src="static/image/smiley/face2017/213.gif" referrerpolicy="no-referrer">
+
+
+*****
+
+####  凤凰堂御前真章  
+##### 25775#       发表于 2026-12-31 20:56
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70682044&amp;ptid=2275806" target="_blank">mrkikokiko 发表于 2026-12-31 20:20</a>
+
+https://github.com/pingdotgg/t3code/pull/69624
+
+今天t3code 合并了一个pr，是智谱实习生提的，pr里说是6 ...</blockquote>
+更新了是GLM5.4
+
