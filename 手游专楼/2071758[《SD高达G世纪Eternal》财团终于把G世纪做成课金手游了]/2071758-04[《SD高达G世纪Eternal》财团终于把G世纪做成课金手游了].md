@@ -1612,3 +1612,39 @@ EX boss关就可以看出这AI的傻逼程度了
 —— 来自 realme RMX669 ...</blockquote>
 机体目前太少，手操都拿不到三星
 
+
+*****
+
+####  gpx234mqx  
+##### 5162#       发表于 2026-12-31 21:17
+
+海涅命运不错，扇形map
+
+就是射程只有4
+
+<img src="https://img.stage1st.com/forum/202612/31/211658fb0qhr20mmhq0o6b.png" referrerpolicy="no-referrer">
+
+<strong>IMG_0827.png</strong> (500.05 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 21:16 上传
+
+<img src="https://img.stage1st.com/forum/202612/31/211658y3vc3zcy5ytii62c.png" referrerpolicy="no-referrer">
+
+<strong>IMG_0826.png</strong> (379.05 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 21:16 上传
+
+
+*****
+
+####  gpx234mqx  
+##### 5163#       发表于 2026-12-31 21:24
+
+<blockquote>plok201 发表于 2026-12-31 13:29
+机体和机师强度值得一井，船倒是非常微妙，命运去王牌，面具坚牢，Gself有强击不说，下次直播池大概率专用 ...</blockquote>
+44电光石火船即没hp回复也没en回复，太见鬼了
+
