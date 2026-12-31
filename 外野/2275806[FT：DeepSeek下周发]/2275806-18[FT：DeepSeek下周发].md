@@ -7357,3 +7357,19 @@ kimi k2.5和minimax m4的技术报告中的图被指出随机数造假<img src="
 
 —— 来自 vivo V2505A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
 
+
+*****
+
+####  lubo  
+##### 25806#       发表于 2027-1-1 05:24
+
+<img src="https://img.stage1st.com/forum/202701/01/052314i8w747pn5fenv54l.png" referrerpolicy="no-referrer">
+
+<strong>376B1814A289884F421B8DEC631235D1.PNG</strong> (144.91 KB, 下载次数: 0)
+
+下载附件
+
+2027-1-1 05:23 上传
+
+grok发了，目前仅限200刀会员
+
