@@ -1614,3 +1614,44 @@ MuMu-20261230-224127-161.jpg
 中间的大翅膀是贝露丹蒂，最右边两个人挨得有点近，不知道是不是多人从者 ...</blockquote>
 左边那个应该是冥后。
 
+
+*****
+
+####  Jamaisvu  
+##### 22076#       发表于 2026-12-31 22:37
+
+<blockquote>khxooo 发表于 2026-12-31 22:32
+左边那个应该是冥后。</blockquote>
+
+<img src="https://img.stage1st.com/forum/202612/31/223529dudfj9nxqfssfq9f.png" referrerpolicy="no-referrer">
+
+<strong>1798727676770.png</strong> (147.91 KB, 下载次数: 0)
+
+下载附件
+
+由手机上传
+2026-12-31 22:35 上传
+
+看脚的话没有很像冥后的角色，可能立绘重画了，或者不同灵基站姿不同？
+
+
+*****
+
+####  Jamaisvu  
+##### 22077#       发表于 2026-12-31 22:41
+
+<blockquote>Jamaisvu 发表于 2026-12-31 22:30
+2027剪影，大概有八或九个人？
+
+中间的大翅膀是贝露丹蒂，最右边两个人挨得有点近，不知道是不是多人从者 ...</blockquote>
+贝露丹蒂右手边的是埃及猫神巴斯特。
+
+<img src="https://img.stage1st.com/forum/202612/31/224107x11ncbcucczzyta9.jpg" referrerpolicy="no-referrer">
+
+<strong>1798728040456.jpg</strong> (92.6 KB, 下载次数: 0)
+
+下载附件
+
+由手机上传
+2026-12-31 22:41 上传
+

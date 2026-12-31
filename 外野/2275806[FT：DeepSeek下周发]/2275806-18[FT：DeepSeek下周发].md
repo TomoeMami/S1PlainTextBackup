@@ -7073,3 +7073,26 @@ https://github.com/pingdotgg/t3code/pull/69624
 
 <img src="static/image/smiley/face2017/049.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  云卷花开  
+##### 25781#       发表于 2026-12-31 22:43
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70682942&amp;ptid=2275806" target="_blank">四氧化三铅 发表于 2026-12-31 22:24</a>
+莱茵哈鲁特 发表于 2026-12-31 21:54
+
+混元娘也转正了啊</blockquote>
+我们腾讯也有自己的罗福莉不是
+
+[Re:Source](https://stage1st.com/2b/thread-2275277-1-1.html)
+
+*****
+
+####  狭义文具爱好者  
+##### 25782#       发表于 2026-12-31 22:45
+
+年末了，最近在 Q 群也没少看到嘲笑年初 OpenClaw 潮的内容，但怎么说呢，我觉得一半一半吧。固然当时的养虾热造就的一系列乱状比如付费配置，不搞隔离很滑稽（抢着买小主机再涨了一年后都不算啥了），但是确实指的大方向不算错，特别在这个大睡时代，ai 十天半个月换一个版本的情况下，只是专业人士把个人项目卷没了。
+
+当时担心的点：所以你就全交给 ai，自己什么都不管？所以就大家都跟风基础了解都没有也要用？现在看来还都没太大毛病。
+
