@@ -1714,3 +1714,13 @@ MuMu-20261230-224127-161.jpg
 
 不知道橙子适不适合打冠位战，水摩根满绊后刚把120级有珠挂上去，别突然失业了...
 
+
+*****
+
+####  jackyhuang  
+##### 22084#       发表于 2026-12-31 23:04
+
+型月已经黔驴技穷了<img src="static/image/smiley/face2017/049.png" referrerpolicy="no-referrer">
+
+—— 来自 Sony XQ-FS72, Android 17, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.4-alpha
+

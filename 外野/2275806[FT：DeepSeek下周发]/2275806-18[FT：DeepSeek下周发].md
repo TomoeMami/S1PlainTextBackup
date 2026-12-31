@@ -7096,3 +7096,13 @@ https://github.com/pingdotgg/t3code/pull/69624
 
 当时担心的点：所以你就全交给 ai，自己什么都不管？所以就大家都跟风基础了解都没有也要用？现在看来还都没太大毛病。
 
+
+*****
+
+####  Tomorrow_D  
+##### 25783#       发表于 2026-12-31 22:59
+
+试了一下GPT，以前基本没用过，感觉GPT 6.3 Astra有点像那些自己会做题但是给别人讲不明白题的学霸<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+让GPT帮忙设计一些讲义，并针对一些已有讲义生成解析，结果比Neon差远了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
