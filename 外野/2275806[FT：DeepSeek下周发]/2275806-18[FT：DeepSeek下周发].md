@@ -7347,3 +7347,13 @@ kimi k2.5和minimax m4的技术报告中的图被指出随机数造假<img src="
 
 —— 来自 OnePlus PJZ110, Android 16, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.4-alpha
 
+
+*****
+
+####  lactone  
+##### 25805#       发表于 2027-1-1 05:11
+
+智谱还有脸在b站买热搜呢？
+
+—— 来自 vivo V2505A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
+
