@@ -6911,3 +6911,14 @@ glm和ds今年我觉得应该是内部技术路线遇到了一些难题导致下
 
 小大这搞得我都想续订了<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">但是虽然重置了好几次我觉得依旧不及哈基米耐用
 
+
+*****
+
+####  飞剪号  
+##### 25767#       发表于 2026-12-31 19:45
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70681628&amp;ptid=2275806" target="_blank">heemoon 发表于 2026-12-31 19:34</a>
+
+小大这搞得我都想续订了但是虽然重置了好几次我觉得依旧不及哈基米耐用</blockquote>
+小大的额度很不耐用，但它重置频繁啊
+
