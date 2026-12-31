@@ -7333,3 +7333,17 @@ kimi k2.5和minimax m4的技术报告中的图被指出随机数造假<img src="
 3.2flash 搞瑟  瑟很不错啊，文笔和gemini有一拼，点子也不错</blockquote>
 能破甲吗？<img src="static/image/smiley/face2017/042.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  squallx2  
+##### 25804#       发表于 2027-1-1 03:29
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70683818&amp;ptid=2275806" target="_blank">煙雲靉靆 发表于 2027-1-1 01:30</a>
+不知道是不是GLM5.5，但是感觉有点区。
+
+还是GLM5.4 风味的龟速雷霆大思考，有一轮长考居然思考了860秒， ...</blockquote>
+跑个3d任务就知道是不是5.5了
+
+—— 来自 OnePlus PJZ110, Android 16, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.4-alpha
+
