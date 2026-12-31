@@ -6673,3 +6673,34 @@ X上很多大V都跟进说建议关掉codex的项目记忆让astra表现更好
 
 —— 来自 HUAWEI HBN-AL00, Android 16, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
 
+
+*****
+
+####  gzGaryC  
+##### 25743#       发表于 2026-12-31 15:47
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70680502&amp;ptid=2275806" target="_blank">warlock228 发表于 2026-12-31 15:09</a>
+
+X上很多大V都跟进说建议关掉codex的项目记忆让astra表现更好</blockquote>
+codex的项目记忆具体是指什么
+
+*****
+
+####  zerona  
+##### 25744#       发表于 2026-12-31 15:47
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678773&amp;ptid=2275806" target="_blank">Yeelolo 发表于 2026-12-31 01:48</a>
+
+对于一些创作者来说 创作过程可能比成品更有意思 不过赚钱的话另说</blockquote>
+不是这意思。比如我知道的画本子的唯登诗树就是双眼出问题了，手术之后一只看不见，一只0.2 。常看的本子作者成这样了感觉还是挺唏嘘的。
+
+*****
+
+####  moekyo  
+##### 25745#       发表于 2026-12-31 15:49
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70680635&amp;ptid=2275806" target="_blank">colice 发表于 2026-12-31 15:44</a>
+
+在用Astra做一个RPG，其他的还能说修修补补，看情况改，但是大地图+城镇地图+室内地图总是做不好，要么太糙 ...</blockquote>
+[https://github.com/ninehills/three-map-builder](https://github.com/ninehills/three-map-builder)
+
