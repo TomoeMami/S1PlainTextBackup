@@ -1440,3 +1440,13 @@ EX boss关就可以看出这AI的傻逼程度了
 
 而且你游词条又经典乱填，纵横都把NT给没收了这又加了个赛克缪上去，那能不能把贝鲁利的NT还回来
 
+
+*****
+
+####  nagamasa  
+##### 5144#       发表于 2026-12-31 12:54
+
+卧槽30抽3台全一破了，开服玩到现在最狗的一次，现在要头疼抽不抽船了<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">
+
+——来自 [S1er 客户端](https://s1er.pages.dev)
+
