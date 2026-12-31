@@ -1792,3 +1792,14 @@ gpu是Adreno722
 
 之前没追更新 只下了初版的 有没有好心人给个最新的打包网盘
 
+
+*****
+
+####  月神侠  
+##### 78#         楼主| 发表于 2027-1-1 01:59
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70682340&amp;ptid=2296449" target="_blank">deadangel 发表于 2026-12-31 20:50</a>
+
+之前没追更新 只下了初版的 有没有好心人给个最新的打包网盘</blockquote>
+网盘还在，还可以下载
+
