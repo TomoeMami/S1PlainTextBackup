@@ -1969,3 +1969,49 @@ MuMu-20261231-233040-364.png
 
 一定是没单抽
 
+
+*****
+
+####  白金口袋  
+##### 22105#       发表于 2027-1-1 00:01
+
+新年快乐，橙子上来就大保底，2027真是开门大吉啊<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">
+
+
+*****
+
+####  rooarr  
+##### 22106#       发表于 2027-1-1 00:04
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70683433&amp;ptid=2084912" target="_blank">gpx234mqx 发表于 2026-12-31 23:53</a>
+看看X上好多单抽出货
+
+一定是没单抽</blockquote>
+都是欧洲人骗我石头，不能信
+
+—— 来自 [Dis 看帖](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2295217)
+
+*****
+
+####  quanlix  
+##### 22107#       发表于 2027-1-1 00:05
+
+这圣杯就不能白送吗，非得抽福袋才给，全是地雷
+
+
+*****
+
+####  angelooo  
+##### 22108#       发表于 2027-1-1 00:06
+
+1破这个卡面给我吓哭了
+
+小山你有病吧.jpg
+
+*****
+
+####  khxooo  
+##### 22109#       发表于 2027-1-1 00:06
+
+祝各位新年快乐，祝每位楼友都能像狗萌新那样呼符出货
+

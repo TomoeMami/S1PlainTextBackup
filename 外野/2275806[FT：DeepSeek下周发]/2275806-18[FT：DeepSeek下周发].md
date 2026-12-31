@@ -7140,3 +7140,28 @@ https://github.com/pingdotgg/t3code/pull/69624
 
 3.2的严肃中文写作水平感觉在4氢和GPT6.3中间，比4氢严谨比6.3说人话
 
+
+*****
+
+####  frankCC  
+##### 25787#       发表于 2026-12-31 23:59
+
+<img src="https://img.stage1st.com/forum/202612/31/235929zzgo3v7dj2ogeo6q.gif" referrerpolicy="no-referrer">
+
+<strong>x-nanajiang8888-2137784678798995625_under2mb.gif</strong> (1.87 MB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 23:59 上传
+
+
+*****
+
+####  杀人鲸  
+##### 25788#       发表于 2027-1-1 00:03
+
+祝看到这里的各位新年快乐，祝看到这里的各位身体健康，新年发大财，早日财务自由。
+也希望国产半导体能够早日突破，让大家可以用上新的各种优质模型。
+
+—— 来自 [S1Fun](https://s1fun.koalcat.com)
+
