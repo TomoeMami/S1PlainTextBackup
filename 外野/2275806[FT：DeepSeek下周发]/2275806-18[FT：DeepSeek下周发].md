@@ -7261,3 +7261,22 @@ kimi k2.5和minimax m4的技术报告中的图被指出随机数造假<img src="
 原来的思维链：流式输出的英文思维链， ...</blockquote>
 前几天就在灰测了，glm5.3f都能出来加密思维链
 
+
+*****
+
+####  阿刚  
+##### 25798#       发表于 2027-1-1 01:19
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70683395&amp;ptid=2275806" target="_blank">风尘遗梦 发表于 2026-12-31 23:44</a>
+
+3.2的严肃中文写作水平感觉在4氢和GPT6.3中间，比4氢严谨比6.3说人话</blockquote>
+<img src="static/image/smiley/face2017/044.png" referrerpolicy="no-referrer">哥们怎么写了一会像是脑子乱了一样，开始把思维链泄漏到文本输出里了，然后自己发现了又截断输出
+
+
+*****
+
+####  HazukiShion  
+##### 25799#       发表于 2027-1-1 01:21
+
+其实12月中旬我 Q 群里就有人灰到了，连感想和描述都差不多。
+

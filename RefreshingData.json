@@ -1251,10 +1251,10 @@
     "update": false
   },
   "1712412": {
-    "totalreply": 48530,
+    "totalreply": 48531,
     "title": "[Fate／Grand Order 国服专楼 9／11 伪无限池？]",
     "newtitle": "[Fate／Grand Order FGO国服专楼  12／10 Chaldea Burns Red]",
-    "lastedit": 1798729085,
+    "lastedit": 1798738086,
     "category": "手游专楼",
     "active": true,
     "update": false
@@ -6480,12 +6480,12 @@
     "update": false
   },
   "2140173": {
-    "totalreply": 1095,
+    "totalreply": 1096,
     "title": "[星之海洋 第二个故事R 11月2日发售，NS PS4 PS5 PC，支持中文]",
     "newtitle": "[星之海洋 第二个故事R 11月2日发售，NS PS4 PS5 PC，支持中文]",
-    "lastedit": 1777372933,
+    "lastedit": 1798737902,
     "category": "游戏区",
-    "active": false,
+    "active": true,
     "update": false
   },
   "2126152": {
@@ -12267,10 +12267,10 @@
     "update": false
   },
   "2265954": {
-    "totalreply": 25016,
+    "totalreply": 25018,
     "title": "[【明日方舟：终末地】情报汇总3号楼 本周五19：30「全面测试」前瞻特别节目]",
     "newtitle": "[【终末地：明日方舟】情报汇总3号楼 「穿越甚大蘑境与你相逢」版本现已开放]",
-    "lastedit": 1798734610,
+    "lastedit": 1798737965,
     "category": "手游专楼",
     "active": true,
     "update": false
@@ -12933,10 +12933,10 @@
     "update": false
   },
   "2275806": {
-    "totalreply": 25797,
+    "totalreply": 25799,
     "title": "[FT：DeepSeek下周发]",
     "newtitle": "[261111 Qwen4-Max-Preview 上线 ｜ 大模型讨论专楼]",
-    "lastedit": 1798736890,
+    "lastedit": 1798737731,
     "category": "外野",
     "active": true,
     "update": false
@@ -13059,10 +13059,10 @@
     "update": false
   },
   "2281194": {
-    "totalreply": 49155,
+    "totalreply": 49156,
     "title": "[【集中楼】百合&amp;泛百合讨论楼12.0]",
     "newtitle": "[【集中楼】百合&泛百合讨论楼12.0]",
-    "lastedit": 1798737486,
+    "lastedit": 1798737965,
     "category": "漫区",
     "active": true,
     "update": false
@@ -13545,10 +13545,10 @@
     "update": false
   },
   "2288813": {
-    "totalreply": 51948,
+    "totalreply": 51958,
     "title": "[【B92】VUP综合讨论楼]",
     "newtitle": "[【B92】VUP综合讨论楼]",
-    "lastedit": 1798737486,
+    "lastedit": 1798738086,
     "category": "虚拟主播区专楼",
     "active": true,
     "update": false
@@ -15273,10 +15273,10 @@
     "update": false
   },
   "2297177": {
-    "totalreply": 43,
+    "totalreply": 45,
     "title": "[写点乡镇青年这几年的相亲历程]",
     "newtitle": "[写点乡镇青年这几年的相亲历程]",
-    "lastedit": 1798734385,
+    "lastedit": 1798737731,
     "category": "外野",
     "active": true,
     "update": false
@@ -15287,6 +15287,15 @@
     "newtitle": "[年底把这段话发给最了解你的AI，你发了吗？]",
     "lastedit": 1798734388,
     "category": "外野",
+    "active": true,
+    "update": false
+  },
+  "2209116": {
+    "totalreply": 48,
+    "title": "[神乐钵 TV动画化 2027年4月]",
+    "newtitle": "[神乐钵 TV动画化 2027年4月]",
+    "lastedit": 1798738087,
+    "category": "漫区",
     "active": true,
     "update": false
   }
