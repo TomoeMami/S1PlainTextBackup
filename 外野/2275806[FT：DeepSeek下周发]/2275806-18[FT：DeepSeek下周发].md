@@ -6267,3 +6267,59 @@ A社的思路很难以理解吗，怎么一堆人给他加戏，反蒸馏和各�
 
 —— 来自 [S1Fun](https://s1fun.koalcat.com)
 
+
+*****
+
+####  zivilyn  
+##### 25703#       发表于 2026-12-31 12:30
+
+GPT又要重置了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  泰坦失足  
+##### 25704#       发表于 2026-12-31 12:31
+
+OpenAI明天又要重置了。现在的这几家AI巨头，AI Agent领域GPT又是最出名的，又靠重置搞宣传。也难怪国内大学生都在讨论怎么用GPT了。就算砍没了聊天的额度，狠狠来了一刀。用户的忠诚度也没掉太多。
+
+反观马首富的Grok，先是不差钱Grok/Cursor两边各自额度，然后是自研Grok+自建工厂宣布Token定价比别人都便宜，最后是那个1000美元包年的Grok会员 Bug。然后鸡蛋一停，忠实度归零了<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">。
+
+还有完全2B 2G端的Copilot，个人用户市场更是几乎没有。明明是我先来的
+
+*****
+
+####  zfy1989  
+##### 25705#       发表于 2026-12-31 12:31
+
+呃呃，深耕是指封禁账号的收益占到了总收益的 7%吗，那还是挺不错的
+
+—— 来自 HONOR PTP-AN70, Android 17, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.1-alpha
+
+
+*****
+
+####  辞冬  
+##### 25706#       发表于 2026-12-31 12:34
+
+又要开蹬了吗，这pro是真用不完，试着做游戏被自己无趣到了<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">
+
+*****
+
+####  大暴死  
+##### 25707#       发表于 2026-12-31 12:34
+
+依旧全坛最尊重A畜的用户<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+—— 来自 Xiaomi 25019PNF3C, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
+
+*****
+
+####  blackll7  
+##### 25708#       发表于 2026-12-31 12:35
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70679849&amp;ptid=2275806" target="_blank">间宮夏生 发表于 2026-12-31 12:15</a>
+和openai一比起来你就知道了，A一直在商业潜力大的领域深耕，算力扩张也不激进（今年扩张计划就低于实际 ...</blockquote>
+<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">coding能赚钱是因为之前编程有稀缺性和边际成本低的特点，你没发觉到ai这伙人正在掘coding相关行业溢价的根吗？to b，不过是上了一艘将沉的船罢了。
+
+—— 来自 OnePlus CPH2487, Android 16, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
