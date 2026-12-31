@@ -1776,3 +1776,11 @@ gpu是Adreno722
 这就是AI的意义，让我们实现小时候的梦想   </blockquote>
 这就是传火的意义啊，互联网精神，它又回来了<img src="static/image/smiley/face2017/138.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  974907370  
+##### 76#       发表于 2026-12-31 20:37
+
+大神能更新一下支持ios16吗🥹 
+

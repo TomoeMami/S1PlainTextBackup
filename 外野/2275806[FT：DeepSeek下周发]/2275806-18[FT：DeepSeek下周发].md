@@ -6950,3 +6950,11 @@ kimi3.2flash干起活儿来真实不错，说什么做什么，不跑偏
 
 今天t3code 合并了一个pr，是智谱实习生提的，pr里说是6.3写的，glm 5.5 review的<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  noneoneone  
+##### 25771#       发表于 2026-12-31 20:40
+
+自己搞的小游戏3D俯视角，让neon整了好久总是感觉不对劲，索性让小大M4试试，好像干得还不错。
+
