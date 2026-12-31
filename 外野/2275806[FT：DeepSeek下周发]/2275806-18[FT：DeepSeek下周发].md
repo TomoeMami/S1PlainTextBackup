@@ -7106,3 +7106,29 @@ https://github.com/pingdotgg/t3code/pull/69624
 
 让GPT帮忙设计一些讲义，并针对一些已有讲义生成解析，结果比Neon差远了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  frankCC  
+##### 25784#       发表于 2026-12-31 23:22
+
+防御龙真是防御性拉满，我让他优化一下一个项目的提示词，结果他给我从3500字优化成了2万字
+
+<img src="https://img.stage1st.com/forum/202612/31/232148ntfhwz2qwh81hi7k.png" referrerpolicy="no-referrer">
+
+<strong>image.png</strong> (5.38 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 23:21 上传
+
+然后原来你也知道自己啰嗦啊<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">
+
+
+*****
+
+####  毒品  
+##### 25785#       发表于 2026-12-31 23:24
+
+<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">3.2f登了一晚上，开始看还行，后面就沟通起来费劲了，注意力不太聚焦，得解释好多遍才能理解，gemini就没这个问题，不过写的也还行了，口味也挺重的，比起dp和gpt好多了，那俩是真教不会
+
