@@ -7322,3 +7322,14 @@ kimi k2.5和minimax m4的技术报告中的图被指出随机数造假<img src="
 
 其实还是可以在个性化给下一个默认使用eli5对我讲解的规定
 
+
+*****
+
+####  evaqyqx  
+##### 25803#       发表于 2027-1-1 02:20
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70681338&amp;ptid=2275806" target="_blank">毒品 发表于 2026-12-31 18:58</a>
+
+3.2flash 搞瑟  瑟很不错啊，文笔和gemini有一拼，点子也不错</blockquote>
+能破甲吗？<img src="static/image/smiley/face2017/042.png" referrerpolicy="no-referrer">
+
