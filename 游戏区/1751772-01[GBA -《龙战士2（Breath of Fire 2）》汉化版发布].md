@@ -582,3 +582,11 @@ Master(必须打开)
 
 感谢猫踢 感谢AI
 
+
+*****
+
+####  空枪  
+##### 52#       发表于 2027-1-1 04:23
+
+等个3和4的完全汉化  <img src="static/image/smiley/face2017/186.png" referrerpolicy="no-referrer">
+
