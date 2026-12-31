@@ -1567,3 +1567,50 @@ MuMu-20261230-224127-161.jpg
 
 必定NEW这个好，终于可以必定开图鉴了
 
+
+*****
+
+####  Jamaisvu  
+##### 22073#       发表于 2026-12-31 22:30
+
+<img src="https://img.stage1st.com/forum/202612/31/222958ef24uug4l6hj6frr.png" referrerpolicy="no-referrer">
+
+<strong>IMG_20261231_222924.png</strong> (171.24 KB, 下载次数: 0)
+
+下载附件
+
+由手机上传
+2026-12-31 22:29 上传
+
+2027剪影，大概有八或九个人？
+
+中间的大翅膀是贝露丹蒂，最右边两个人挨得有点近，不知道是不是多人从者。
+
+
+*****
+
+####  qixinno1  
+##### 22074#       发表于 2026-12-31 22:32
+
+<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">不知道为啥 第一眼看过去这个像红A
+
+<img src="https://img.stage1st.com/forum/202612/31/223235tnks8sssj18zsp7x.png" referrerpolicy="no-referrer">
+
+<strong>3U[VT7A`9TCTDAFVQ9}NMF4.png</strong> (4.03 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 22:32 上传
+
+*****
+
+####  khxooo  
+##### 22075#       发表于 2026-12-31 22:32
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70682984&amp;ptid=2084912" target="_blank">Jamaisvu 发表于 2026-12-31 22:30</a>
+
+2027剪影，大概有八或九个人？
+
+中间的大翅膀是贝露丹蒂，最右边两个人挨得有点近，不知道是不是多人从者 ...</blockquote>
+左边那个应该是冥后。
+
