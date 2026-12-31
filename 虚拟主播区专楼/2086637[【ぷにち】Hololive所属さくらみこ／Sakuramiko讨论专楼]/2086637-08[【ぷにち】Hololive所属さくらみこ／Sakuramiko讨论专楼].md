@@ -281,3 +281,62 @@ miko：完全感觉不到GTA6的线上模式要发布的样子<img src="static/i
 
 以及今年一整年没有提及赌马的任何话题，结果年底有马搞了一个大的又一发出名，她昨天说其实本来有马是要做直播的结果跟重要收录撞日程了所以没播，还说明年开始也要播赌马，突然就跨过这个心理门槛了
 
+
+*****
+
+####  holofan  
+##### 11813#       发表于 2026-12-31 13:05
+
+<img src="https://img.stage1st.com/forum/202612/31/125504riyl32il3appp60a.png" referrerpolicy="no-referrer">
+
+<strong>image.png</strong> (119.87 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 12:55 上传
+
+<img src="https://img.stage1st.com/forum/202612/31/125514s9qqjkwbweb32nlq.png" referrerpolicy="no-referrer">
+
+<strong>image.png</strong> (132.32 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 12:55 上传
+
+<img src="https://img.stage1st.com/forum/202612/31/125528eqzgyozm6eec33mc.png" referrerpolicy="no-referrer">
+
+<strong>image.png</strong> (129.15 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 12:55 上传
+
+<img src="https://img.stage1st.com/forum/202612/31/130533ex6xvxf3kwxduqz7.png" referrerpolicy="no-referrer">
+
+<strong>image.png</strong> (354.29 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 13:05 上传
+
+另外我回想了一下，包括20年之前已经删档的歌回直播在内，实际上这次应该是9年以来第一次顶着单窗最长录档时限连续12小时不停唱歌而且是彻夜直播，其实250万并不是什么特别重要的订阅节点非得这么拼命，我怀疑她可能更多只是找个机会趁年底好好回馈粉丝顺便测一下自己的嗓子极限，不过确实在holo内也是铁嗓级别了 敢连续不停唱一百首的直播目前为止只有azki做过，敢公开挑战这种极限项目首先已经对自己的身体和心理有足够的自信，其他人怕是想都不敢想的事
+
+今年确实有意思，到最后一天还在整大活
+
+*****
+
+####  holofan  
+##### 11814#       发表于 2026-12-31 20:30
+
+<img src="https://img.stage1st.com/forum/202612/31/202810dipic3x09idfc3di.png" referrerpolicy="no-referrer">
+
+<strong>image.png</strong> (138.65 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 20:28 上传
+
+今年更壮观了，专门为miko看日出而特地搭的私人观测台就有11个从南到北跨越了整个日本
+
+这下切台都切不过来了
+
