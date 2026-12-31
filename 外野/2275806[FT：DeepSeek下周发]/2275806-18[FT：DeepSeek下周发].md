@@ -6704,3 +6704,29 @@ codex的项目记忆具体是指什么
 在用Astra做一个RPG，其他的还能说修修补补，看情况改，但是大地图+城镇地图+室内地图总是做不好，要么太糙 ...</blockquote>
 [https://github.com/ninehills/three-map-builder](https://github.com/ninehills/three-map-builder)
 
+
+*****
+
+####  crow_wine  
+##### 25746#       发表于 2026-12-31 15:59
+
+感觉这个重置还会延长重置时间到来的，其实好像也没多赚，真正赚的大概只有中转站吧。plus可以用得比平时多，但是有5小时拦着。pro的不是超级重度用户很难蹬完，甚至你今天没蹬够一定的量，还是亏的
+
+
+*****
+
+####  blackll7  
+##### 25747#       发表于 2026-12-31 16:06
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70680502&amp;ptid=2275806" target="_blank">warlock228 发表于 2026-12-31 15:09</a>
+
+X上很多大V都跟进说建议关掉codex的项目记忆让astra表现更好</blockquote>
+<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">许愿强化过头了，专项任务反而锁死了专家路由范围降低了底模能力，非要说的话，最正确的用法确实是swarm it，不停地开新对话子对话完成单段任务。就是多少token你别问。
+
+*****
+
+####  赤星ビスコ  
+##### 25748#       发表于 2026-12-31 16:07
+
+做东西前，最好脑子里有成品的样子，让ai来实现。如果自己都不知道做成什么样，那只能指望ai读心了或者做出个平庸的东西
+
