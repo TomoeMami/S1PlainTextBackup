@@ -6575,3 +6575,17 @@ A÷的问题还是模型本身拉了，不然孝子还能多不少
 
 在我看来现在只要不是A/就可以被认为是友军。2027年期待国模越来越好，并期待O/和哈基米早日把A/干死。
 
+
+*****
+
+####  间宮夏生  
+##### 25734#       发表于 2026-12-31 14:51
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70680172&amp;ptid=2275806" target="_blank">mitzvah 发表于 2026-12-31 13:42</a>
+就现在opus5.6这德行你觉得它能有起色？
+
+企业之间还真不一定靠模型强弱竞争，靠的是信息差</blockquote>
+opus5.6什么德行我的判断没用，要付钱的企业主判断才有用，所以等一季度财报呗。还有，A即使今年企业份额连涨也没过半，我想完全绑定A的不多
+
+—— 来自 [S1Fun](https://s1fun.koalcat.com)
+

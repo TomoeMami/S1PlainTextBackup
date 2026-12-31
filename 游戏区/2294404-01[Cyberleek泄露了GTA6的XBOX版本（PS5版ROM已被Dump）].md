@@ -2887,3 +2887,13 @@ tequila好像剛出了1.0明天1.1,不知怎麼樣
 
 现在LMB和新版伏特加哪个更好？
 
+
+*****
+
+####  山岚夜雨  
+##### 291#       发表于 2026-12-31 14:52
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70680308&amp;ptid=2294404" target="_blank">wthall 发表于 2026-12-31 14:17</a>
+我最开始觉得LMB就能玩了，但是水的反射和移动视角时候的帧率还是不行，改成了tequila也没见多少改善，转动 ...</blockquote>
+4k 表现怎么样
+
