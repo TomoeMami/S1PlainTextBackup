@@ -6522,3 +6522,14 @@ a/模型现在除了一发的面向行为艺术和面向个人用户的玩乐外
 这有什么不难发现的，我前面已经说过，大模型是个商业模式很烂的行业，token价格一直在跌，用户也不接受 ...</blockquote>
 其实 claude code 自己才是 token 一路降价的最大推手吧
 
+
+*****
+
+####  litong  
+##### 25728#       发表于 2026-12-31 13:57
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70680057&amp;ptid=2275806" target="_blank">hugosol 发表于 2026-12-31 13:13</a>
+
+ClaudeCode上传代码都跟Zcode什么坐一桌了，能混成现在这样互联网公敌的样子也是没谁了 ...</blockquote>
+未必能坐一桌，还有10个小时，万一唐圣发了旮旯码5.5呢<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
