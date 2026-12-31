@@ -7195,3 +7195,13 @@ M4要开源了，deepseek你倒是来点动静啊<img src="static/image/smiley/f
 
 我自己的小项目本来想在今天公开的，结果最后时刻长测跑出一堆bug。希望能在假期结束前擦干净屁股弄出来吧<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  qz66618  
+##### 25792#       发表于 2027-1-1 00:25
+
+kimi k2.5和minimax m4的技术报告中的图被指出随机数造假<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+—— 来自 HUAWEI HBP-AL00, Android 12, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
