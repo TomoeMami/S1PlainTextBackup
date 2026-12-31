@@ -1724,3 +1724,66 @@ MuMu-20261230-224127-161.jpg
 
 —— 来自 Sony XQ-FS72, Android 17, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.4-alpha
 
+
+*****
+
+####  alucardcz  
+##### 22085#       发表于 2026-12-31 23:08
+
+这卡面。。。我看不懂（
+
+*****
+
+####  v22325  
+##### 22086#       发表于 2026-12-31 23:09
+
+<img src="https://img.stage1st.com/forum/202612/31/230853o18r8off516odz67.jpg" referrerpolicy="no-referrer">
+
+<strong>1000082832.jpg</strong> (280.39 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 23:08 上传
+
+30抽歪了尼莫
+
+*****
+
+####  kyonkoism  
+##### 22087#       发表于 2026-12-31 23:09
+
+这个雷霆2破笑死我了，何立绘，拉克丝吗哈哈哈哈哈哈
+
+
+*****
+
+####  qixinno1  
+##### 22088#       发表于 2026-12-31 23:10
+
+<img src="static/image/smiley/face2017/046.png" referrerpolicy="no-referrer">终于大保底的2026过去了 40抽
+
+<img src="https://img.stage1st.com/forum/202612/31/231039s3pv33v2rrulkfn3.png" referrerpolicy="no-referrer">
+
+<strong>image.png</strong> (393.52 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 23:10 上传
+
+*****
+
+####  壳壳牛  
+##### 22089#       发表于 2026-12-31 23:11
+
+我TM服了...还在歪常驻
+
+<img src="https://img.stage1st.com/forum/202612/31/231129esuooelhucj7lhhb.webp" referrerpolicy="no-referrer">" src="static/image/common/none.gif" referrerpolicy="no-referrer">
+
+<strong>me_ykrank_s1next_alpha_1798729888676_1.webp</strong> (309.4 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 23:11 上传
+
+—— 来自 [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.1-alpha
+
