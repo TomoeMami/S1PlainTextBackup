@@ -6231,3 +6231,15 @@ A社的思路很难以理解吗，怎么一堆人给他加戏，反蒸馏和各�
 
 —— 来自 [S1Fun](https://s1fun.koalcat.com)
 
+
+*****
+
+####  olo12138  
+##### 25700#       发表于 2026-12-31 11:52
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70679671&amp;ptid=2275806" target="_blank">赤星ビスコ 发表于 2026-12-31 11:26</a>
+汉化galgame也不需要破甲，h场景先用机翻，然后让ai校对</blockquote>
+最近的未成年锁有点严重，看见未成年相关词都会给我直接截断，dsh有破甲插件，WorkBuddy我还倒腾不来<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
+
+—— 来自 [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
+

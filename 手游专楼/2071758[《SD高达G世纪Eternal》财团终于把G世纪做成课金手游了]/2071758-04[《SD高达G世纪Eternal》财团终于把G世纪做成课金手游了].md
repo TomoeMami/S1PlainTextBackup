@@ -1404,3 +1404,27 @@ EX boss关就可以看出这AI的傻逼程度了
 
 开发狼王+UR三明，95%暴击率但是没有暴击，啊，重开<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  gpx234mqx  
+##### 5142#       发表于 2026-12-31 11:55
+
+20抽
+
+<img src="https://img.stage1st.com/forum/202612/31/115512gy1cl8ss1jdbakzb.png" referrerpolicy="no-referrer">
+
+<strong>IMG_0813.png</strong> (590.4 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 11:55 上传
+
+<img src="https://img.stage1st.com/forum/202612/31/115512drmz6mksrrmyj6z9.png" referrerpolicy="no-referrer">
+
+<strong>IMG_0816.png</strong> (635.01 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 11:55 上传
+
