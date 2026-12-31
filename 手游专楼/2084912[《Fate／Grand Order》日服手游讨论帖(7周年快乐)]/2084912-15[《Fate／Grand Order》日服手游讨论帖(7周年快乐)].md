@@ -1934,3 +1934,38 @@ MuMu-20261231-233040-364.png
 护符好啊</blockquote>
 <img src="static/image/smiley/face2017/254.png" referrerpolicy="no-referrer">狗萌新又单抽出货了
 
+
+*****
+
+####  alucardcz  
+##### 22102#       发表于 2026-12-31 23:50
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70683400&amp;ptid=2084912" target="_blank">qixinno1 发表于 2026-12-31 23:44</a>
+
+狗萌新又单抽出货了</blockquote>
+<img src="static/image/smiley/face2017/043.png" referrerpolicy="no-referrer">其实还歪了个南丁 萌新苦啊
+
+*****
+
+####  qixinno1  
+##### 22103#       发表于 2026-12-31 23:51
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70683423&amp;ptid=2084912" target="_blank">alucardcz 发表于 2026-12-31 23:50</a>
+
+其实还歪了个南丁 萌新苦啊</blockquote>
+<img src="static/image/smiley/face2017/254.png" referrerpolicy="no-referrer">诅咒你今年吃大保底
+
+
+*****
+
+####  gpx234mqx  
+##### 22104#       发表于 2026-12-31 23:53
+
+<blockquote>rooarr 发表于 2026-12-31 23:42
+海豹这么多，怎么就没有我一个
+
+—— 来自 Dis 看帖</blockquote>
+看看X上好多单抽出货
+
+一定是没单抽
+
