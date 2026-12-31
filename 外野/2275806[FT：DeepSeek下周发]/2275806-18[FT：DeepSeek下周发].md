@@ -6765,3 +6765,35 @@ astra6.3做项目还是太权威了，neon写代码还是不行，给6.3大人�
 
 —— 来自 HUAWEI HBN-AL00, Android 16, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
 
+
+*****
+
+####  cscbzcbz  
+##### 25752#       发表于 2026-12-31 17:13
+
+glm5.5呢<img src="static/image/smiley/face2017/257.png" referrerpolicy="no-referrer">
+
+[论坛助手,iPhone](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2029836)
+
+*****
+
+####  misuzu0723  
+##### 25753#       发表于 2026-12-31 17:14
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70680485&amp;ptid=2275806" target="_blank">mrkikokiko 发表于 2026-12-31 15:06</a>
+这么串，莫非真要发了</blockquote>
+旧聊天记录了，还是老头像
+
+—— 来自 vivo V2405A, Android 15, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
+*****
+
+####  lactone  
+##### 25754#       发表于 2026-12-31 17:15
+
+智谱好像一般晚上发模型
+
+国模里面好像就ds是北京时间，其它几家都爱美东时间发，不知道为啥
+
+—— 来自 vivo V2505A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
+

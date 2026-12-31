@@ -2921,3 +2921,14 @@ tequila好像剛出了1.0明天1.1,不知怎麼樣
 4K30帧，x2帧生成到60帧，会有少数地方掉到58~59，不过体感还是非常稳，特别是画面转动时候的流畅感，不是 ...</blockquote>
 除了内存我是 32g 别的配置和你一模一样，我用的是 vodka（新版），开到 dlss 质量常常玩半个小时显存一超就掉帧，看起来我该试试换启动器了 我每天都在问 ai 有没有更好的，ai 都建议说我这个已经说最优的不用换<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  binggo12  
+##### 294#       发表于 2026-12-31 17:10
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70680896&amp;ptid=2294404" target="_blank">山岚夜雨 发表于 2026-12-31 16:46</a>
+
+靠，除了内存我是 32g 别的配置和你一模一样，我用的是 vodka（新版），开到 dlss 质量常常玩半个小时显 ...</blockquote>
+直接用suspect 原生模式吧，之前我都不开光追，用这个开光追都比vodka帧数高，也没贴图糊的问题，就是你用mod比较麻烦，不过直接和ai说让他给你全部移植过去就行了
+
