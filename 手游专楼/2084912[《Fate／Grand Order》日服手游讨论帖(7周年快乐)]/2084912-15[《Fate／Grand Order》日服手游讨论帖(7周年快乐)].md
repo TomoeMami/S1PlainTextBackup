@@ -2068,3 +2068,77 @@ MuMu-20261231-231303-408.jpg
 
 真随机福袋出了水魔总，我还以为这福袋只会出普池和剧情限定的呢<img src="static/image/smiley/face2017/091.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  angelooo  
+##### 22113#       发表于 2027-1-1 00:06
+
+1破这个卡面给我吓哭了
+
+小山你有病吧.jpg
+
+*****
+
+####  khxooo  
+##### 22114#       发表于 2027-1-1 00:06
+
+祝各位新年快乐，祝每位楼友都能像狗萌新那样呼符出货
+
+*****
+
+####  zore  
+##### 22115#       发表于 2027-1-1 00:52
+
+这福袋不赖
+
+仇黑花水千星龙娘这必抽了吧
+
+*****
+
+####  khxooo  
+##### 22116#       发表于 2027-1-1 01:14
+
+第一个福袋最爽的是NEW到了水千利休，圆了梦了，第二个福袋也是无奈，羊弓、横飞姬随便来一个我也是非常爽的，谁知道来个水麻雀，三选二都不能中也是服了。必定NEW的是来了奶光，虽然是上古遗物，但起码也是NEW吗， 不是我会撕卡的那两个。
+
+MuMu-20261231-231718-711.jpg
+(464.16 KB, 下载次数: 0)
+
+下载附件
+
+2027-1-1 01:12 上传
+
+<img src="https://img.stage1st.com/forum/202701/01/011246t8kcp2228htfwjpw.jpg" referrerpolicy="no-referrer">
+
+MuMu-20261231-231207-021.jpg
+(461.87 KB, 下载次数: 0)
+
+下载附件
+
+2027-1-1 01:12 上传
+
+<img src="https://img.stage1st.com/forum/202701/01/011246pc4syhfgyic9sflh.jpg" referrerpolicy="no-referrer">
+
+MuMu-20261231-231303-408.jpg
+(479.21 KB, 下载次数: 0)
+
+下载附件
+
+2027-1-1 01:12 上传
+
+<img src="https://img.stage1st.com/forum/202701/01/011246svhtvzmsyo1tvamw.jpg" referrerpolicy="no-referrer">
+
+*****
+
+####  yangun22  
+##### 22117#       发表于 2027-1-1 01:32
+
+真随机福袋出了水魔总，我还以为这福袋只会出普池和剧情限定的呢<img src="static/image/smiley/face2017/091.png" referrerpolicy="no-referrer">
+
+*****
+
+####  克苏鲁系青骑士  
+##### 22118#       发表于 2027-1-1 06:48
+
+<img src="static/image/smiley/face2017/118.png" referrerpolicy="no-referrer">新年石居然出了，看来得课点福袋回个礼
+
