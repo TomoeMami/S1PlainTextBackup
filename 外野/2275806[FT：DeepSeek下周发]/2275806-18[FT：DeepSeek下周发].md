@@ -6730,3 +6730,27 @@ X上很多大V都跟进说建议关掉codex的项目记忆让astra表现更好</
 
 做东西前，最好脑子里有成品的样子，让ai来实现。如果自己都不知道做成什么样，那只能指望ai读心了或者做出个平庸的东西
 
+
+*****
+
+####  cody198879  
+##### 25749#       发表于 2026-12-31 16:12
+
+astra6.3做项目还是太权威了，neon写代码还是不行，给6.3大人审计下全是bug。果然只能做个写写文档，做做宣传的弄臣
+
+—— 来自 HONOR WKL-AN80, Android 17, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.4-alpha
+
+*****
+
+####  Sunyalche  
+##### 25750#       发表于 2026-12-31 16:13
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70680635&amp;ptid=2275806" target="_blank">colice 发表于 2026-12-31 15:44</a>
+
+在用Astra做一个RPG，其他的还能说修修补补，看情况改，但是大地图+城镇地图+室内地图总是做不好，要么太糙 ...</blockquote>
+2d和透视3d靠ai直出确实有点同质化, 个人感觉ai做3D等距视角的效果还不错
+
+之前游戏区有个做crpg的美术就挺对味的, 可以去找他取取经
+
+现在有个挺火的rts Defilade也是等距视角, 虽然游戏本身一般, 但靠ai美术最终呈现的场面和视觉效果都很好
+

@@ -1538,3 +1538,16 @@ EX boss关就可以看出这AI的傻逼程度了
 
 —— 来自 [S1Fun](https://s1fun.koalcat.com)
 
+
+*****
+
+####  洛克萨斯  
+##### 5155#       发表于 2026-12-31 16:07
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70680527&amp;ptid=2071758" target="_blank">plok201 发表于 2026-12-31 15:17</a>
+
+2个限定肯定值得齿轮，面具只能说其实在常驻里挺强的，去打PVP应该有奇效
+
+不过Gself要配合贝利才强，而贝 ...</blockquote>
+我只有两个齿轮，搞不了满破，打算搞个一破........命运和完美背包最好？
+
