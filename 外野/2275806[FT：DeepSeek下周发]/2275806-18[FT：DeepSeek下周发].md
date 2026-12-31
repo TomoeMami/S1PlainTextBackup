@@ -7132,3 +7132,11 @@ https://github.com/pingdotgg/t3code/pull/69624
 
 <img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">3.2f登了一晚上，开始看还行，后面就沟通起来费劲了，注意力不太聚焦，得解释好多遍才能理解，gemini就没这个问题，不过写的也还行了，口味也挺重的，比起dp和gpt好多了，那俩是真教不会
 
+
+*****
+
+####  风尘遗梦  
+##### 25786#       发表于 2026-12-31 23:44
+
+3.2的严肃中文写作水平感觉在4氢和GPT6.3中间，比4氢严谨比6.3说人话
+

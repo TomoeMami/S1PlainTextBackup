@@ -1859,3 +1859,78 @@ MuMu-20261231-233040-364.png
 
 6号复刻魔夜活动<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  alucardcz  
+##### 22096#       发表于 2026-12-31 23:39
+
+<img src="https://img.stage1st.com/forum/202612/31/233843h2zri1zkz1kywk1k.png" referrerpolicy="no-referrer">
+
+<strong>A4D778A631AB0A71B15594E2543A618F.png</strong> (575.04 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 23:38 上传
+
+护符好啊<img src="static/image/smiley/face2017/043.png" referrerpolicy="no-referrer">
+
+
+*****
+
+####  gpx234mqx  
+##### 22097#       发表于 2026-12-31 23:40
+
+<img src="https://img.stage1st.com/forum/202612/31/234002soa1a0ikpqkqqaqt.png" referrerpolicy="no-referrer">
+
+<strong>IMG_0835.png</strong> (971.99 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 23:40 上传
+
+3票子就出，今年不错
+
+果然单抽才是王道
+
+*****
+
+####  khxooo  
+##### 22098#       发表于 2026-12-31 23:40
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70683373&amp;ptid=2084912" target="_blank">alucardcz 发表于 2026-12-31 23:39</a>
+
+护符好啊</blockquote>
+狗萌新果然狗啊<img src="static/image/smiley/face2017/218.png" referrerpolicy="no-referrer">
+
+
+*****
+
+####  rooarr  
+##### 22099#       发表于 2026-12-31 23:42
+
+海豹这么多，怎么就没有我一个<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+—— 来自 [Dis 看帖](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2295217)
+
+
+*****
+
+####  qixinno1  
+##### 22100#       发表于 2026-12-31 23:44
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70683326&amp;ptid=2084912" target="_blank">khxooo 发表于 2026-12-31 23:29</a>
+
+？？？？？？？？？？？？</blockquote>
+<img src="static/image/smiley/face2017/046.png" referrerpolicy="no-referrer">还说你不狗
+
+*****
+
+####  qixinno1  
+##### 22101#       发表于 2026-12-31 23:44
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70683373&amp;ptid=2084912" target="_blank">alucardcz 发表于 2026-12-31 23:39</a>
+
+护符好啊</blockquote>
+<img src="static/image/smiley/face2017/254.png" referrerpolicy="no-referrer">狗萌新又单抽出货了
+
