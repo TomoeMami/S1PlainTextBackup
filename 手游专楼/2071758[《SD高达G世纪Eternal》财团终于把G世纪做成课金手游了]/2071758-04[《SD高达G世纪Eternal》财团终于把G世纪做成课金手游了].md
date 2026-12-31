@@ -1450,3 +1450,29 @@ EX boss关就可以看出这AI的傻逼程度了
 
 ——来自 [S1er 客户端](https://s1er.pages.dev)
 
+
+*****
+
+####  plok201  
+##### 5145#       发表于 2026-12-31 13:29
+
+机体和机师强度值得一井，船倒是非常微妙，命运去王牌，面具坚牢，Gself有强击不说，下次直播池大概率专用机和突破力二选一，去专用机队就好了
+
+主要是这技能太PVP了，这游戏PVP要求也就打个20W的事，电光火石大伙也不缺船可以用，机体都出了的话，除非船太少，要不可以战略性放弃<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">
+
+
+*****
+
+####  洛克萨斯  
+##### 5146#       发表于 2026-12-31 13:33
+
+<img src="static/image/smiley/face2017/245.png" referrerpolicy="no-referrer">三台机体有值得突破的么
+
+
+*****
+
+####  里村紅葉  
+##### 5147#       发表于 2026-12-31 13:36
+
+是不是拿了命运和刚自己这池子就完事了，还剩50抽不想往里丢了<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">
+

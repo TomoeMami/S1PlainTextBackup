@@ -6467,3 +6467,24 @@ coding能赚钱是因为之前编程有稀缺性和边际成本低的特点，�
 
 —— 来自 [S1Fun](https://s1fun.koalcat.com)
 
+
+*****
+
+####  间宮夏生  
+##### 25723#       发表于 2026-12-31 13:28
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70679966&amp;ptid=2275806" target="_blank">mitzvah 发表于 2026-12-31 12:45</a>
+a/模型现在除了一发的面向行为艺术和面向个人用户的玩乐外，无论是严肃研究还是大型企业的商业服务基本都 ...</blockquote>
+看一季度财报呗，而且你觉得OG提供的企业服务和A有本质区别？
+
+—— 来自 [S1Fun](https://s1fun.koalcat.com)
+
+
+*****
+
+####  赤星ビスコ  
+##### 25724#       发表于 2026-12-31 13:34
+
+讲道理，有点安全意识的用claude的企业也是用aws的bedrock类似这种云平台部署
+而且相比于c端用户来说，b端市场到底有多大也不好说，还是企业内部用户使用居多吧。真的企业再对外提供给用户的反而是各种自部署开源模型，不然也用不起
+
