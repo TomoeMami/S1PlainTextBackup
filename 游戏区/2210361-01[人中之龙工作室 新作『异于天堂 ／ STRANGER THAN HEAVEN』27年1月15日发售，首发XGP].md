@@ -3752,3 +3752,16 @@ PS端被狂刷一星的游戏不多
 
 啥时候让龙司打赢复活赛啊<img src="static/image/smiley/face2017/034.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  flyzzhj  
+##### 397#       发表于 2026-12-31 08:19
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70676745&amp;ptid=2210361" target="_blank">szz131061 发表于 2026-12-30 15:00</a>
+
+地图比较容易想到吧，如龙花了0-8九代的时间应该一共就做了神室町、苍天堀、横滨和夏威夷四个大地图？这 ...</blockquote>
+苍天堀感觉并不大，看起来也就6代广岛的水平
+
+夏威夷和横滨感觉是真的大...
+
