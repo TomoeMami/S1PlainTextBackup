@@ -1825,3 +1825,37 @@ MuMu-20261230-224127-161.jpg
 
 有珠人特攻，橙子天特攻，完美避开所罗门这个地属性...
 
+
+*****
+
+####  khxooo  
+##### 22093#       发表于 2026-12-31 23:29
+
+？？？？？？？？？？？？
+
+MuMu-20261231-233040-364.png
+(434.63 KB, 下载次数: 0)
+
+下载附件
+
+2026-12-31 23:29 上传
+
+<img src="https://img.stage1st.com/forum/202612/31/232935sch2jkdmj0zbehe3.png" referrerpolicy="no-referrer">
+
+*****
+
+####  rooarr  
+##### 22094#       发表于 2026-12-31 23:31
+
+连new3个五星枪，27年有福了<img src="static/image/smiley/face2017/254.png" referrerpolicy="no-referrer">
+
+—— 来自 [Dis 看帖](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2295217)
+
+
+*****
+
+####  DARKGRAY  
+##### 22095#       发表于 2026-12-31 23:35
+
+6号复刻魔夜活动<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
