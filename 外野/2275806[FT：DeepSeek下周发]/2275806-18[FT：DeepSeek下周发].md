@@ -6649,3 +6649,27 @@ X上很多大V都跟进说建议关掉codex的项目记忆让astra表现更好
 
 我一直认为token将变成水电网一类基础设施的，既然变为基础设施，那必然是平价的，国家电网去年毛利润率6.6%，净利润2%，A/不贩卖他的赎罪券，靠这个利润率怎么能支撑起它的市值的？
 
+
+*****
+
+####  zerona  
+##### 25741#       发表于 2026-12-31 15:42
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678944&amp;ptid=2275806" target="_blank">dreamenory 发表于 2026-12-31 07:36</a>
+
+本子画师也没那么死板…
+
+（artist:nanao）就被发现画了6个指头</blockquote>
+以后估计会更多吧。应用下载榜排前几位的app。像这个六指问题就该打板子了，提供情绪价值都不人工检查一下。
+
+
+*****
+
+####  colice  
+##### 25742#       发表于 2026-12-31 15:44
+
+在用Astra做一个RPG，其他的还能说修修补补，看情况改，但是大地图+城镇地图+室内地图总是做不好，要么太糙要么同质化严重。
+想问下做地图有什么好的办法或者工具吗，还是得给AI一个基本示意图再让它生成？<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
+
+—— 来自 HUAWEI HBN-AL00, Android 16, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+

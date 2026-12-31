@@ -1528,3 +1528,13 @@ EX boss关就可以看出这AI的傻逼程度了
 
 不过Gself要配合贝利才强，而贝利还有个就业是去开ssp的完美背包
 
+
+*****
+
+####  安广多惠子  
+##### 5154#       发表于 2026-12-31 15:39
+
+<img src="static/image/smiley/face2017/002.png" referrerpolicy="no-referrer">前100抽1鳥2貝還不錯，後200抽只有2ur吐了，井一個姐姐走了
+
+—— 来自 [S1Fun](https://s1fun.koalcat.com)
+
