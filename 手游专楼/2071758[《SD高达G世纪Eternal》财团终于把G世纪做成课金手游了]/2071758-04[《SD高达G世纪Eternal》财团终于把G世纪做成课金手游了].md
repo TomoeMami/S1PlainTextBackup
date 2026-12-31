@@ -1599,3 +1599,16 @@ EX boss关就可以看出这AI的傻逼程度了
 
 —— 来自 realme RMX6699, Android 16, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.4-alpha
 
+
+*****
+
+####  洛克萨斯  
+##### 5161#       发表于 2026-12-31 18:39
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70681226&amp;ptid=2071758" target="_blank">冰风血羽 发表于 2026-12-31 18:28</a>
+
+这刚自己剧本怎么最后给你个25W关卡，开发完美背包一台还要10个碎片，扎啤吧卧槽
+
+—— 来自 realme RMX669 ...</blockquote>
+机体目前太少，手操都拿不到三星
+
