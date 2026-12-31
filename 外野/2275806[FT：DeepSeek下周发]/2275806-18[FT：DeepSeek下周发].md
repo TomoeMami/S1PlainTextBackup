@@ -6922,3 +6922,13 @@ glm和ds今年我觉得应该是内部技术路线遇到了一些难题导致下
 小大这搞得我都想续订了但是虽然重置了好几次我觉得依旧不及哈基米耐用</blockquote>
 小大的额度很不耐用，但它重置频繁啊
 
+
+*****
+
+####  heemoon  
+##### 25768#       发表于 2026-12-31 19:57
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70681734&amp;ptid=2275806" target="_blank">飞剪号 发表于 2026-12-31 19:45</a>
+小大的额度很不耐用，但它重置频繁啊</blockquote>
+反正我现在119这个档位是完全不够用，除非常态化每周重置2次，这样性价比才可能比得上哈基米
+
