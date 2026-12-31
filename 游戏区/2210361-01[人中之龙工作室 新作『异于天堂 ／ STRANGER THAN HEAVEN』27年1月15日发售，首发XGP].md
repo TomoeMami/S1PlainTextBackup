@@ -3778,3 +3778,16 @@ PS端被狂刷一星的游戏不多
 
 ----发送自 [STAGE1 App for Android.](http://stage1.5j4m.com/?1.52)
 
+
+*****
+
+####  八木爱月  
+##### 399#       发表于 2026-12-31 10:58
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70679120&amp;ptid=2210361" target="_blank">黑上シグマ 发表于 2026-12-31 09:07</a>
+
+极3发售之前就说了，不会有极4
+
+----发送自 STAGE1 App for Android.</blockquote>
+审判系列砍了 现在这个异于天堂又不知道反响如何 会不会出续作 极4不出的话难道出如龙9？ 
+
