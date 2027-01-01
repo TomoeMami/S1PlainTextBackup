@@ -8336,3 +8336,16 @@ pi-roam真的很好玩，求求你们都去玩
 这几天Tibo送的额度一半都花在搭pi-roam的基建上，现在弄了tailscale远 ...</blockquote>
 roam 不是自带 radius 吗，不需要折腾 tailscale
 
+
+*****
+
+####  来都来了  
+##### 25889#       发表于 2027-1-2 02:49
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70686943&amp;ptid=2275806" target="_blank">qwased 发表于 2027-1-1 20:28</a>
+
+你问问肥鱼就知道了，我刚装上那会烧了1亿token的0731和两三千万的0813收尾才做好删除会话的插件
+
+这么个 ...</blockquote>
+几个月前我第一次用 DSH，自己做的第一个插件就是删除会话用的。虽然 DSH 每升一次，我这个插件都要炸一次，但是确实是一直可以删的。<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
