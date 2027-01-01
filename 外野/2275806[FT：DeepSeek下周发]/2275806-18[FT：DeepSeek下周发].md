@@ -7927,3 +7927,23 @@ Hugging Face 团队开源的 Pi Agent 扩展，从 2.8TB harness 轨迹分 ...</
 这个插件成功率提升有点水分，里面对比的pi是1.2，现在pi已经更新到1.12了，很多提示词优化和工具结果优 ...</blockquote>
 思路还是可以参考的吧，文章里面都有提到是有水分的
 
+
+*****
+
+####  lubo  
+##### 25857#       发表于 2027-1-1 18:38
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70686374&amp;ptid=2275806" target="_blank">moekyo 发表于 2027-1-1 18:21</a>
+
+思路还是可以参考的吧，文章里面都有提到是有水分的</blockquote>
+
+<img src="https://img.stage1st.com/forum/202701/01/183612m9d8936rrz97o34f.png" referrerpolicy="no-referrer">
+
+<strong>截屏2027-01-01 18.34.56.png</strong> (580.26 KB, 下载次数: 0)
+
+下载附件
+
+2027-1-1 18:36 上传
+
+我测试过没什么收益
+
