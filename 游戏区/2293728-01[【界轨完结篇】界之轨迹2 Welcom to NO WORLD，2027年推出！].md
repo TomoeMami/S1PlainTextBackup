@@ -3934,3 +3934,26 @@ falcom新年寄语：
 
 这不日本人套话吗，啥都是好评发售中
 
+
+*****
+
+####  alucardcz  
+##### 401#       发表于 2027-1-1 12:44
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70684693&amp;ptid=2293728" target="_blank">雷鸣电闪 发表于 2027-1-1 10:53</a>
+
+falcom新年寄语：
+
+2027年は『英雄伝説 界の軌跡Ⅱ -Welcome to NO WORLD-』を発売予定！</blockquote>
+<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">想想闪2黎2怎么说的
+
+*****
+
+####  alucardcz  
+##### 402#       发表于 2027-1-1 12:45
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70684672&amp;ptid=2293728" target="_blank">tmmd 发表于 2027-1-1 10:48</a>
+
+难道学某些公司 一下子给很多角色或可能性都配了  但是要根据最终敲定的剧情走向具体采用哪些段?falcom没 ...</blockquote>
+<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">梦里什么时候都有 但至今全语音都做不到的公司配吗
+

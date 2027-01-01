@@ -1791,3 +1791,14 @@ plok201 发表于 2026-12-31 16:57给命运一个然后收手呗，贝利用开�
 
 新年新气象~船就差 3 艘了
 
+
+*****
+
+####  demon6666  
+##### 5178#       发表于 2027-1-1 12:44
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70684946&amp;ptid=2071758" target="_blank">captoon 发表于 2027-1-1 12:24</a>
+
+新年新气象~船就差 3 艘了</blockquote>
+牛逼<img src="static/image/smiley/face2017/101.png" referrerpolicy="no-referrer">
+
