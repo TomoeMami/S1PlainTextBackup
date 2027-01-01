@@ -8349,3 +8349,26 @@ roam 不是自带 radius 吗，不需要折腾 tailscale
 这么个 ...</blockquote>
 几个月前我第一次用 DSH，自己做的第一个插件就是删除会话用的。虽然 DSH 每升一次，我这个插件都要炸一次，但是确实是一直可以删的。<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  lambl  
+##### 25890#       发表于 2027-1-2 02:59
+
+删除会话有现成的插件，我想要的是删对话里的记录的，像gemini之类的都支持的，结果说做不到，不支持。
+
+
+*****
+
+####  hugosol  
+##### 25891#       发表于 2027-1-2 03:04
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70688195&amp;ptid=2275806" target="_blank">来都来了 发表于 2027-1-2 02:46</a>
+
+roam 不是自带 radius 吗，不需要折腾 tailscale</blockquote>
+反正在pi-roam上做个tailscale插件也就一句话的事而已<img src="static/image/smiley/face2017/066.png" referrerpolicy="no-referrer">
+
+pi-roam比起pi是又一次大脑升级了，这次数据库啊，UI啊什么的都不需要自己考虑了，全都有内置方案，你就说你想要什么，两分钟后直接就出来了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+现在最大的问题还是这玩意的框架太自由了，做出来怎么样都能跑，但问题是每次都不一样，多抽几次卡才知道“啥，原来还能这样”
+
