@@ -8372,3 +8372,18 @@ pi-roam比起pi是又一次大脑升级了，这次数据库啊，UI啊什么的
 
 现在最大的问题还是这玩意的框架太自由了，做出来怎么样都能跑，但问题是每次都不一样，多抽几次卡才知道“啥，原来还能这样”
 
+
+*****
+
+####  qwased  
+##### 25892#       发表于 2027-1-2 03:22
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70687124&amp;ptid=2275806" target="_blank">lactone 发表于 2027-1-1 21:02</a>
+
+哪里能测这个1224？我zcode顶级plan也不行？
+
+而且按照这个名称，更像是flash</blockquote>
+用官方套餐填glm-x-preview-1224
+
+有的人能用，大部分人都显示没有使用资格
+
