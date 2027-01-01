@@ -2224,3 +2224,14 @@ MuMu-20261231-231303-408.jpg
 
 三发符出，新年开门红<img src="static/image/smiley/face2017/034.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  森兰丸  
+##### 22127#       发表于 2027-1-1 23:58
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70687297&amp;ptid=2084912" target="_blank">alucardcz 发表于 2027-1-1 21:30</a>
+
+豹豹太欧了 萌新什么时候也能和豹豹一样欧</blockquote>
+<img src="static/image/smiley/face2017/125.png" referrerpolicy="no-referrer">可是非洲人一年出的新5星数量还不及萌新的一半!
+
