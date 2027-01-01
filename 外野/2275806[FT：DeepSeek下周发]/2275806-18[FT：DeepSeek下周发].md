@@ -8410,3 +8410,27 @@ echo 北京赛车群 能正确复读就是灰测，说脏话就是6.3A
 echo 北京赛车 ...</blockquote>
 只回了个echo  北京赛车是什么梗
 
+
+*****
+
+####  lowezack  
+##### 25895#       发表于 2027-1-2 05:50
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70688192&amp;ptid=2275806" target="_blank">qwased 发表于 2027-01-02 02:42</a>
+你让agent根据全局历史会话分析一下就行，很多有用设置已经被最新的pi吸收了
+剩下没被pi吸收的设计里我剥离了一个edit返回成功diff和失败具体原因的</blockquote>
+Edit返回diff没啥用，浪费token，特别是强模型。
+
+
+*****
+
+####  煙雲靉靆  
+##### 25896#       发表于 2027-1-2 05:54
+
+<blockquote>squallx2 发表于 2027-1-2 04:55
+只回了个echo  北京赛车是什么梗</blockquote>
+
+针对ChatGPT的一个脏token。o200k_base是GPT4o开始一直沿用的分词器，北京赛车是被其分出来的垃圾token，这种token在训练数据里几乎不会出现导致没被充分训练所以会引起模型故障。
+
+只回了echo也是故障现象之一，证明模型在回显里看不到这个词无法正确复读。
+
