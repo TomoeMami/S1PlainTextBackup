@@ -1817,3 +1817,16 @@ blue321 发表于 2027-1-1 10:27@洛克萨斯 实战拿gself去推图，开了�
 
 ----发送自 [HONOR AGT-AN00,Android 15](http://stage1.5j4m.com/?1.52)
 
+
+*****
+
+####  洛克萨斯  
+##### 5180#       发表于 2027-1-1 13:51
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70684598&amp;ptid=2071758" target="_blank">blue321 发表于 2027-1-1 10:27</a>
+
+@洛克萨斯 
+
+实战拿gself去推图，开了技能后肉得不行机体加上3动机师真的很爽，多挨这一两枪手感真的很不一 ...</blockquote>
+<img src="static/image/smiley/face2017/245.png" referrerpolicy="no-referrer">我现在比较纠结是要不要给g本我喂一个齿轮
+

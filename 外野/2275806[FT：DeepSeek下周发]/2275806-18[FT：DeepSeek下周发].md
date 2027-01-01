@@ -7706,3 +7706,16 @@ https://github.com/huggingface/oppi
 Hugging Face 团队开源的 Pi Agent 扩展，从 2.8TB harness 轨迹分 ...</blockquote>
 名字起得不错
 
+
+*****
+
+####  harry3  
+##### 25837#       发表于 2027-1-1 13:50
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70684980&amp;ptid=2275806" target="_blank">andychen 发表于 2027-1-1 12:35</a>
+
+看这榜单和gemini4系列类似，综合能力强，写代码不突出
+
+有点期待，马老板终于能搞出一个刷分不厉害的模型 ...</blockquote>
+反了吧，依旧是benchmaxxing，实测只有3d不错其他都垃圾
+
