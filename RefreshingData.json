@@ -819,12 +819,12 @@
     "update": false
   },
   "1994977": {
-    "totalreply": 1116,
+    "totalreply": 1117,
     "title": "[明日酱的水手服 TV动画化 2022年1月]",
     "newtitle": "[明日酱的水手服 TV动画化 2022年1月]",
-    "lastedit": 1777043049,
+    "lastedit": 1798776005,
     "category": "漫区",
-    "active": false,
+    "active": true,
     "update": false
   },
   "2036727": {
@@ -6480,10 +6480,10 @@
     "update": false
   },
   "2140173": {
-    "totalreply": 1098,
+    "totalreply": 1099,
     "title": "[星之海洋 第二个故事R 11月2日发售，NS PS4 PS5 PC，支持中文]",
     "newtitle": "[星之海洋 第二个故事R 11月2日发售，NS PS4 PS5 PC，支持中文]",
-    "lastedit": 1798772671,
+    "lastedit": 1798776494,
     "category": "游戏区",
     "active": true,
     "update": false
@@ -12933,10 +12933,10 @@
     "update": false
   },
   "2275806": {
-    "totalreply": 25823,
+    "totalreply": 25825,
     "title": "[FT：DeepSeek下周发]",
     "newtitle": "[261111 Qwen4-Max-Preview 上线 ｜ 大模型讨论专楼]",
-    "lastedit": 1798773966,
+    "lastedit": 1798776491,
     "category": "外野",
     "active": true,
     "update": false
@@ -13545,10 +13545,10 @@
     "update": false
   },
   "2288813": {
-    "totalreply": 52425,
+    "totalreply": 52430,
     "title": "[【B92】VUP综合讨论楼]",
     "newtitle": "[【B92】VUP综合讨论楼]",
-    "lastedit": 1798775890,
+    "lastedit": 1798776490,
     "category": "虚拟主播区专楼",
     "active": true,
     "update": false
@@ -14391,10 +14391,10 @@
     "update": false
   },
   "2251969": {
-    "totalreply": 1148,
+    "totalreply": 1149,
     "title": "[《白银之城》2026年12月14日全球公测  群：1134053728]",
     "newtitle": "[《白银之城》2026年12月14日全球公测  群：1134053728]",
-    "lastedit": 1798773679,
+    "lastedit": 1798776518,
     "category": "手游专楼",
     "active": true,
     "update": false
@@ -14418,10 +14418,10 @@
     "update": false
   },
   "2295069": {
-    "totalreply": 1872,
+    "totalreply": 1873,
     "title": "[原神攻略讨论楼#10（严禁剧透）]",
     "newtitle": "[原神攻略讨论楼#10（严禁剧透）]",
-    "lastedit": 1798775825,
+    "lastedit": 1798776246,
     "category": "手游专楼",
     "active": true,
     "update": false
@@ -14877,10 +14877,10 @@
     "update": false
   },
   "2297054": {
-    "totalreply": 75,
+    "totalreply": 76,
     "title": "[投一下你们对目前泛滥的旧游戏AI高清版／重制版的看法吧]",
     "newtitle": "[投一下你们对目前泛滥的旧游戏AI高清版／重制版的看法吧]",
-    "lastedit": 1798763645,
+    "lastedit": 1798776365,
     "category": "游戏区",
     "active": true,
     "update": false
@@ -15431,6 +15431,15 @@
     "newtitle": "[FS社 装甲核心系列新作『ARMORED CORE PRISONER’S VIGIL』公开！2027年发售！]",
     "lastedit": 1798774453,
     "category": "游戏区",
+    "active": true,
+    "update": false
+  },
+  "2087542": {
+    "totalreply": 115,
+    "title": "[『一击男／一拳超人』TV动画第三期 制作决定]",
+    "newtitle": "[『一击男／一拳超人』TV动画第三期 制作决定]",
+    "lastedit": 1798776127,
+    "category": "漫区",
     "active": true,
     "update": false
   }

@@ -7571,3 +7571,26 @@ qwen无限制版本
 这两天热度已经爆了</blockquote>
 在爆之前，会有人认为这两家不会干这种事吗？
 
+
+*****
+
+####  BarricadeMKXX  
+##### 25824#       发表于 2027-1-1 12:02
+
+问题来了，grok build现在是不是必须得外国手机号
+
+
+*****
+
+####  D.C.alFine  
+##### 25825#       发表于 2027-1-1 12:07
+
+<img src="https://img.stage1st.com/forum/202701/01/120719qt7d13y61es7ild3.jpeg" referrerpolicy="no-referrer">" src="static/image/common/none.gif" referrerpolicy="no-referrer">
+
+<strong>IMG_20270101_115106.jpeg</strong> (131.1 KB, 下载次数: 0)
+
+下载附件
+
+由手机上传
+2027-1-1 12:07 上传
+
