@@ -7594,3 +7594,36 @@ qwen无限制版本
 由手机上传
 2027-1-1 12:07 上传
 
+
+*****
+
+####  colice  
+##### 25826#       发表于 2027-1-1 12:11
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70684883&amp;ptid=2275806" target="_blank">D.C.alFine 发表于 2027-1-1 12:07</a></blockquote>
+挺好的，开源模型免责条款，国家来背书，这下有法可依了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+—— 来自 HUAWEI HBN-AL00, Android 16, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.2
+
+
+*****
+
+####  蒜灵  
+##### 25827#       发表于 2027-1-1 12:16
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70683642&amp;ptid=2275806" target="_blank">煙雲靉靆 发表于 2027-1-1 00:30</a>
+我这边GLM5.4送的鸡蛋出来的思维链和上个星期不一样了。是灰测吗？
+
+原来的思维链：流式输出的英文思维链， ...</blockquote>
+蒸哈基米了是吧<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  静哮苍穹  
+##### 25828#       发表于 2027-1-1 12:16
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70684458&amp;ptid=2275806" target="_blank">白日依山尽 发表于 2027-1-1 08:56</a>
+
+如果grok真有它公布这么强，是不是说明只要国内卡累积起来也可以力大砖飞</blockquote>
+大概率的，起码单点突破不是什么问题
+
