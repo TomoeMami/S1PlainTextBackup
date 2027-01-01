@@ -7885,3 +7885,26 @@ sol 肯定也是这么大<img src="static/image/smiley/face2017/037.png" referre
 
 至少华为的判断是好用的2t要在内部有一个8t做教学，你单拿2t顶大梁大概率就跟0813和更早的oa差不多
 
+
+*****
+
+####  IIIIIlllllIIIII  
+##### 25853#       发表于 2027-1-1 17:47
+
+本身规模和算力消耗关系不大 激活规模大，，，就算训出来激活数太大的话也没法用 
+
+MML你在哪 想你了
+
+
+*****
+
+####  serj005  
+##### 25854#       发表于 2027-1-1 17:54
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70685084&amp;ptid=2275806" target="_blank">moekyo 发表于 2027-1-1 13:04</a>
+
+https://github.com/huggingface/oppi
+
+Hugging Face 团队开源的 Pi Agent 扩展，从 2.8TB harness 轨迹分 ...</blockquote>
+这个插件成功率提升有点水分，里面对比的pi是1.2，现在pi已经更新到1.12了，很多提示词优化和工具结果优化pi本身也在更新
+
