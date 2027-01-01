@@ -7468,3 +7468,30 @@ qwen无限制版本
 
 荣誉国模5真的那么又强又便宜吗，还支持支付宝，不得不叛投了
 
+
+*****
+
+####  Vneeto  
+##### 25817#       发表于 2027-1-1 10:08
+
+6！7！元旦快乐。
+
+论坛是抽风了么，刷不出来。
+
+grok5看aa评分是neon同档次，马老板意气风发吧。
+
+
+*****
+
+####  kingtigerc  
+##### 25818#       发表于 2027-1-1 10:16
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70684483&amp;ptid=2275806" target="_blank">唯登诗树 发表于 2027-1-1 09:19</a>
+
+qwen无限制版本
+
+不过我生图提示词复杂的用破甲的ds，省事就直接用用文本编码器的qwen破限制版反推提示词 ...</blockquote>
+多谢，qwen无限制版本在哪下？魔搭有吗？
+
+破甲的ds应该不是本地部署吧？
+
