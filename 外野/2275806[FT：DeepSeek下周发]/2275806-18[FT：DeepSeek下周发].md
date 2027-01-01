@@ -8260,3 +8260,55 @@ DS删对话还是删会话说清楚啊，这2个是不一样的。</blockquote>
 
 也就是说可以自己搭好工作流分享给家人用，非常方便
 
+
+*****
+
+####  moekyo  
+##### 25886#       发表于 2027-1-2 00:15
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70686452&amp;ptid=2275806" target="_blank">lubo 发表于 2027-1-1 18:38</a>
+
+我测试过没什么收益</blockquote>
+这东西最有价值的是这个吧，虽然现在模型还有 harness 本身的进化十分迅速，但是还是可以自己使用的 harness，按需去优化。
+ <blockquote>Main findings
+
+Our first iteration consisted of letting an agent analyse these failed trajectories at scale, and come up with findings similar to the ones shared in the introduction and draw a concise list of “must do” and “don’t” when building a harness, with evidence trajectories to support each claim.
+
+We invite the community and especially harness builders to perform similar searches and analysis to consider upstreaming relevant fixes and enhancements to their harness. According to our analysis, based on the failed trajectories of the harness leaderboard, below is the list of most important list of ‘not do’ when building a harness, together with some trajectories to support the claim (paths are relative to the `runs` folder from the original bucket):
+
+Do not kill background processes spawned by harnesses, unless asked for it.
+
+Evidence trajectories:
+
+20261115-232113-deepseek-v4-1-flash-full-high-d77f/terminal-bench-2.1/nginx-request-logging__J4shNpa
+
+20261109-093716-glm-5-3-flash-full-high-eb54/terminal-bench-2.1/pypi-server__GhYCHLd
+
+Always return images together with their filenames, otherwise the model will start guessing which image is where. This is especially relevant when doing parallel tool calls.
+
+Evidence trajectory:
+
+20261109-152901-glm-5-3-flash-full-high-ccf0/terminal-bench-2.1/financial-document-processor__odotxNB (steps 10-14)
+
+Do not inject instructions that override the task itself. Especially, do not add data tampering or any sort of tampering instruction in the system prompt, e.g. trusting its date over the user's data, or forcing the model to always search for something on the web (e.g. Hermes default system prompt encourages the model to always search on the web)
+
+Evidence trajectories:
+
+20261025-161003-flint-full-default-5596/terminal-bench-2.1/log-summary-date-ranges__GH3jZXD (steps 1-3)
+
+Do not make tools fail silently. Always make the tools fail loud.:
+
+Evidence trajectories:
+
+20261025-050351-flint-full-default-cf79/deep-swe/abs-module-cache-flags__w67ggkM (steps 4-9)
+
+Avoid dropping the model's reasoning from history by default:
+
+Evidence trajectories:
+
+20261110-183022-deepseek-v4-1-flash-full-high-bc6d/terminal-bench-2.1/write-compressor__y73VxKi
+
+Do not mention tools the model does not have access to.
+
+Do not send images to a text only model (see the Grok Build example in the introduction).</blockquote>
+

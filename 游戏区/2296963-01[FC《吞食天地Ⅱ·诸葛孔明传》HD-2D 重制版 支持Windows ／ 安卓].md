@@ -1408,3 +1408,17 @@ RPG也好不到哪去，当年重装机兵的弱智改版不要太多，作者�
 
 血刀老祖事件时我接触到有的mod作者和铁血丹心的管理，听说以前mod都不限制修改和diy的。就四大山他们这拨，做mod不上心，经历全用在加壳上。尤其四大山，做的最烂。
 
+
+*****
+
+####  月神侠  
+##### 86#         楼主| 发表于 2027-1-2 00:08
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70687872&amp;ptid=2296963" target="_blank">武神吕布 发表于 2027-1-1 23:44</a>
+
+红颜录我没出新手村，因为很多人告诉我剧情是屎就扔了。
+
+当年听铁血丹心论坛管理员说的。作者是个女的， ...</blockquote>
+你看我发的金庸重制的帖子，苍龙逐日原作者小小猪归来<img src="static/image/smiley/face2017/138.png">
+[https://stage1st.com/2b/forum.ph ... 49&amp;pid=70678639](https://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;ptid=2296449&amp;pid=70678639)
+
