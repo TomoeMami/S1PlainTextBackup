@@ -3957,3 +3957,18 @@ falcom新年寄语：
 难道学某些公司 一下子给很多角色或可能性都配了  但是要根据最终敲定的剧情走向具体采用哪些段?falcom没 ...</blockquote>
 <img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">梦里什么时候都有 但至今全语音都做不到的公司配吗
 
+
+*****
+
+####  卢迪克  
+##### 403#       发表于 2027-1-1 12:56
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70684693&amp;ptid=2293728" target="_blank">雷鸣电闪 发表于 2027-1-1 10:53</a>
+
+falcom新年寄语：
+
+2027年は『英雄伝説 界の軌跡Ⅱ -Welcome to NO WORLD-』を発売予定！</blockquote>
+近藤：界轨拥有系列最多的文本量，空轨的语音份量是系列最多。
+
+依旧注水，依旧有一句没一句，不吹牛逼怎么骗人买。至于你被骗了是你活该
+
