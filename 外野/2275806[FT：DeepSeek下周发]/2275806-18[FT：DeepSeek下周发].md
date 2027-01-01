@@ -7729,3 +7729,17 @@ Hugging Face 团队开源的 Pi Agent 扩展，从 2.8TB harness 轨迹分 ...</
 反了吧，依旧是benchmaxxing，实测只有3d不错其他都垃圾</blockquote>
 刷分模型一般是某几项很高其他都在一个水平面。不过我还没摸到这模型就是了
 
+
+*****
+
+####  zhanglei1943  
+##### 25839#       发表于 2027-1-1 14:40
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70685084&amp;ptid=2275806" target="_blank">moekyo 发表于 2027-1-1 13:04</a>
+https://github.com/huggingface/oppi
+
+Hugging Face 团队开源的 Pi Agent 扩展，从 2.8TB harness 轨迹分 ...</blockquote>
+欧派草
+
+—— 来自 OnePlus PJZ110, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.3
+
