@@ -7545,3 +7545,29 @@ qwen无限制版本
 
 明天GPT又要重置了。Spy软件？ 什么Spy软件？Tibo就是我兄弟，就算他带上一个金属面具，开始用第三人称说“Tibo不是故意的”，我都会相信他的。
 
+
+*****
+
+####  唯登诗树  
+##### 25822#       发表于 2027-1-1 11:22
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70684559&amp;ptid=2275806" target="_blank">kingtigerc 发表于 2027-1-1 10:16</a>
+
+多谢，qwen无限制版本在哪下？魔搭有吗？
+
+破甲的ds应该不是本地部署吧？</blockquote>
+我是C站下的，这个用户传了一套各种模型用的
+[https://civitai.red/user/spacejumper2021824](https://civitai.red/user/spacejumper2021824)
+
+*****
+
+####  唯登诗树  
+##### 25823#       发表于 2027-1-1 11:24
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70684643&amp;ptid=2275806" target="_blank">红炉灰 发表于 2027-1-1 10:38</a>
+
+发现本楼好像没人讨论oa两家的客户端遥测啊
+
+这两天热度已经爆了</blockquote>
+在爆之前，会有人认为这两家不会干这种事吗？
+
