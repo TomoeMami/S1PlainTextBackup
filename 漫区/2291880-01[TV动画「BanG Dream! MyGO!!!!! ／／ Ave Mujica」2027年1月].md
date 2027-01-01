@@ -1583,3 +1583,36 @@ BD Remux 为 1080p/23.976fps，视频码率约29.5Mbps（约B站的18倍）；�
 距离TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」播出还有8天！</blockquote>
        [https://www.bilibili.com/video/BV1Z92PzyEks](https://www.bilibili.com/video/BV1Z92PzyEks)
 
+
+*****
+
+####  堀内爱里衣  
+##### 69#       发表于 2027-1-1 11:42
+
+       
+
+<img src="https://img.stage1st.com/forum/202701/01/114219l6b3u569o6tjtzf9.jpg" referrerpolicy="no-referrer">
+
+<strong>2027-01-01_11-39-34.jpg</strong> (217.63 KB, 下载次数: 0)
+
+下载附件
+
+2027-1-1 11:42 上传
+
+       [https://x.com/bang_dream_info/status/2138832837734187418](https://x.com/bang_dream_info/status/2138832837734187418)
+
+       [https://www.youtube.com/watch?v=n7FQi9MnSlw](https://www.youtube.com/watch?v=n7FQi9MnSlw)
+
+       <[strong>TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」播出倒计时（长崎爽世篇）</strong>](https://www.bilibili.com/video/BV1F92Pz1EEb) <blockquote>
+
+<img src="https://img.stage1st.com/forum/202701/01/114220qdsxbajs4dzsbarj.jpg" referrerpolicy="no-referrer">
+
+<strong>67a30d5d3a684acc605b259f3b8a8bdbb831d9a2.jpg</strong> (207.27 KB, 下载次数: 0)
+
+下载附件
+
+2027-1-1 11:42 上传
+
+距离TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」播出还有7天！</blockquote>
+       [https://www.bilibili.com/video/BV1F92Pz1EEb](https://www.bilibili.com/video/BV1F92Pz1EEb)
+
