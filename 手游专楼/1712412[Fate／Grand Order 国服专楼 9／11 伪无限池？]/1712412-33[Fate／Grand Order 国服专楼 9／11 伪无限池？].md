@@ -1793,3 +1793,28 @@ bgo反正我是放一段时间不玩，再登上去抽一抽基本上几十抽�
 
 <img src="https://img.stage1st.com/forum/202701/01/203153p0vvzscm96v7wzww.jpg" referrerpolicy="no-referrer">
 
+
+*****
+
+####  FrozenA  
+##### 48536#       发表于 2027-1-1 21:11
+
+<img src="static/image/smiley/face2017/046.png" referrerpolicy="no-referrer">补冠呆4宝应该是以失败告终，600石头补的3宝，300石头第4宝未出
+
+看了下付费石头还有45，干脆今年福袋全跳留到明年新年福袋，明年福袋确实香多了喂
+
+*****
+
+####  qixinno1  
+##### 48537#       发表于 2027-1-1 21:11
+
+<img src="static/image/smiley/face2017/254.png" referrerpolicy="no-referrer">学姐吃了我那么多抽才3宝 所长池子也好非啊
+
+<img src="https://img.stage1st.com/forum/202701/01/211115q14ssyaohd6noad1.png" referrerpolicy="no-referrer">
+
+<strong>image.png</strong> (796.7 KB, 下载次数: 0)
+
+下载附件
+
+2027-1-1 21:11 上传
+

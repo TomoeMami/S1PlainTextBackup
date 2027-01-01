@@ -8151,3 +8151,13 @@ glm-x-preview-1224的思维链风格跟前几天贴吧有人灰测到的模型�
 
 —— 来自 vivo V2505A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
 
+
+*****
+
+####  cscbzcbz  
+##### 25876#       发表于 2027-1-1 21:16
+
+怎么glm也开始学这个雷霆命名法了<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">
+
+[论坛助手,iPhone](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2029836)
+
