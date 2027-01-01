@@ -7916,3 +7916,14 @@ Hugging Face 团队开源的 Pi Agent 扩展，从 2.8TB harness 轨迹分 ...</
 
 连续发了几天重置卡，现在PRO额度是砍了么，开个中，蹬几下就掉百分之一
 
+
+*****
+
+####  moekyo  
+##### 25856#       发表于 2027-1-1 18:21
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70686269&amp;ptid=2275806" target="_blank">serj005 发表于 2027-1-1 17:54</a>
+
+这个插件成功率提升有点水分，里面对比的pi是1.2，现在pi已经更新到1.12了，很多提示词优化和工具结果优 ...</blockquote>
+思路还是可以参考的吧，文章里面都有提到是有水分的
+
