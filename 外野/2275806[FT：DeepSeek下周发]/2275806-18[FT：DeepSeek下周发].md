@@ -8312,3 +8312,27 @@ Do not mention tools the model does not have access to.
 
 Do not send images to a text only model (see the Grok Build example in the introduction).</blockquote>
 
+
+*****
+
+####  qwased  
+##### 25887#       发表于 2027-1-2 02:42
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70687978&amp;ptid=2275806" target="_blank">moekyo 发表于 2027-1-2 00:15</a>
+这东西最有价值的是这个吧，虽然现在模型还有 harness 本身的进化十分迅速，但是还是可以自己使用的 harn ...</blockquote>
+你让agent根据全局历史会话分析一下就行，很多有用设置已经被最新的pi吸收了<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">
+剩下没被pi吸收的设计里我剥离了一个edit返回成功diff和失败具体原因的插件，还在迭代
+
+
+*****
+
+####  来都来了  
+##### 25888#       发表于 2027-1-2 02:46
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70687811&amp;ptid=2275806" target="_blank">hugosol 发表于 2027-1-1 23:31</a>
+
+pi-roam真的很好玩，求求你们都去玩
+
+这几天Tibo送的额度一半都花在搭pi-roam的基建上，现在弄了tailscale远 ...</blockquote>
+roam 不是自带 radius 吗，不需要折腾 tailscale
+
