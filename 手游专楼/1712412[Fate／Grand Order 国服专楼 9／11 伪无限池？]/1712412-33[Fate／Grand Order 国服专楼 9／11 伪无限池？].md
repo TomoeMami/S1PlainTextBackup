@@ -1774,3 +1774,22 @@ bgo反正我是放一段时间不玩，再登上去抽一抽基本上几十抽�
 
 是幸存者偏差吗?
 
+
+*****
+
+####  khxooo  
+##### 48535#       发表于 2027-1-1 20:33
+
+ 本帖最后由 khxooo 于 2027-1-1 20:34 编辑 
+
+抓了包，本想着自己大号还挺欧的，没想到才1.06，不过三个最高抽数的卡池都是狂战士，真是这几个拖累了我<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">。不过自己在金色大都会失败了真么多次，印象中应该是豹人那个高难才对啊
+
+国服-FGO统计长图-经典统计图.jpg
+(1.3 MB, 下载次数: 0)
+
+下载附件
+
+2027-1-1 20:31 上传
+
+<img src="https://img.stage1st.com/forum/202701/01/203153p0vvzscm96v7wzww.jpg" referrerpolicy="no-referrer">
+

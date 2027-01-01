@@ -8053,3 +8053,83 @@ dsh第二个插件就是删除对话插件
 
 嘎啦嘛新模型 glm-x-preview-1224
 
+
+*****
+
+####  qwased  
+##### 25868#       发表于 2027-1-1 20:28
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70686869&amp;ptid=2275806" target="_blank">Yeelolo 发表于 2027-1-1 20:07</a>
+
+终于加删除对话了 看不懂为什么一直没有网页版都有的功能你不做</blockquote>
+你问问肥鱼就知道了，我刚装上那会烧了1亿token的0731和两三千万的0813收尾才做好删除会话的插件
+
+这么个功能要改核心<img src="static/image/smiley/face2017/047.png" referrerpolicy="no-referrer">
+
+肥鱼当时说所有会话都是锁死的，一旦删除会话就会导致DSH死掉起不来，所以要大改核心
+
+*****
+
+####  宅男的爱  
+##### 25869#       发表于 2027-1-1 20:29
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70686869&amp;ptid=2275806" target="_blank">Yeelolo 发表于 2027-1-1 20:07</a>
+
+终于加删除对话了 看不懂为什么一直没有网页版都有的功能你不做</blockquote>
+我都懒得翻网页版的源代码
+
+我估计是网页版复用的是归档，但是网页版不储存归档
+
+到了DSH里，本地可以存归档了
+
+这破事从0.1.0开始，每次rc我都要拉个新对话来和DS喷一遍
+
+DS的回答大意是：DSH没有设计memory和rag，所以dsh的思路是保留全部归档对话，保留可能的未来，用户自行决定这些原始数据的使用（听听得了……）
+
+期间还包括了对everything is plugin，相信社区开发，串子嘉豪公司没有专门的产品经理岗位，目前开发重心不在用户体验上等诸多废话
+
+到了0.4.0 ，1214甚至主动给我了一个py脚本，说可以快速检查dsh现在对session的可删除标记，方便我快速当火鸡科学家
+
+——是的，这个蠢问题，蓝色大肥鱼都不想聊了
+
+
+*****
+
+####  Yeelolo  
+##### 25870#       发表于 2027-1-1 20:30
+
+<img src="static/image/smiley/face2017/091.png" referrerpolicy="no-referrer">原来这么复杂吗
+
+
+*****
+
+####  lactone  
+##### 25871#       发表于 2027-1-1 20:32
+
+嘎啦马到底在干嘛<img src="static/image/smiley/face2017/002.png" referrerpolicy="no-referrer">看不懂了已经
+
+—— 来自 vivo V2505A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
+
+
+*****
+
+####  andychen  
+##### 25872#       发表于 2027-1-1 20:34
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70686969&amp;ptid=2275806" target="_blank">lactone 发表于 2027-1-1 20:32</a>
+
+嘎啦马到底在干嘛看不懂了已经
+
+—— 来自 vivo V2505A, Android 17, 鹅球 v4.1.4</blockquote>
+我觉得最合理的解释是模型已经好了，但是因为海外数据中心算力没了所以没法大规模提供服务
+
+只能先拖时间+小范围开放，等国内算力到位了再一步步扩大开放范围
+
+
+*****
+
+####  腥棚  
+##### 25873#       发表于 2027-1-1 20:36
+
+glm-x-preview-1224的思维链风格跟前几天贴吧有人灰测到的模型很像，都是大惊小怪的，但是贴吧那个灰测跑的几个测试成品都一般<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
+
