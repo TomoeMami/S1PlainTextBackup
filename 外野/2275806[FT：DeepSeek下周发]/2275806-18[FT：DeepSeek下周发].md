@@ -8248,3 +8248,15 @@ DS删对话还是删会话说清楚啊，这2个是不一样的。</blockquote>
 只能先拖时间 ...</blockquote>
 海外算力中心本来也不能给国内提供在线推理，数据出境有严重的合规问题
 
+
+*****
+
+####  hugosol  
+##### 25885#       发表于 2027-1-1 23:31
+
+<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">pi-roam真的很好玩，求求你们都去玩
+
+这几天Tibo送的额度一半都花在搭pi-roam的基建上，现在弄了tailscale远程访问，然后让老婆升级一下她手机上的梯子就能直接访问我机器上的pi-roam了
+
+也就是说可以自己搭好工作流分享给家人用，非常方便
+

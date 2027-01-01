@@ -1616,3 +1616,92 @@ BD Remux 为 1080p/23.976fps，视频码率约29.5Mbps（约B站的18倍）；�
 距离TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」播出还有7天！</blockquote>
        [https://www.bilibili.com/video/BV1F92Pz1EEb](https://www.bilibili.com/video/BV1F92Pz1EEb)
 
+
+*****
+
+####  堀内爱里衣  
+##### 70#       发表于 2027-1-1 23:28
+
+       
+
+<img src="https://img.stage1st.com/forum/202701/01/232803sc0zmjmuuu29mjjb.png" referrerpolicy="no-referrer">
+
+<strong>相関図07_prima_aurora_第二幕まで.png</strong> (1.3 MB, 下载次数: 0)
+
+下载附件
+
+2027-1-1 23:28 上传
+
+       
+
+<img src="https://img.stage1st.com/forum/202701/01/232817tfwbfgafgfo7bljw.png" referrerpolicy="no-referrer">
+
+<strong>2027-01-01_22-47-30.png</strong> (1.19 MB, 下载次数: 0)
+
+下载附件
+
+2027-1-1 23:28 上传
+
+       [https://x.com/bang_dream_info/status/2138944571643953303](https://x.com/bang_dream_info/status/2138944571643953303)
+
+       [https://anime.bang-dream.com/mygo-avemujica/special/](https://anime.bang-dream.com/mygo-avemujica/special/)
+
+*****
+
+####  堀内爱里衣  
+##### 71#       发表于 2027-1-1 23:29
+
+       
+
+<img src="https://img.stage1st.com/forum/202701/01/232922sdtqxt1090cx2y97.png" referrerpolicy="no-referrer">
+
+<strong>相関図01_CRYCHIC_MyGO第3話まで.png</strong> (875.32 KB, 下载次数: 0)
+
+下载附件
+
+2027-1-1 23:29 上传
+
+       
+
+<img src="https://img.stage1st.com/forum/202701/01/232913az555i0bc2gbs12b.png" referrerpolicy="no-referrer">
+
+<strong>2027-01-01_22-56-48.png</strong> (976.66 KB, 下载次数: 0)
+
+下载附件
+
+2027-1-1 23:29 上传
+
+       [https://x.com/bang_dream_info/status/2138964704403849624](https://x.com/bang_dream_info/status/2138964704403849624)
+
+       [https://anime.bang-dream.com/mygo-avemujica/special/post-01/](https://anime.bang-dream.com/mygo-avemujica/special/post-01/)
+
+
+*****
+
+####  堀内爱里衣  
+##### 72#       发表于 2027-1-1 23:30
+
+       
+
+<img src="https://img.stage1st.com/forum/202701/01/232954a6cfwc3tc8to9os4.png" referrerpolicy="no-referrer">
+
+<strong>相関図02_MyGO_第9話まで-2.png</strong> (1.31 MB, 下载次数: 0)
+
+下载附件
+
+2027-1-1 23:29 上传
+
+       
+
+<img src="https://img.stage1st.com/forum/202701/01/233010hlc3vwecuuokj3j9.png" referrerpolicy="no-referrer">
+
+<strong>2027-01-01_22-58-02.png</strong> (1.19 MB, 下载次数: 0)
+
+下载附件
+
+2027-1-1 23:30 上传
+
+       [https://x.com/bang_dream_info/status/2139004969810555191](https://x.com/bang_dream_info/status/2139004969810555191)
+
+       [https://anime.bang-dream.com/mygo-avemujica/special/post-01/](https://anime.bang-dream.com/mygo-avemujica/special/post-01/)
+
