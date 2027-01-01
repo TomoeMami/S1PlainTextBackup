@@ -8045,3 +8045,11 @@ dsh第二个插件就是删除对话插件
 
 终于加删除对话了 看不懂为什么一直没有<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">网页版都有的功能你不做
 
+
+*****
+
+####  腥棚  
+##### 25867#       发表于 2027-1-1 20:26
+
+嘎啦嘛新模型 glm-x-preview-1224
+

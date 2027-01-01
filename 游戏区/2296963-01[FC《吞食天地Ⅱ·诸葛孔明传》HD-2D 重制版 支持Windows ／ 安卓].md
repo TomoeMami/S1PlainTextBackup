@@ -1315,3 +1315,22 @@ RPG这边还算好的，隔壁SLG更是傻逼成群
 
 看到xx会心一击然后屏幕给你晃两下就是很爽不是么
 
+
+*****
+
+####  上坂莲华  
+##### 80#       发表于 2027-1-1 20:20
+
+RPG也好不到哪去，当年重装机兵的弱智改版不要太多，作者在贴吧跟玩家吵架指点江山也不是稀罕事<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+
+*****
+
+####  何然  
+##### 81#       发表于 2027-1-1 20:23
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70679261&amp;ptid=2296963" target="_blank">Winder07 发表于 2026-12-31 09:50</a>
+
+战棋类改版有些严苛到必须暴击才能将将过的地步，你就知道有些人设计已经走火入魔了。现在这个才哪到哪， ...</blockquote>
+<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">我记忆最深的就是个B曹操传mod，好像是孔明传还是什么，第一关还是第二关死活过不去，看了攻略，“SL到XX防御对方XX个XX的攻击XX次”
+
