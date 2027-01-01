@@ -7955,3 +7955,11 @@ Hugging Face 团队开源的 Pi Agent 扩展，从 2.8TB harness 轨迹分 ...</
 
 我让肥鱼根据所有历史会话分析oppi有什么收益，他最后挑了一个edit工具提示，剥离出来用了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  andychen  
+##### 25859#       发表于 2027-1-1 19:06
+
+符合设定，毕竟oppi里主要都是脂肪<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
