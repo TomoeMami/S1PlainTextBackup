@@ -7694,3 +7694,15 @@ Hugging Face 团队开源的 Pi Agent 扩展，从 2.8TB harness 轨迹分析总
 蒸哈基米了是吧</blockquote>
 不是，只是思维链隐藏了，不是完整思维链
 
+
+*****
+
+####  andychen  
+##### 25836#       发表于 2027-1-1 13:37
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70685084&amp;ptid=2275806" target="_blank">moekyo 发表于 2027-1-1 13:04</a>
+https://github.com/huggingface/oppi
+
+Hugging Face 团队开源的 Pi Agent 扩展，从 2.8TB harness 轨迹分 ...</blockquote>
+名字起得不错
+
