@@ -1287,3 +1287,31 @@ hd版我刚通完一代，8倍经验+传国玉玺速通了一遍就够了。后�
 
 氛围最差的就是吞2了，印象最深的是前几年有人做了个吞2重制版卖很贵，而且小圈子对喷
 
+
+*****
+
+####  何然  
+##### 78#       发表于 2027-1-1 20:10
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70674882&amp;ptid=2296963" target="_blank">syndrome2032 发表于 2026-12-30 08:58</a>
+
+吞2原版是个掌握一点知识就一点难度没有的游戏不能说魂吧，全灭不game over而是直接回旅馆继承经验值只能说 ...</blockquote>
+不说当代AI，手搓时代日本人能出来秋风五丈原，老中就爱惦记他那点逼难度。
+
+吞2好几个改版不都是大便级吗
+
+RPG这边还算好的，隔壁SLG更是傻逼成群
+
+
+*****
+
+####  何然  
+##### 79#       发表于 2027-1-1 20:16
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70678494&amp;ptid=2296963" target="_blank">子夜的黑暗 发表于 2026-12-30 23:09</a>
+
+其实原作的战斗系统也很难称得上有乐趣吧？无非是大头贴碰碰碰，小时候都是一路总攻加a键连打跳过的，二代 ...</blockquote>
+<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">战斗系统在那个年代还是挺好玩的，极为领先的总攻+rpg竟然做出来很强的打击感，加上那堆BGM，砍起来就是很爽啊。
+
+看到xx会心一击然后屏幕给你晃两下就是很爽不是么
+

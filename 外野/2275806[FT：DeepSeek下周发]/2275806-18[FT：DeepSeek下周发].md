@@ -8037,3 +8037,11 @@ dsh更新alpha2，增加以图搜图和以文搜图以及删除对话功能
 
 dsh第二个插件就是删除对话插件
 
+
+*****
+
+####  Yeelolo  
+##### 25866#       发表于 2027-1-1 20:07
+
+终于加删除对话了 看不懂为什么一直没有<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">网页版都有的功能你不做
+
