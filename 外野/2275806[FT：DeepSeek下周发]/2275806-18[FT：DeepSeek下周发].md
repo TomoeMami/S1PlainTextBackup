@@ -7841,3 +7841,29 @@ sol 肯定也是这么大<img src="static/image/smiley/face2017/037.png" referre
 
 3T 大模不能说浪费规模，还是要看激活和稠密度，那几家大模都挺稀疏的。
 
+
+*****
+
+####  drodchang  
+##### 25849#       发表于 2027-1-1 15:59
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70685812&amp;ptid=2275806" target="_blank">舞以 发表于 2027-1-1 15:55</a>
+
+国内几个3t大模基本都是浪费规模，或者说从v4pro开始都是
+
+当然作为🐳小子，我得说ds还是很早就发现扩大规模 ...</blockquote>
+大模型要更大的数据和更大的训练才能发挥性能，这方面的能力不到，光靠规模是不行的
+
+*****
+
+####  lactone  
+##### 25850#       发表于 2027-1-1 16:00
+
+ 本帖最后由 lactone 于 2027-1-1 16:01 编辑 
+
+不是，光看总参数量不看loop和激活吗？<img src="static/image/smiley/face2017/124.png" referrerpolicy="no-referrer">
+
+我是觉得glm作为国模第一个上loop的，5.5性能可以作为参考
+
+—— 来自 HONOR BRT-AN00, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
+
