@@ -1858,3 +1858,14 @@ bgo反正我是放一段时间不玩，再登上去抽一抽基本上几十抽�
 "顺风金光的欧皇"，好了，这次我看你还敢不敢说我狗</blockquote>
 <img src="static/image/smiley/face2017/002.png" referrerpolicy="no-referrer">这B玩意感觉统计有问题
 
+
+*****
+
+####  khxooo  
+##### 48542#       发表于 2027-1-1 23:45
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70687459&amp;ptid=1712412" target="_blank">史艳文 发表于 2027-1-1 22:08</a>
+
+没忍住，想着元旦搞个福袋吧，转身是响千键，搜了一下除了户口一无是处</blockquote>
+算是周回卡吧，虽然被娄西爆了，但是起码可以换着来用。
+
