@@ -3972,3 +3972,13 @@ falcom新年寄语：
 
 依旧注水，依旧有一句没一句，不吹牛逼怎么骗人买。至于你被骗了是你活该
 
+
+*****
+
+####  Dai-Dai-Dai-Dai  
+##### 404#       发表于 2027-1-1 13:17
+
+看见图里有京迷就烧心，多久有续作没个准信，还要挖坑。
+
+连续剧粘性商法恶心坏了<img src="static/image/smiley/face2017/166.png" referrerpolicy="no-referrer">
+
