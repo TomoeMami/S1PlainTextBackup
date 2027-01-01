@@ -7947,3 +7947,11 @@ Hugging Face 团队开源的 Pi Agent 扩展，从 2.8TB harness 轨迹分 ...</
 
 我测试过没什么收益
 
+
+*****
+
+####  qwased  
+##### 25858#       发表于 2027-1-1 18:48
+
+我让肥鱼根据所有历史会话分析oppi有什么收益，他最后挑了一个edit工具提示，剥离出来用了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
