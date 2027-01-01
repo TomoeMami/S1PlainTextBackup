@@ -8235,3 +8235,16 @@ DS删对话还是删会话说清楚啊，这2个是不一样的。
 DS删对话还是删会话说清楚啊，这2个是不一样的。</blockquote>
 删会话 session
 
+
+*****
+
+####  ycjiang1337  
+##### 25884#       发表于 2027-1-1 23:14
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70686985&amp;ptid=2275806" target="_blank">andychen 发表于 2027-1-1 20:34</a>
+
+我觉得最合理的解释是模型已经好了，但是因为海外数据中心算力没了所以没法大规模提供服务
+
+只能先拖时间 ...</blockquote>
+海外算力中心本来也不能给国内提供在线推理，数据出境有严重的合规问题
+
