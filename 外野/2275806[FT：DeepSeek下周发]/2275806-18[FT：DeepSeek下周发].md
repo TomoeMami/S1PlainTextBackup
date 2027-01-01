@@ -7373,3 +7373,13 @@ kimi k2.5和minimax m4的技术报告中的图被指出随机数造假<img src="
 
 grok发了，目前仅限200刀会员
 
+
+*****
+
+####  cscbzcbz  
+##### 25807#       发表于 2027-1-1 08:24
+
+2027了依然没有GLM5.5<img src="static/image/smiley/face2017/257.png" referrerpolicy="no-referrer">
+
+[论坛助手,iPhone](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2029836)
+
