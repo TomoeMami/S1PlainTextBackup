@@ -1847,3 +1847,14 @@ bgo反正我是放一段时间不玩，再登上去抽一抽基本上几十抽�
 学姐吃了我那么多抽才3宝 所长池子也好非啊</blockquote>
 "顺风金光的欧皇"，好了，这次我看你还敢不敢说我狗<img src="static/image/smiley/face2017/254.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  qixinno1  
+##### 48541#       发表于 2027-1-1 22:57
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70687554&amp;ptid=1712412" target="_blank">khxooo 发表于 2027-1-1 22:30</a>
+
+"顺风金光的欧皇"，好了，这次我看你还敢不敢说我狗</blockquote>
+<img src="static/image/smiley/face2017/002.png" referrerpolicy="no-referrer">这B玩意感觉统计有问题
+

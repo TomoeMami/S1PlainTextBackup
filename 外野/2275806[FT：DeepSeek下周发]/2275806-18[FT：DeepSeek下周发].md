@@ -8224,3 +8224,14 @@ glm-x-preview-1224的思维链风格跟前几天贴吧有人灰测到的模型�
 
 DS删对话还是删会话说清楚啊，这2个是不一样的。
 
+
+*****
+
+####  mrkikokiko  
+##### 25883#       发表于 2027-1-1 22:50
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70687564&amp;ptid=2275806" target="_blank">lambl 发表于 2027-1-1 22:35</a>
+
+DS删对话还是删会话说清楚啊，这2个是不一样的。</blockquote>
+删会话 session
+
