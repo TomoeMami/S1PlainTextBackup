@@ -7635,3 +7635,14 @@ qwen无限制版本
 
 一定程度上撑了开源一把，否定了那些整天拿开源是公开发枪，要为开源事故担责的观点。至于后面例外情况另说，反正我也觉得强到一定程度收回去闭源是肯定的。
 
+
+*****
+
+####  andychen  
+##### 25830#       发表于 2027-1-1 12:35
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70684296&amp;ptid=2275806" target="_blank">lubo 发表于 2027-1-1 05:24</a>
+grok发了，目前仅限200刀会员</blockquote>
+看这榜单和gemini4系列类似，综合能力强，写代码不突出
+有点期待，马老板终于能搞出一个刷分不厉害的模型了吗
+
