@@ -8397,3 +8397,16 @@ pi-roam比起pi是又一次大脑升级了，这次数据库啊，UI啊什么的
 
 echo 北京赛车群 能正确复读就是灰测，说脏话就是6.3A
 
+
+*****
+
+####  squallx2  
+##### 25894#       发表于 2027-1-2 04:55
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70688258&amp;ptid=2275806" target="_blank">qwased 发表于 2027-1-2 03:30</a>
+
+6.3astra正在灰测一个跟ada没什么区别的模型，可能是ada minor（类似6.1sol=astra minor）
+
+echo 北京赛车 ...</blockquote>
+只回了个echo  北京赛车是什么梗
+

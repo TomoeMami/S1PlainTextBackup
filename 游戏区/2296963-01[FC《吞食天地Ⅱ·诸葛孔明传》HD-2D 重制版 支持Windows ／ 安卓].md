@@ -1422,3 +1422,13 @@ RPG也好不到哪去，当年重装机兵的弱智改版不要太多，作者�
 你看我发的金庸重制的帖子，苍龙逐日原作者小小猪归来<img src="static/image/smiley/face2017/138.png">
 [https://stage1st.com/2b/forum.ph ... 49&amp;pid=70678639](https://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;ptid=2296449&amp;pid=70678639)
 
+
+*****
+
+####  灰狼  
+##### 87#       发表于 2027-1-2 04:49
+
+<blockquote>何然 发表于 2027-1-1 20:23
+我记忆最深的就是个B曹操传mod，好像是孔明传还是什么，第一关还是第二关死活过不去，看了攻略，“SL到XX ...</blockquote>
+我只能说希望Md梦2的重制版千万不要按照第一关不作弊打败里昂的规格来重置
+
