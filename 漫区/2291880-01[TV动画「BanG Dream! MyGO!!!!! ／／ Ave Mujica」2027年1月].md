@@ -1737,3 +1737,33 @@ BD Remux 为 1080p/23.976fps，视频码率约29.5Mbps（约B站的18倍）；�
 
        [https://anime.bang-dream.com/mygo-avemujica/special/post-01/](https://anime.bang-dream.com/mygo-avemujica/special/post-01/)
 
+
+*****
+
+####  堀内爱里衣  
+##### 74#       发表于 2027-1-2 03:29
+
+       
+
+<img src="https://img.stage1st.com/forum/202701/02/032948ve2rxyydbdqtqweq.png" referrerpolicy="no-referrer">
+
+<strong>人物关系图04_AveMujica_截至第4集-1.png</strong> (1.4 MB, 下载次数: 0)
+
+下载附件
+
+2027-1-2 03:29 上传
+
+       
+
+<img src="https://img.stage1st.com/forum/202701/02/032948w86pze7zomeo8bew.png" referrerpolicy="no-referrer">
+
+<strong>2027-01-02_03-28-43.png</strong> (1.29 MB, 下载次数: 0)
+
+下载附件
+
+2027-1-2 03:29 上传
+
+       [https://x.com/bang_dream_info/status/2139059079892922822](https://x.com/bang_dream_info/status/2139059079892922822)
+
+       [https://anime.bang-dream.com/mygo-avemujica/special/post-01/](https://anime.bang-dream.com/mygo-avemujica/special/post-01/)
+
