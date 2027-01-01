@@ -10422,10 +10422,10 @@
     "update": false
   },
   "2207788": {
-    "totalreply": 2004,
+    "totalreply": 2005,
     "title": "[流放之路2／降临(Path of Exile2) 大型施工现场]",
     "newtitle": "[流放进入AI时代 流放之路2 (Path of Exile2) 专楼]",
-    "lastedit": 1798710365,
+    "lastedit": 1798823051,
     "category": "游戏区",
     "active": true,
     "update": false
@@ -13059,10 +13059,10 @@
     "update": false
   },
   "2281194": {
-    "totalreply": 49227,
+    "totalreply": 49228,
     "title": "[【集中楼】百合&amp;泛百合讨论楼12.0]",
     "newtitle": "[【集中楼】百合&泛百合讨论楼12.0]",
-    "lastedit": 1798821485,
+    "lastedit": 1798823013,
     "category": "漫区",
     "active": true,
     "update": false
@@ -13545,10 +13545,10 @@
     "update": false
   },
   "2288813": {
-    "totalreply": 53768,
+    "totalreply": 53774,
     "title": "[【B92】VUP综合讨论楼]",
     "newtitle": "[【B92】VUP综合讨论楼]",
-    "lastedit": 1798822560,
+    "lastedit": 1798823291,
     "category": "虚拟主播区专楼",
     "active": true,
     "update": false
@@ -15120,10 +15120,10 @@
     "update": false
   },
   "2297137": {
-    "totalreply": 75,
+    "totalreply": 76,
     "title": "[疼到极致真的会吐]",
     "newtitle": "[疼到极致真的会吐]",
-    "lastedit": 1798811405,
+    "lastedit": 1798823192,
     "category": "外野",
     "active": true,
     "update": false
@@ -15602,6 +15602,15 @@
     "newtitle": "[ZT丨 2027第一次瘫坐：OpenAI宣称证伪了宇宙监督猜想，“神”是不存在的]",
     "lastedit": 1798820046,
     "category": "外野",
+    "active": true,
+    "update": false
+  },
+  "2252748": {
+    "totalreply": 396,
+    "title": "[IOI《007 First Light》正式公开，2026年5月27日发售]",
+    "newtitle": "[IOI《007 First Light》正式公开，2026年5月27日发售]",
+    "lastedit": 1798823091,
+    "category": "游戏区",
     "active": true,
     "update": false
   }
