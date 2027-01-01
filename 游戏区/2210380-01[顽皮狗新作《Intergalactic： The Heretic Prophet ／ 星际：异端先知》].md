@@ -3073,3 +3073,13 @@ https://www.resetera.com/threads/playstation-studios-ot52-playing-gta-unt ...</b
 
 销量不会太差，毕竟索索们还是愿意吃屎的
 
+
+*****
+
+####  SergeGlenn  
+##### 297#       发表于 2027-1-1 17:24
+
+这个规模的开发延期的概率确实很大
+
+这次的配乐也很期待啊， Trent Reznor&amp;Atticus Ross操刀
+
