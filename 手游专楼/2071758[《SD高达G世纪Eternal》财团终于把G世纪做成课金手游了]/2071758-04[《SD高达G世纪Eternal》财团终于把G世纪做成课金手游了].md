@@ -1874,3 +1874,16 @@ blue321 发表于 2027-1-1 10:27@洛克萨斯 实战拿gself去推图，开了�
 
 电光能带武士道玩
 
+
+*****
+
+####  洛克萨斯  
+##### 5185#       发表于 2027-1-1 20:51
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70686579&amp;ptid=2071758" target="_blank">一个陆仁贾 发表于 2027-1-1 19:10</a>
+
+再看刚自己的主线剧情，越发觉得面具男好小丑啊
+
+—— 来自 vivo V2608A, Android 17, 鹅球 v4.1.3 ...</blockquote>
+<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">高达历史最菜面具男之一
+

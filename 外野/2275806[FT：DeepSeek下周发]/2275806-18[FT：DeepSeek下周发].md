@@ -8133,3 +8133,11 @@ DS的回答大意是：DSH没有设计memory和rag，所以dsh的思路是保留
 
 glm-x-preview-1224的思维链风格跟前几天贴吧有人灰测到的模型很像，都是大惊小怪的，但是贴吧那个灰测跑的几个测试成品都一般<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  cowji  
+##### 25874#       发表于 2027-1-1 20:51
+
+泥潭还没有用上grok5的吗，有无评价尝尝咸淡
+
