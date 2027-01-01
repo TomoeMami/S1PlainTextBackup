@@ -2944,3 +2944,14 @@ tequila好像剛出了1.0明天1.1,不知怎麼樣
 靠，除了内存我是 32g 别的配置和你一模一样，我用的是 vodka（新版），开到 dlss 质量常常玩半个小时显 ...</blockquote>
 14GB是显存，还是16GB来着，搞不清楚。 我内存也是32G的，我这个数据是前天的体验，昨天看见又更新了一版，不过我没空去研究，最近二游太多活动来不及玩
 
+
+*****
+
+####  NeoEvens22  
+##### 296#       发表于 2027-1-1 16:52
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70680308&amp;ptid=2294404" target="_blank">wthall 发表于 2026-12-31 14:17</a>
+
+我最开始觉得LMB就能玩了，但是水的反射和移动视角时候的帧率还是不行，改成了tequila也没见多少改善，转动 ...</blockquote>
+听你们的建议从vodka换成了suspect，半小时到一个小时就闪退一次<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
+
