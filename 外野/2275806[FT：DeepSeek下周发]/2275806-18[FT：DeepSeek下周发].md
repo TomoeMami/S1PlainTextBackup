@@ -7779,3 +7779,13 @@ Hugging Face 团队开源的 Pi Agent 扩展，从 2.8TB harness 轨迹分 ...</
 
 如果Grok 5 1.8T能有这个效果的话，国模还是能追一下的，就看数据质量了。
 
+
+*****
+
+####  夜雨夜雨夜雨  
+##### 25844#       发表于 2027-1-1 15:25
+
+找豆包肯定不行，但是找即梦就是另一个故事了。
+
+——来自 [S1 Orange](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2244111) 1.5.9beta
+
