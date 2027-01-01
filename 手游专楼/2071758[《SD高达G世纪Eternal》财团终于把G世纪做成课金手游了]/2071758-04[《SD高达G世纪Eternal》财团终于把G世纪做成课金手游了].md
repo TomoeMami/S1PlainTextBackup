@@ -1887,3 +1887,11 @@ blue321 发表于 2027-1-1 10:27@洛克萨斯 实战拿gself去推图，开了�
 —— 来自 vivo V2608A, Android 17, 鹅球 v4.1.3 ...</blockquote>
 <img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">高达历史最菜面具男之一
 
+
+*****
+
+####  螺旋的小夜曲  
+##### 5186#       发表于 2027-1-1 21:37
+
+<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">我记得以前是不是有个g自我大战黑色独角兽3号机的短篇，不知道万代后续有没有想法把这个黑独角兽加进去当ult
+
