@@ -2955,3 +2955,11 @@ tequila好像剛出了1.0明天1.1,不知怎麼樣
 我最开始觉得LMB就能玩了，但是水的反射和移动视角时候的帧率还是不行，改成了tequila也没见多少改善，转动 ...</blockquote>
 听你们的建议从vodka换成了suspect，半小时到一个小时就闪退一次<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  山岚夜雨  
+##### 297#       发表于 2027-1-1 19:48
+
+确实崩溃频率有点高，我是玩40-60分钟崩溃一次。。。昨天更换到suspect已经崩溃两次了
+

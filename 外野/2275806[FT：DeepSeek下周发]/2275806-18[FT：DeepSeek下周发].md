@@ -8004,3 +8004,36 @@ dsh更新alpha2，增加以图搜图和以文搜图以及删除对话功能
 
 2027-1-1 19:19 上传
 
+
+*****
+
+####  serj005  
+##### 25863#       发表于 2027-1-1 19:49
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70686575&amp;ptid=2275806" target="_blank">D.C.alFine 发表于 2027-1-1 19:10</a>
+
+dsh更新alpha2，增加以图搜图和以文搜图以及删除对话功能
+
+火鸡科学家可以重新出动了 ...</blockquote>
+真的，删除对话到现在才加是真的看不懂，太傻逼了<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+
+*****
+
+####  wing130083  
+##### 25864#       发表于 2027-1-1 19:53
+
+终于能删除会话了
+
+我刚用dsh时是震惊的，怎么他一边鼓励一事一会话，另一边又不让删会话
+
+等用几个月历史归档会话成垃圾山了，翻点有用的都翻不出来
+
+
+*****
+
+####  辞冬  
+##### 25865#       发表于 2027-1-1 19:56
+
+dsh第二个插件就是删除对话插件
+
