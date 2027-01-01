@@ -2180,3 +2180,28 @@ MuMu-20261231-231303-408.jpg
 
 这次试炼比较简单，一次就过了。有了水一杯三色连携太简单了。不过估计也是有了水一杯这从者，才敢设计三色连携这类任务吧。
 
+
+*****
+
+####  森兰丸  
+##### 22123#       发表于 2027-1-1 20:58
+
+<img src="https://img.stage1st.com/forum/202701/01/205729e888808pl6a840tn.png" referrerpolicy="no-referrer">
+
+<strong>1.png</strong> (1.76 MB, 下载次数: 0)
+
+下载附件
+
+2027-1-1 20:57 上传
+
+50抽出了还行....就不追多宝了....留个1宝收藏够了<img src="static/image/smiley/face2017/047.png" referrerpolicy="no-referrer">
+
+
+*****
+
+####  克苏鲁系青骑士  
+##### 22124#       发表于 2027-1-1 21:06
+
+<img src="static/image/smiley/face2017/024.png" referrerpolicy="no-referrer">福袋赌冠呆大失败但是new农神也不错
+然而阿斯福袋出了俩阿斯，感觉也不是那么坏了
+
