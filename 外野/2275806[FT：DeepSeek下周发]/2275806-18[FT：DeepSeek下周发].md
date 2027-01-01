@@ -7719,3 +7719,13 @@ Hugging Face 团队开源的 Pi Agent 扩展，从 2.8TB harness 轨迹分 ...</
 有点期待，马老板终于能搞出一个刷分不厉害的模型 ...</blockquote>
 反了吧，依旧是benchmaxxing，实测只有3d不错其他都垃圾
 
+
+*****
+
+####  andychen  
+##### 25838#       发表于 2027-1-1 14:13
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70685313&amp;ptid=2275806" target="_blank">harry3 发表于 2027-1-1 13:50</a>
+反了吧，依旧是benchmaxxing，实测只有3d不错其他都垃圾</blockquote>
+刷分模型一般是某几项很高其他都在一个水平面。不过我还没摸到这模型就是了
+
