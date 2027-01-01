@@ -1432,3 +1432,29 @@ RPG也好不到哪去，当年重装机兵的弱智改版不要太多，作者�
 我记忆最深的就是个B曹操传mod，好像是孔明传还是什么，第一关还是第二关死活过不去，看了攻略，“SL到XX ...</blockquote>
 我只能说希望Md梦2的重制版千万不要按照第一关不作弊打败里昂的规格来重置
 
+
+*****
+
+####  杉田悠一  
+##### 88#       发表于 2027-1-2 07:30
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70686877&amp;ptid=2296963" target="_blank">何然 发表于 2027-1-1 20:10</a>
+不说当代AI，手搓时代日本人能出来秋风五丈原，老中就爱惦记他那点逼难度。
+
+吞2好几个改版不都是大便级吗 ...</blockquote>
+别说秋风五丈原这种原版改版了，后来也是小日子拿狼引擎手搓了一个全方位一比一还原原版的吞2完全版，连存档都得去役所存，内容上超级补完，国内情怀喊的震天响，一眼望去漫山遍野的瞎比改版，就这个完全版进国内了也是一片魔改，现在搜个原版你基本都搜不到，
+
+—— 来自 Xiaomi 25098PN5AC, Android 17, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.4-alpha
+
+
+*****
+
+####  syndrome2032  
+##### 89#       发表于 2027-1-2 07:36
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70688340&amp;ptid=2296963" target="_blank">杉田悠一 发表于 2027-1-2 07:30</a>
+别说秋风五丈原这种原版改版了，后来也是小日子拿狼引擎手搓了一个全方位一比一还原原版的吞2完全版，连 ...</blockquote>
+只是做完全版改版整高难其实算好的了，我是搞不懂为什么总有人爱加低概率刷刷刷内容和vip付费解锁<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">。
+
+后者才更是重灾区。
+
