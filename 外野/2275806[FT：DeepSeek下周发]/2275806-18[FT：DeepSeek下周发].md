@@ -8204,3 +8204,23 @@ glm-x-preview-1224的思维链风格跟前几天贴吧有人灰测到的模型�
 只能先拖时间 ...</blockquote>
 更可能是拉股价，1月8号大规模解禁
 
+
+*****
+
+####  lactone  
+##### 25881#       发表于 2027-1-1 22:30
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70687441&amp;ptid=2275806" target="_blank">nxmonitor 发表于 2027-1-1 22:03</a>
+更可能是拉股价，1月8号大规模解禁</blockquote>
+拉股价也不能当天发，提前几天才行
+
+—— 来自 HONOR BRT-AN00, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
+
+
+*****
+
+####  lambl  
+##### 25882#       发表于 2027-1-1 22:35
+
+DS删对话还是删会话说清楚啊，这2个是不一样的。
+
