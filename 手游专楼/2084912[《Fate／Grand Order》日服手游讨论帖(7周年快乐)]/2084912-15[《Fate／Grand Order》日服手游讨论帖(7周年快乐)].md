@@ -2205,3 +2205,14 @@ MuMu-20261231-231303-408.jpg
 <img src="static/image/smiley/face2017/024.png" referrerpolicy="no-referrer">福袋赌冠呆大失败但是new农神也不错
 然而阿斯福袋出了俩阿斯，感觉也不是那么坏了
 
+
+*****
+
+####  alucardcz  
+##### 22125#       发表于 2027-1-1 21:30
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70687102&amp;ptid=2084912" target="_blank">森兰丸 发表于 2027-1-1 20:58</a>
+
+50抽出了还行....就不追多宝了....留个1宝收藏够了</blockquote>
+<img src="static/image/smiley/face2017/267.png" referrerpolicy="no-referrer">豹豹太欧了 萌新什么时候也能和豹豹一样欧
+
