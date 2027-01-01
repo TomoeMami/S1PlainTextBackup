@@ -3065,3 +3065,11 @@ https://www.resetera.com/threads/playstation-studios-ot52-playing-gta-unt ...</b
 
 7年一个游戏，还是太牛逼了，等着陶林裁员吧
 
+
+*****
+
+####  风景很好  
+##### 296#       发表于 2027-1-1 17:00
+
+销量不会太差，毕竟索索们还是愿意吃屎的
+

@@ -7877,3 +7877,11 @@ sol 肯定也是这么大<img src="static/image/smiley/face2017/037.png" referre
 
 —— 来自 HUAWEI HBP-AL00, Android 12, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
 
+
+*****
+
+####  D.C.alFine  
+##### 25852#       发表于 2027-1-1 16:59
+
+至少华为的判断是好用的2t要在内部有一个8t做教学，你单拿2t顶大梁大概率就跟0813和更早的oa差不多
+
