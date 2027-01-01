@@ -7963,3 +7963,28 @@ Hugging Face 团队开源的 Pi Agent 扩展，从 2.8TB harness 轨迹分 ...</
 
 符合设定，毕竟oppi里主要都是脂肪<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  D.C.alFine  
+##### 25860#       发表于 2027-1-1 19:10
+
+dsh更新alpha2，增加以图搜图和以文搜图以及删除对话功能
+
+火鸡科学家可以重新出动了
+
+
+*****
+
+####  D.C.alFine  
+##### 25861#       发表于 2027-1-1 19:16
+
+<img src="https://img.stage1st.com/forum/202701/01/191615b4ayyyo722vvr2ve.webp" referrerpolicy="no-referrer">" src="static/image/common/none.gif" referrerpolicy="no-referrer">
+
+<strong>IMG_5507.webp</strong> (38.7 KB, 下载次数: 0)
+
+下载附件
+
+由手机上传
+2027-1-1 19:16 上传
+
