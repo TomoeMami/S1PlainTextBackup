@@ -1830,3 +1830,21 @@ blue321 发表于 2027-1-1 10:27@洛克萨斯 实战拿gself去推图，开了�
 实战拿gself去推图，开了技能后肉得不行机体加上3动机师真的很爽，多挨这一两枪手感真的很不一 ...</blockquote>
 <img src="static/image/smiley/face2017/245.png" referrerpolicy="no-referrer">我现在比较纠结是要不要给g本我喂一个齿轮
 
+
+*****
+
+####  Abomination  
+##### 5181#       发表于 2027-1-1 15:36
+
+300抽3小鸟2面具1完美背包，所有新的SSR都出了，UR船歪了两艘，最后换了限定船才知道这船真是垃圾，不会第一回合自动开技能。
+
+原本嫌弃新人类专用机船烂，想不到电光船更烂，不管了用齿轮突破到满星<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">之后九个月pvp币全用来存ur船齿轮等突破力44船<img src="https://stage1st.com/2b/static/image/smiley/face2017/019.png" referrerpolicy="no-referrer">
+
+<img src="https://img.stage1st.com/forum/202701/01/153047a8dgm410877s66d3.jpg" referrerpolicy="no-referrer">
+
+<strong>Screenshot_20270101_053832_com_bandainamcoent_gget_WW_UnityPlayerActivity.jpg</strong> (194.04 KB, 下载次数: 0)
+
+下载附件
+
+2027-1-1 15:30 上传
+

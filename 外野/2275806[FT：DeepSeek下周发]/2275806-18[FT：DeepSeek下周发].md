@@ -7789,3 +7789,28 @@ Hugging Face 团队开源的 Pi Agent 扩展，从 2.8TB harness 轨迹分 ...</
 
 ——来自 [S1 Orange](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2244111) 1.5.9beta
 
+
+*****
+
+####  kingtigerc  
+##### 25845#       发表于 2027-1-1 15:30
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70684770&amp;ptid=2275806" target="_blank">唯登诗树 发表于 2027-1-1 11:22</a>
+
+我是C站下的，这个用户传了一套各种模型用的
+
+https://civitai.red/user/spacejumper2021824 ...</blockquote>
+多谢多谢！
+
+
+*****
+
+####  御坂MKII  
+##### 25846#       发表于 2027-1-1 15:36
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70685608&amp;ptid=2275806" target="_blank">startraveller 发表于 2027-1-1 15:08</a>
+如果Grok 5 1.8T能有这个效果的话，国模还是能追一下的，就看数据质量了。</blockquote>
+sol 肯定也是这么大<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+
+—— 来自 Xiaomi 2608BPX34C, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
+
