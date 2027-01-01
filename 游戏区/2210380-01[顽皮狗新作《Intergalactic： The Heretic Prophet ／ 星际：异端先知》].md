@@ -3083,3 +3083,14 @@ https://www.resetera.com/threads/playstation-studios-ot52-playing-gta-unt ...</b
 
 这次的配乐也很期待啊， Trent Reznor&amp;Atticus Ross操刀
 
+
+*****
+
+####  ナルバレック  
+##### 298#       发表于 2027-1-1 22:26
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70685915&amp;ptid=2210380" target="_blank">ShiKi847 发表于 2027-1-1 16:25</a>
+
+7年一个游戏，还是太牛逼了，等着陶林裁员吧</blockquote>
+<img src="static/image/smiley/face2017/020.png" referrerpolicy="no-referrer">说起来这个陶琳还是个正经让海宁，都快爬到索尼集团老大了，可怕，吉田是平井嫡系财务，然后十时是吉田头号小弟，陶林又是十时最看重的人，真可能把棒交到她手上，囧
+

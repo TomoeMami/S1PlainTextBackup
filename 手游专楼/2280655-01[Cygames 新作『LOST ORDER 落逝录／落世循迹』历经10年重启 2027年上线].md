@@ -1861,3 +1861,27 @@ MetallicPlayer - 【LOST ORDERロストオーダー cβ】 べーたちほー [t
 
 这个主城跑图还是可以上桌的吧
 
+
+*****
+
+####  岸浪白野  
+##### 77#         楼主| 发表于 2027-1-1 22:18
+
+[LOST ORDER ロストオーダー 公式：あけましておめでとうございます！『LOST ORDER』は2027年リリース！]([https://x.com/lostorder_jp/status/2138833190085415067](https://x.com/lostorder_jp/status/2138833190085415067))
+
+<img src="https://img.stage1st.com/forum/202701/01/221901dvnemxasvifuzttk.jpg" referrerpolicy="no-referrer">" src="static/image/common/none.gif" width="800" zoomfile="https://img.stage1st.com/forum/202701/01/221901dvnemxasvifuzttk.jpg">
+
+<strong>1000024933.jpg</strong> (335.89 KB, 下载次数: 0)
+
+下载附件
+
+2027-1-1 22:19 上传
+
+<img src="https://img.stage1st.com/forum/202701/01/221655aj9xxbbvazxjxzbc.png" referrerpolicy="no-referrer">
+
+<strong>1000024935.png</strong> (1.51 MB, 下载次数: 0)
+
+下载附件
+
+2027-1-1 22:16 上传
+
