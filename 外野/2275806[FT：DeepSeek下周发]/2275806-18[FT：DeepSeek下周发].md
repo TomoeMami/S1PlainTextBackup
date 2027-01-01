@@ -7867,3 +7867,13 @@ sol 肯定也是这么大<img src="static/image/smiley/face2017/037.png" referre
 
 —— 来自 HONOR BRT-AN00, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
 
+
+*****
+
+####  qz66618  
+##### 25851#       发表于 2027-1-1 16:36
+
+1.8T也得看训练需要的语料大小和loop结构啊，你把这些因素算上就会发现需要的算力还是太多了
+
+—— 来自 HUAWEI HBP-AL00, Android 12, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
