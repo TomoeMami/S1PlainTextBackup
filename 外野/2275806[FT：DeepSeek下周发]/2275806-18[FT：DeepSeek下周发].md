@@ -7674,3 +7674,13 @@ gemini闭源一样会被人偷出去，最后还是掌握在私人手里，那�
 
 —— 来自 [S1Fun](https://s1fun.koalcat.com)
 
+
+*****
+
+####  moekyo  
+##### 25834#       发表于 2027-1-1 13:04
+
+[https://github.com/huggingface/oppi](https://github.com/huggingface/oppi)
+
+Hugging Face 团队开源的 Pi Agent 扩展，从 2.8TB harness 轨迹分析总结，仅用约 400 行代码（单文件 extension/oppi.ts），不换模型，只替换了 Pi 默认的 4 个工具和系统提示词，就把 Pi 在 Harness 排行榜上的平均解决率从 50.4% 提到了 53.6%（排名从并列第 5 跃升至并列第 1）。
+
