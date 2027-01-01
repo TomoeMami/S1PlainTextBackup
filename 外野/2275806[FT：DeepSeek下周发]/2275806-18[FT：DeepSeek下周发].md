@@ -7743,3 +7743,31 @@ Hugging Face 团队开源的 Pi Agent 扩展，从 2.8TB harness 轨迹分 ...</
 
 —— 来自 OnePlus PJZ110, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.3
 
+
+*****
+
+####  朵雅空咖  
+##### 25840#       发表于 2027-1-1 14:57
+
+在朋友圈看到一个对计算机应该不太熟悉的前同事，发了一个有6.3A高产生的山水墨画风格的动画，然后他来个一个“但同样的话，豆包生出的却是”呈上了豆包生产的一坨。一方面感叹现在洋订阅特别是GPT已经这么走进千家万户，但另一方面看到前同事搞这么一个对比，我不禁想打出一个问号
+
+
+*****
+
+####  moekyo  
+##### 25841#       发表于 2027-1-1 14:59
+
+你们这么熟悉罗马音是闹哪样.jpg<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+*****
+
+####  profr  
+##### 25842#       发表于 2027-1-1 14:59
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70685023&amp;ptid=2275806" target="_blank">明天不再有牛奶 发表于 2027-1-1 12:45</a>
+
+话说dot到底能干嘛？我一直没研究明白
+
+—— 来自 S1Fun</blockquote>
+额度分开计算的情况下，作为聊天对象和干活对象都蛮方便的。
+
