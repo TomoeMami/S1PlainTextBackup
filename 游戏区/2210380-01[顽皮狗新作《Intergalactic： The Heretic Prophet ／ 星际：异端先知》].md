@@ -3026,3 +3026,16 @@ Nate：仍计划于2027年末发售
 
 <img src="https://p.sda1.dev/36/77d8673b3042c7b655eb7a9fb7c6d33c/1000179582.jpg" referrerpolicy="no-referrer">
 
+
+*****
+
+####  ナルバレック  
+##### 292#       发表于 2027-1-1 14:26
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70610941&amp;ptid=2210380" target="_blank">Piano-Forest 发表于 2026-12-12 17:42</a>
+
+Nate：仍计划于2027年末发售
+
+https://www.resetera.com/threads/playstation-studios-ot52-playing-gta-unt ...</blockquote>
+我记得这两天传的好像是七八九月就发售，目前连实机PV都还没看到呢，不知道大仙贝又在搞什么飞机
+
