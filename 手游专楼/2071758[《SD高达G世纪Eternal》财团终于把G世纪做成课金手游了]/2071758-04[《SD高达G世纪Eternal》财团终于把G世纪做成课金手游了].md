@@ -1730,3 +1730,28 @@ ai很蠢的，这船丢技能和那些没自带mp的兄弟一样在第二回合�
 
 怪不得年底出了台海涅，原来教主今年又上红白
 
+
+*****
+
+####  一个陆仁贾  
+##### 5173#       发表于 2027-1-1 10:27
+
+被吞了？
+
+—— 来自 vivo V2608A, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.3
+
+*****
+
+####  blue321  
+##### 5174#       发表于 2027-1-1 10:27
+
+<blockquote>引用第5157楼洛克萨斯于2026-12-31 17:53发表的  :
+
+plok201 发表于 2026-12-31 16:57给命运一个然后收手呗，贝利用开发机，留着齿轮......</blockquote>
+[@洛克萨斯](https://stage1st.com/2b/home.php?mod=space&amp;uid=552651) 
+实战拿gself去推图，开了技能后肉得不行机体加上3动机师真的很爽，多挨这一两枪手感真的很不一样；也刚好给电光换上一个不错的五射输出手不亏了<img src="static/image/smiley/face2017/066.png" referrerpolicy="no-referrer">
+
+就是没捞到命运2希望后面不会影响太大<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">
+
+----发送自 [HONOR AGT-AN00,Android 15](http://stage1.5j4m.com/?1.52)
+
