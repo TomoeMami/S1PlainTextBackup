@@ -1802,3 +1802,18 @@ plok201 发表于 2026-12-31 16:57给命运一个然后收手呗，贝利用开�
 新年新气象~船就差 3 艘了</blockquote>
 牛逼<img src="static/image/smiley/face2017/101.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  blue321  
+##### 5179#       发表于 2027-1-1 13:15
+
+<blockquote>引用第5175楼captoon于2027-01-01 12:23发表的  :
+
+blue321 发表于 2027-1-1 10:27@洛克萨斯 实战拿gself去推图，开了技能后肉......</blockquote>
+@captoon
+
+这没办法，3万钻100抽口袋又空了<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">
+
+----发送自 [HONOR AGT-AN00,Android 15](http://stage1.5j4m.com/?1.52)
+
