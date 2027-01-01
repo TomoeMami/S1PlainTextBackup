@@ -7495,3 +7495,53 @@ qwen无限制版本
 
 破甲的ds应该不是本地部署吧？
 
+
+*****
+
+####  红炉灰  
+##### 25819#       发表于 2027-1-1 10:38
+
+发现本楼好像没人讨论oa两家的客户端遥测啊<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">
+这两天热度已经爆了
+
+—— 来自 samsung SM-S9310, Android 16, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
+
+*****
+
+####  红炉灰  
+##### 25820#       发表于 2027-1-1 10:40
+
+<img src="https://img.stage1st.com/forum/202701/01/104018vg3rjzh21eh0z1or.webp" referrerpolicy="no-referrer">" src="static/image/common/none.gif" referrerpolicy="no-referrer">
+
+<strong>me_ykrank_s1next_1798771218090_2.webp</strong> (134.5 KB, 下载次数: 0)
+
+下载附件
+
+2027-1-1 10:40 上传
+
+<img src="https://img.stage1st.com/forum/202701/01/104029ykk5asj1pdk8oka8.webp" referrerpolicy="no-referrer">" src="static/image/common/none.gif" referrerpolicy="no-referrer">
+
+<strong>me_ykrank_s1next_1798771229784_3.webp</strong> (106.1 KB, 下载次数: 0)
+
+下载附件
+
+2027-1-1 10:40 上传
+
+<img src="https://img.stage1st.com/forum/202701/01/104010lg9e7c6cpvwu3w9p.webp" referrerpolicy="no-referrer">" src="static/image/common/none.gif" referrerpolicy="no-referrer">
+
+<strong>me_ykrank_s1next_1798771210343_1.webp</strong> (112.79 KB, 下载次数: 0)
+
+下载附件
+
+2027-1-1 10:40 上传
+
+—— 来自 samsung SM-S9310, Android 16, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.1
+
+*****
+
+####  泰坦失足  
+##### 25821#       发表于 2027-1-1 10:41
+
+明天GPT又要重置了。Spy软件？ 什么Spy软件？Tibo就是我兄弟，就算他带上一个金属面具，开始用第三人称说“Tibo不是故意的”，我都会相信他的。
+
