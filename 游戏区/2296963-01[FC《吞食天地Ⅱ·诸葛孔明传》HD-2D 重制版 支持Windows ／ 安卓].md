@@ -1254,3 +1254,16 @@ hd版我刚通完一代，8倍经验+传国玉玺速通了一遍就够了。后�
 
 他是不会明白这帖子到底在喷什么了。
 
+
+*****
+
+####  Marseille  
+##### 75#       发表于 2027-1-1 13:38
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70682595&amp;ptid=2296963" target="_blank">十字军 发表于 2026-12-31 21:21</a>
+
+我看作者在b站激石计速杀最后的司马懿自证难度很低了。
+
+他是不会明白这帖子到底在喷什么了。 ...</blockquote>
+最新版搞了3个难度选择，已经算听劝了
+
