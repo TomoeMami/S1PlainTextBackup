@@ -3049,3 +3049,11 @@ https://www.resetera.com/threads/playstation-studios-ot52-playing-gta-unt ...</b
 
 这个大光头的选角观看看着这么奇怪的原因大概是这人一直演反派吧，而且是那种看着就让人不舒服的反派
 
+
+*****
+
+####  clover293  
+##### 294#       发表于 2027-1-1 16:13
+
+顽皮狗的游戏从神海3之后就都是上半年发售了，所以丝毫不怀疑他会延期到2028<img src="static/image/smiley/face2017/049.png" referrerpolicy="no-referrer">
+
