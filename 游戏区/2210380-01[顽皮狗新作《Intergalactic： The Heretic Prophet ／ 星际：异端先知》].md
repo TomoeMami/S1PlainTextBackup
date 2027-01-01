@@ -3057,3 +3057,11 @@ https://www.resetera.com/threads/playstation-studios-ot52-playing-gta-unt ...</b
 
 顽皮狗的游戏从神海3之后就都是上半年发售了，所以丝毫不怀疑他会延期到2028<img src="static/image/smiley/face2017/049.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  ShiKi847  
+##### 295#       发表于 2027-1-1 16:25
+
+7年一个游戏，还是太牛逼了，等着陶林裁员吧
+
