@@ -1763,3 +1763,31 @@ plok201 发表于 2026-12-31 16:57给命运一个然后收手呗，贝利用开�
 
 50抽毛都没，然后下个10连罗鸟拉一次出齐，这怕不是触发保底机制了……
 
+
+*****
+
+####  captoon  
+##### 5176#       发表于 2027-1-1 12:23
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70684598&amp;ptid=2071758" target="_blank">blue321 发表于 2027-1-1 10:27</a>
+
+@洛克萨斯 
+
+实战拿gself去推图，开了技能后肉得不行机体加上3动机师真的很爽，多挨这一两枪手感真的很不一 ...</blockquote>
+最好搞一台，主要为了鸟...还是很强的
+
+*****
+
+####  captoon  
+##### 5177#       发表于 2027-1-1 12:24
+
+<img src="https://img.stage1st.com/forum/202701/01/122355af36wmfkf6c3305t.png" referrerpolicy="no-referrer">
+
+<strong>13443242565404931.png</strong> (726.66 KB, 下载次数: 0)
+
+下载附件
+
+2027-1-1 12:23 上传
+
+新年新气象~船就差 3 艘了
+
