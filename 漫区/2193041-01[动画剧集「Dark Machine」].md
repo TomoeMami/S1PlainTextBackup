@@ -958,3 +958,18 @@ PV3：[https://youtu.be/Tvvs_SlUYgA](https://youtu.be/Tvvs_SlUYgA)
 后期打的挺爽的，几个招式和设备出来有些机战片场都不一定有，不过除了打戏，制作组注意力好像都在三人组 ...</blockquote>
 看完了，过去坑有些不填而只是用几个画面打发了是不太行，另外就是因为过去坑没填，牢妈这疯疯颠颠的形象有很多全靠猜了，反正估计不是争夺千鬼入魔了就是谁辜负了谁这种狗血事<img src="static/image/smiley/face2017/044.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  aptx8285144  
+##### 77#       发表于 2027-1-1 14:50
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70661360&amp;ptid=2193041" target="_blank">kos_mos 发表于 2026-12-26 01:12</a>
+
+阿鲁克才是女主，鲁德拉是给无辜海里增加借金的秋季四大恶女坏得很niconico都很不喜欢她。
+
+伊扎那变回来了 ...</blockquote>
+看了班固的英文别名确实是 Aluk更贴切，虽然我挺喜欢雅雨克这个翻译，<strong>资料设定Aluk还是失去了家人</strong>（不只是家庭），但作为黑暗机器人玩家才能被阿吉马认可，被委以重任，是游戏宣传方面偶像团队队长，好励志呀
+
+牢妈的问题是，过去几个镜头打发了，导致这么疯癫的动机确实不足，不够大概率是争夺千鬼过程中被刺激到了什么（
+
