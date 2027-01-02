@@ -8483,3 +8483,24 @@ Grok5出了，要用开源教育业界的马大善人Grok3到现在还没开源�
 
 6.3是不是有点儿降智了，好像没有一开始那么强
 
+
+*****
+
+####  空き地卯木  
+##### 25902#       发表于 2027-1-2 10:25
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70688667&amp;ptid=2275806" target="_blank">朵雅空咖 发表于 2027-1-2 10:03</a>
+6.3是不是有点儿降智了，好像没有一开始那么强</blockquote>
+说是要灰测了 编程任务感受不是特别明显 但是对着多角度照片建模任务确实能感觉到明显的下滑
+哎 稳定的工作流可能还是得等开源突破了
+
+*****
+
+####  bartholo4  
+##### 25903#       发表于 2027-1-2 10:26
+
+antigravity 又重置了 还是不延后自然重置时间
+今天一天得蹬完一周的额度<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
+
+—— 来自 Xiaomi M332BF, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
+
