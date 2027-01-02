@@ -8775,3 +8775,14 @@ GPT ...</blockquote>
 
 google photo和google drive存了十几年快2tb的数据，对我来说ai pro就是白送的
 
+
+*****
+
+####  startraveller  
+##### 25927#       发表于 2027-1-2 18:47
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70690224&amp;ptid=2275806" target="_blank">右手+a片=青春 发表于 2027-1-2 17:11</a>
+因为我确实需要colab来部署视频和语音模型，还有flow的banana3和视频能力，所以对我来说是真的很香。
+GPT ...</blockquote>
+现在Colab很难抢到卡，Flow的视频也是路边一条了
+
