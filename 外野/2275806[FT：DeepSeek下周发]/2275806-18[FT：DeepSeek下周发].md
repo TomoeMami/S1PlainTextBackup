@@ -8673,3 +8673,16 @@ pi-roam真的很好玩，求求你们都去玩
 
 Qwen 35B 不是 MoE 吗，怎么变成稠密了<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  qwased  
+##### 25918#       发表于 2027-1-2 14:23
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70688297&amp;ptid=2275806" target="_blank">lowezack 发表于 2027-1-2 05:50</a>
+
+Edit返回diff没啥用，浪费token，特别是强模型。</blockquote>
+也不是完全没用，对于大肥鱼这种甚至会edit插错行的啥子模型，可以让他第一时间发现问题（分析了昨天十几个会话出现了两次<img src="static/image/smiley/face2017/037.png" referrerpolicy="no-referrer">）
+
+不过成本也确实很高
+
