@@ -8552,3 +8552,17 @@ antigravity 又重置了 还是不延后自然重置时间
 
 我感觉也降智了。。。改个 drawio 不走编码直接改非得让我开 computer use。。。。。。<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  紧那罗  
+##### 25909#       发表于 2027-1-2 11:43
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70687811&amp;ptid=2275806" target="_blank">hugosol 发表于 2027-1-1 23:31</a>
+pi-roam真的很好玩，求求你们都去玩
+
+这几天Tibo送的额度一半都花在搭pi-roam的基建上，现在弄了tailscale远 ...</blockquote>
+可这个其实和用不用roam也没关系
+用任何支持remote的ade都可以
+其实这里面麻烦的是要做环境隔离，我给家里人搭了各自的独立环境，占了我服务器不少内存<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">
+
