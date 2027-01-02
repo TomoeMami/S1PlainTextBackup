@@ -8645,3 +8645,23 @@ pi-roam真的很好玩，求求你们都去玩
 这几天Tibo送的额度一半都花在搭pi-roam的基建上，现在弄了tailscale远 ...</blockquote>
 有点没理解，我以为pi-roam是类似orca那种，智能体编排工具，结果看宣传目的是解决团队协作？那对个人开发者有什么特别的吗
 
+
+*****
+
+####  hugosol  
+##### 25916#       发表于 2027-1-2 13:12
+
+ 本帖最后由 hugosol 于 2027-1-2 13:13 编辑 
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70689290&amp;ptid=2275806" target="_blank">zy450 发表于 2027-1-2 12:55</a>
+
+有点没理解，我以为pi-roam是类似orca那种，智能体编排工具，结果看宣传目的是解决团队协作？那对个人开 ...</blockquote>
+团队协作只是新特性之一
+
+总之Pi的作者就是把他觉得很酷的一些新特性都放到底层架构里了，你可以不用但不能没有<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">
+
+核心还是像Pi一样许愿式做插件，不过这次的插件你可以想象成在一个平台上做的APP，你可以做成一个人用的，也可以做成多人一起协作的
+
+跟orca定位应该差别蛮大的，虽然orca能做的功能，你用pi roam应该也能靠许愿实现出来，我记得发布第一天就有个老哥说他把T3搬到pi roam上了（
+
+我也想过把自己工作流搬上去，但是想想还是太麻烦了，不过用来补足一些边边角角的小需求挺好，比如我现在就在pi-roam做了个待办清单，一边用一边改，想要什么就一句话让它自己调整，反正就是些没什么技术含量的小工具，我也懒得用开发流程去折腾，直接在pi-roam上许愿挺好的
+

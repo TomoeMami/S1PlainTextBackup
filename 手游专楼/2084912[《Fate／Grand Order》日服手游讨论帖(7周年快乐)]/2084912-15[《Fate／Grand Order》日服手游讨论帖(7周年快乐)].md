@@ -2246,3 +2246,11 @@ MuMu-20261231-231303-408.jpg
 可是非洲人一年出的新5星数量还不及萌新的一半!</blockquote>
 <img src="static/image/smiley/face2017/035.png" referrerpolicy="no-referrer">3000石 四舍五入就是1000个5星！
 
+
+*****
+
+####  alucardcz  
+##### 22129#       发表于 2027-1-2 13:15
+
+<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">这任务越来越烦了。。有点懒得作了 反正也没有东西能换
+
