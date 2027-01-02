@@ -8750,3 +8750,20 @@ Google的200刀套餐如果只用编程Harness的配额，那是所有大厂里�
 GPT对我的工作基本上没什么帮助。
 Grok5如果3D能力真和他吹的那样牛逼可以考虑给哈基米打下手。    [Re:Source](https://stage1st.com/2b/thread-2275277-1-1.html)
 
+
+*****
+
+####  andychen  
+##### 25925#       发表于 2027-1-2 17:22
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70690224&amp;ptid=2275806" target="_blank">右手+a片=青春 发表于 2027-1-2 17:11</a>
+
+因为我确实需要colab来部署视频和语音模型，还有flow的banana3和视频能力，所以对我来说是真的很香。
+
+GPT ...</blockquote>
+前面还漏了Drive的30TB网盘
+
+我个人的项目现在需要用到SST,TTS,Decision Model,Embbding Model,未来还可能要引入文生图和文生视频的能力。虽然单个领域可能不是最好，但只有Google一家能提供所有这些模型的API服务，还有Colab能提供广泛的第三方模型推理能力
+
+我觉得对于希望探索更多综合能力可能性的开发者来说Google AI是最好的套餐
+
