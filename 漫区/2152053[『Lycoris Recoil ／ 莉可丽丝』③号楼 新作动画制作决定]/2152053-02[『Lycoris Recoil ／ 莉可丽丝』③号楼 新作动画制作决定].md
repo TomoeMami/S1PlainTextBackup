@@ -11,3 +11,13 @@
 ちさと
 <img src="https://p.sda1.dev/36/0132a395f036d437ebd7f0dbfc7dee89/1000179643.jpg" referrerpolicy="no-referrer">
 
+
+*****
+
+####  qz66618  
+##### 2575#       发表于 2027-1-2 11:59
+
+这是千束拍的照吗，这角度怎么选的<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">
+
+—— 来自 HUAWEI HBP-AL00, Android 12, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
