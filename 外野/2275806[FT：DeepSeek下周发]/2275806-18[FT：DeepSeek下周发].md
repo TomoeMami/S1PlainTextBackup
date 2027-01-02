@@ -8523,3 +8523,14 @@ antigravity 又重置了 还是不延后自然重置时间
 果然大睡理论是对的，阿里这就放出了基于qwen35b的skydive，再过几周ai全自动玩游戏就可以达成了，6.1Terra ...</blockquote>
 阿里 Accio 团队的SkyCUA？ 那还得继续睡，不是Qwen本体工作室发布的，都靠不住。让AI没事时候试了各种GRPO变体，特别是号称自己更适配qwen小模型和Moe的。结果发现只有Qwen自己提出的SAPO优于GRPO和各种变体。
 
+
+*****
+
+####  heemoon  
+##### 25906#       发表于 2027-1-2 10:48
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70688749&amp;ptid=2275806" target="_blank">bartholo4 发表于 2027-1-2 10:26</a>
+antigravity 又重置了 还是不延后自然重置时间
+今天一天得蹬完一周的额度</blockquote>
+从早上爬起来就开始蹬，我觉得应该立法禁止在双休日和节假日重置额度，还有为什么那些公司都不爱发重置卡<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">
+
