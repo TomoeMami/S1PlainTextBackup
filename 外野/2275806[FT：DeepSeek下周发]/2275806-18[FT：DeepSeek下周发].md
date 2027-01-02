@@ -8576,3 +8576,30 @@ pi-roam真的很好玩，求求你们都去玩
 你本地部署一个稠密35b的模型跑实时运算的负载还想打游戏？</blockquote>
 自然会有第三方云厂商部署的，办公自动化神器
 
+
+*****
+
+####  hugosol  
+##### 25911#       发表于 2027-1-2 12:19
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70688976&amp;ptid=2275806" target="_blank">紧那罗 发表于 2027-1-2 11:43</a>
+
+可这个其实和用不用roam也没关系
+
+用任何支持remote的ade都可以
+
+其实这里面麻烦的是要做环境隔离，我给家 ...</blockquote>
+Pi roam底层就有多人对话权限管理这些架构嘛，整个产品就是围绕快速构筑应用/工作流然后分享给别人用去设计的，很多东西不同方法都可以实现但用起来（搭起来）总归没那么丝滑
+
+我也只是举一个最简单的例子，不过感觉这个玩意还是太未来可期了，除非能有龙虾那种热度否则没法推广出去让普通人也来尝试一下（只能像mario和armin一样强行安利家里人去用<img src="static/image/smiley/face2017/066.png" referrerpolicy="no-referrer">
+
+
+*****
+
+####  紧那罗  
+##### 25912#       发表于 2027-1-2 12:25
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70689131&amp;ptid=2275806" target="_blank">hugosol 发表于 2027-1-2 12:19</a>
+Pi roam底层就有多人对话权限管理这些架构嘛，整个产品就是围绕快速构筑应用/工作流然后分享给别人用去设 ...</blockquote>
+不过我是感觉roam这个把群聊接进来模式并没有改变当前LLM还是以1对1对话为核心的结构，不是很有吸引力，姑且再观望观望<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">
+
