@@ -8504,3 +8504,11 @@ antigravity 又重置了 还是不延后自然重置时间
 
 —— 来自 Xiaomi M332BF, Android 17, [鹅球](https://www.pgyer.com/GcUxKd4w) v4.1.4
 
+
+*****
+
+####  lilisipis  
+##### 25904#       发表于 2027-1-2 10:31
+
+果然大睡理论是对的，阿里这就放出了基于qwen35b的skydive，再过几周ai全自动玩游戏就可以达成了，6.1Terra做玩手游的基座还是奢侈了点，坐等开源部署了
+
