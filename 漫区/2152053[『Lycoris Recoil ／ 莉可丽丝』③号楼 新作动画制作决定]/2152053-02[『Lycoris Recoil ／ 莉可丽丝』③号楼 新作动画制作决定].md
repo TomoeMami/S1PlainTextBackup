@@ -21,3 +21,11 @@
 
 —— 来自 HUAWEI HBP-AL00, Android 12, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
 
+
+*****
+
+####  osore  
+##### 2576#       发表于 2027-1-2 12:34
+
+<img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">贵在真实
+
