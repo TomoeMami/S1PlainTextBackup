@@ -29,3 +29,11 @@
 
 <img src="static/image/smiley/face2017/067.png" referrerpolicy="no-referrer">贵在真实
 
+
+*****
+
+####  蒜人  
+##### 2577#       发表于 2027-1-2 13:55
+
+致敬芙莉莲<img src="static/image/smiley/face2017/174.png" referrerpolicy="no-referrer">
+
