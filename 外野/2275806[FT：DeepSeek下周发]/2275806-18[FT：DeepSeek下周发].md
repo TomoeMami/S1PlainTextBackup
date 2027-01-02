@@ -8566,3 +8566,13 @@ pi-roam真的很好玩，求求你们都去玩
 用任何支持remote的ade都可以
 其实这里面麻烦的是要做环境隔离，我给家里人搭了各自的独立环境，占了我服务器不少内存<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">
 
+
+*****
+
+####  lilisipis  
+##### 25910#       发表于 2027-1-2 11:53
+
+<blockquote>tillnight 发表于 2027-1-2 11:21
+你本地部署一个稠密35b的模型跑实时运算的负载还想打游戏？</blockquote>
+自然会有第三方云厂商部署的，办公自动化神器
+

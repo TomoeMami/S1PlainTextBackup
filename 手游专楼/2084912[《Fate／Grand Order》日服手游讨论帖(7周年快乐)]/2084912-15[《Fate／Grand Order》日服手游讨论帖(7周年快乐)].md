@@ -2235,3 +2235,14 @@ MuMu-20261231-231303-408.jpg
 豹豹太欧了 萌新什么时候也能和豹豹一样欧</blockquote>
 <img src="static/image/smiley/face2017/125.png" referrerpolicy="no-referrer">可是非洲人一年出的新5星数量还不及萌新的一半!
 
+
+*****
+
+####  alucardcz  
+##### 22128#       发表于 2027-1-2 11:48
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70687922&amp;ptid=2084912" target="_blank">森兰丸 发表于 2027-1-1 23:58</a>
+
+可是非洲人一年出的新5星数量还不及萌新的一半!</blockquote>
+<img src="static/image/smiley/face2017/035.png" referrerpolicy="no-referrer">3000石 四舍五入就是1000个5星！
+
