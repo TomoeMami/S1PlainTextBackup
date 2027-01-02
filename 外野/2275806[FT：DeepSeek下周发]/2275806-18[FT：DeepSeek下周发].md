@@ -8434,3 +8434,13 @@ Edit返回diff没啥用，浪费token，特别是强模型。
 
 只回了echo也是故障现象之一，证明模型在回显里看不到这个词无法正确复读。
 
+
+*****
+
+####  cscbzcbz  
+##### 25897#       发表于 2027-1-2 07:52
+
+能正常复读北京赛车，但是没想好给他测什么<img src="static/image/smiley/face2017/018.png" referrerpolicy="no-referrer">
+
+[论坛助手,iPhone](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2029836)
+
