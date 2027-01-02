@@ -8465,3 +8465,13 @@ Edit返回diff没啥用，浪费token，特别是强模型。
 
 Grok5出了，要用开源教育业界的马大善人Grok3到现在还没开源呢。不如Qwen4-35B-A3B的东西，还在藏<img src="static/image/smiley/face2017/004.gif" referrerpolicy="no-referrer">
 
+
+*****
+
+####  哈尔路尼亚  
+##### 25900#       发表于 2027-1-2 09:53
+
+为什么我用astra6.3开高，依然跟个弱智一样，让他生成个快捷键展示图都做不好<img src="static/image/smiley/face2017/002.png" referrerpolicy="no-referrer">还喜欢没做完就停下来，自己生成的网页还跟我说没权限看
+
+—— 来自 LENOVO TB371FC, Android 14, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
