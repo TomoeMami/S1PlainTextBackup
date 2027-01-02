@@ -8710,3 +8710,29 @@ kyCUA 论文有说 9B 版本，但是没有放出来<img src="static/image/smile
 
 大家对哈基米的使用体验如何？
 
+
+*****
+
+####  右手+a片=青春  
+##### 25922#       发表于 2027-1-2 16:59
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70689930&amp;ptid=2275806" target="_blank">朵雅空咖 发表于 2027-1-2 16:08</a>
+大家对哈基米的使用体验如何？</blockquote>
+neon这两天有点降智了，完全没有两周前那种丝滑的感觉。
+carbon倒是还好，就是容易过度思考，而且挺烧额度的（我是ultra5x），主要用来做3D游戏开发，不是今天重置额度了我都打算去升20x了。    [Re:Source](https://stage1st.com/2b/thread-2275277-1-1.html)
+
+
+*****
+
+####  andychen  
+##### 25923#       发表于 2027-1-2 17:06
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70690162&amp;ptid=2275806" target="_blank">右手+a片=青春 发表于 2027-1-2 16:59</a>
+
+neon这两天有点降智了，完全没有两周前那种丝滑的感觉。
+
+carbon倒是还好，就是容易过度思考，而且挺烧额 ...</blockquote>
+Google的200刀套餐如果只用编程Harness的配额，那是所有大厂里最垃圾的
+
+如果把GCP的100刀，Colab的6000配额，Flow的杂七杂八还有Youtube Premium全部利用起来，那是所有大厂里最香的
+
