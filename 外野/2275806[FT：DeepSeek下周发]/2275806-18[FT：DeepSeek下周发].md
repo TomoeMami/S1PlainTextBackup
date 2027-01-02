@@ -8632,3 +8632,16 @@ Pi roam底层就有多人对话权限管理这些架构嘛，整个产品就是�
 自然会有第三方云厂商部署的，办公自动化神器</blockquote>
 冷知识，qwen27b是27b的激活参数稠密模型，激活参数比41f还大，千问自己的api定价就比ds的41f高。总参小只是有本地部署可能，不是他大规模部署便宜。
 
+
+*****
+
+####  zy450  
+##### 25915#       发表于 2027-1-2 12:55
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70687811&amp;ptid=2275806" target="_blank">hugosol 发表于 2027-1-1 23:31</a>
+
+pi-roam真的很好玩，求求你们都去玩
+
+这几天Tibo送的额度一半都花在搭pi-roam的基建上，现在弄了tailscale远 ...</blockquote>
+有点没理解，我以为pi-roam是类似orca那种，智能体编排工具，结果看宣传目的是解决团队协作？那对个人开发者有什么特别的吗
+
