@@ -8512,3 +8512,14 @@ antigravity 又重置了 还是不延后自然重置时间
 
 果然大睡理论是对的，阿里这就放出了基于qwen35b的skydive，再过几周ai全自动玩游戏就可以达成了，6.1Terra做玩手游的基座还是奢侈了点，坐等开源部署了
 
+
+*****
+
+####  泰坦失足  
+##### 25905#       发表于 2027-1-2 10:39
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70688768&amp;ptid=2275806" target="_blank">lilisipis 发表于 2027-1-2 10:31</a>
+
+果然大睡理论是对的，阿里这就放出了基于qwen35b的skydive，再过几周ai全自动玩游戏就可以达成了，6.1Terra ...</blockquote>
+阿里 Accio 团队的SkyCUA？ 那还得继续睡，不是Qwen本体工作室发布的，都靠不住。让AI没事时候试了各种GRPO变体，特别是号称自己更适配qwen小模型和Moe的。结果发现只有Qwen自己提出的SAPO优于GRPO和各种变体。
+
