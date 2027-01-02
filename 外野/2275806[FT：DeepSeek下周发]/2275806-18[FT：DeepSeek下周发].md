@@ -8702,3 +8702,11 @@ Edit返回diff没啥用，浪费token，特别是强模型。</blockquote>
 
 kyCUA 论文有说 9B 版本，但是没有放出来<img src="static/image/smiley/face2017/004.gif" referrerpolicy="no-referrer">
 
+
+*****
+
+####  朵雅空咖  
+##### 25921#       发表于 2027-1-2 16:08
+
+大家对哈基米的使用体验如何？
+
