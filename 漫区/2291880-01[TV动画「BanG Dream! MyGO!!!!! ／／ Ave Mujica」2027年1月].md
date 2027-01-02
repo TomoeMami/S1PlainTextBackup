@@ -1767,3 +1767,62 @@ BD Remux 为 1080p/23.976fps，视频码率约29.5Mbps（约B站的18倍）；�
 
        [https://anime.bang-dream.com/mygo-avemujica/special/post-01/](https://anime.bang-dream.com/mygo-avemujica/special/post-01/)
 
+
+*****
+
+####  堀内爱里衣  
+##### 75#       发表于 2027-1-2 09:10
+
+       
+
+<img src="https://img.stage1st.com/forum/202701/02/091046dtzhk6hkkmb6jpmp.png" referrerpolicy="no-referrer">
+
+<strong>人物关系图05_AveMujica_截至第10集.png</strong> (1.95 MB, 下载次数: 0)
+
+下载附件
+
+2027-1-2 09:10 上传
+
+       
+
+<img src="https://img.stage1st.com/forum/202701/02/091042j31r9spmm3l9k5e2.png" referrerpolicy="no-referrer">
+
+<strong>2027-01-02_07-49-41.png</strong> (1.51 MB, 下载次数: 0)
+
+下载附件
+
+2027-1-2 09:10 上传
+
+       [https://x.com/bang_dream_info/status/2139098083569152505](https://x.com/bang_dream_info/status/2139098083569152505)
+
+       [https://anime.bang-dream.com/mygo-avemujica/special/post-01/](https://anime.bang-dream.com/mygo-avemujica/special/post-01/)
+
+*****
+
+####  堀内爱里衣  
+##### 76#       发表于 2027-1-2 09:11
+
+       
+
+<img src="https://img.stage1st.com/forum/202701/02/091131squ999qkqpemc9ua.png" referrerpolicy="no-referrer">
+
+<strong>人物关系图06_丰川家与三角家_AveMujica截至第11集.png</strong> (1.3 MB, 下载次数: 0)
+
+下载附件
+
+2027-1-2 09:11 上传
+
+       
+
+<img src="https://img.stage1st.com/forum/202701/02/091128ssegs4e6scqds16g.png" referrerpolicy="no-referrer">
+
+<strong>2027-01-02_07-51-10.png</strong> (1.34 MB, 下载次数: 0)
+
+下载附件
+
+2027-1-2 09:11 上传
+
+       [https://x.com/bang_dream_info/status/2139105633756704839](https://x.com/bang_dream_info/status/2139105633756704839)
+
+       [https://anime.bang-dream.com/mygo-avemujica/special/post-01/](https://anime.bang-dream.com/mygo-avemujica/special/post-01/)
+

@@ -8444,3 +8444,16 @@ Edit返回diff没啥用，浪费token，特别是强模型。
 
 [论坛助手,iPhone](https://stage1st.com/2b/forum.php?mod=viewthread&amp;tid=2029836)
 
+
+*****
+
+####  宅男的爱  
+##### 25898#       发表于 2027-1-2 09:13
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70688366&amp;ptid=2275806" target="_blank">cscbzcbz 发表于 2027-1-2 07:52</a>
+
+能正常复读北京赛车，但是没想好给他测什么
+
+论坛助手,iPhone</blockquote>
+当然是傻x鸟蹬自行车啊！
+
