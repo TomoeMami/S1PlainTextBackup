@@ -8603,3 +8603,32 @@ Pi roam底层就有多人对话权限管理这些架构嘛，整个产品就是�
 Pi roam底层就有多人对话权限管理这些架构嘛，整个产品就是围绕快速构筑应用/工作流然后分享给别人用去设 ...</blockquote>
 不过我是感觉roam这个把群聊接进来模式并没有改变当前LLM还是以1对1对话为核心的结构，不是很有吸引力，姑且再观望观望<img src="static/image/smiley/face2017/009.gif" referrerpolicy="no-referrer">
 
+
+*****
+
+####  hugosol  
+##### 25913#       发表于 2027-1-2 12:39
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70689164&amp;ptid=2275806" target="_blank">紧那罗 发表于 2027-1-2 12:25</a>
+
+不过我是感觉roam这个把群聊接进来模式并没有改变当前LLM还是以1对1对话为核心的结构，不是很有吸引力， ...</blockquote>
+是这样的，你要是已经有调教好的agent那肯定还是比从头在上面搭一遍基建要顺手
+
+所以这玩意其实定位有点尴尬，已经在用agent的人会觉得用不上，不会用的人又觉得这东西太复杂了
+
+不过光是看架构和交互设计就有挺多有意思的地方的
+
+比如Pi roam的应用原生就考虑设计成可以用文字直接操作界面，我之前就一直觉得未来的app就应该是这样的
+
+基本就是啥新特性都想兼容，最后做出来非常复杂的玩意，有点agent界rust的味道了<img src="static/image/smiley/face2017/066.png" referrerpolicy="no-referrer">
+
+
+*****
+
+####  tillnight  
+##### 25914#       发表于 2027-1-2 12:46
+
+<blockquote>lilisipis 发表于 2027-1-2 11:53
+自然会有第三方云厂商部署的，办公自动化神器</blockquote>
+冷知识，qwen27b是27b的激活参数稠密模型，激活参数比41f还大，千问自己的api定价就比ds的41f高。总参小只是有本地部署可能，不是他大规模部署便宜。
+

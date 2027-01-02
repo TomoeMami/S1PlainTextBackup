@@ -1881,3 +1881,13 @@ bgo反正我是放一段时间不玩，再登上去抽一抽基本上几十抽�
 
 还有更高的级别吗?
 
+
+*****
+
+####  shimotsuki14  
+##### 48544#       发表于 2027-1-2 12:47
+
+什么叫两个福袋都是+1啊<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
+
+—— 来自 OPPO PKJ110, Android 17, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
+
