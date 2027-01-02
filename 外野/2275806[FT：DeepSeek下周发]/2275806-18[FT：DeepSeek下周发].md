@@ -8736,3 +8736,17 @@ Google的200刀套餐如果只用编程Harness的配额，那是所有大厂里�
 
 如果把GCP的100刀，Colab的6000配额，Flow的杂七杂八还有Youtube Premium全部利用起来，那是所有大厂里最香的
 
+
+*****
+
+####  右手+a片=青春  
+##### 25924#       发表于 2027-1-2 17:11
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70690196&amp;ptid=2275806" target="_blank">andychen 发表于 2027-1-2 17:06</a>
+Google的200刀套餐如果只用编程Harness的配额，那是所有大厂里最垃圾的
+
+如果把GCP的100刀，Colab的6000配 ...</blockquote>
+因为我确实需要colab来部署视频和语音模型，还有flow的banana3和视频能力，所以对我来说是真的很香。
+GPT对我的工作基本上没什么帮助。
+Grok5如果3D能力真和他吹的那样牛逼可以考虑给哈基米打下手。    [Re:Source](https://stage1st.com/2b/thread-2275277-1-1.html)
+
