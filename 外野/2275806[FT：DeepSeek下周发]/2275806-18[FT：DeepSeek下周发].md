@@ -8544,3 +8544,11 @@ antigravity 又重置了 还是不延后自然重置时间
 果然大睡理论是对的，阿里这就放出了基于qwen35b的skydive，再过几周ai全自动玩游戏就可以达成了，6.1Terra ...</blockquote>
 你本地部署一个稠密35b的模型跑实时运算的负载还想打游戏？
 
+
+*****
+
+####  HazukiShion  
+##### 25908#       发表于 2027-1-2 11:36
+
+我感觉也降智了。。。改个 drawio 不走编码直接改非得让我开 computer use。。。。。。<img src="static/image/smiley/face2017/001.png" referrerpolicy="no-referrer">
+
