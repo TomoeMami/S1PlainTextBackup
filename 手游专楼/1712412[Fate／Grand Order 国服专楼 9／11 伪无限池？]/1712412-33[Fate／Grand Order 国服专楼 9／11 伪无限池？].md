@@ -1891,3 +1891,22 @@ bgo反正我是放一段时间不玩，再登上去抽一抽基本上几十抽�
 
 —— 来自 OPPO PKJ110, Android 17, [鹅球](https://www.pgyer.com/xfPejhuq) v4.1.2-alpha
 
+
+*****
+
+####  霄度天  
+##### 48545#       发表于 2027-1-2 17:42
+
+我真的现在在想不如加1得了，分别出了高杉晋作和出云阿国俩个对应福袋里最拉的绿卡<img src="static/image/smiley/face2017/152.png" referrerpolicy="no-referrer">。
+
+
+*****
+
+####  史艳文  
+##### 48546#       发表于 2027-1-2 17:44
+
+<blockquote><a href="httphttps://stage1st.com/2b/forum.php?mod=redirect&amp;goto=findpost&amp;pid=70687874&amp;ptid=1712412" target="_blank">khxooo 发表于 2027-1-1 23:45</a>
+
+算是周回卡吧，虽然被娄西爆了，但是起码可以换着来用。</blockquote>
+看了一下技能，分别是技能卡性能提升、群冲、群体宝威，感觉还能当个buff机
+
