@@ -8457,3 +8457,11 @@ Edit返回diff没啥用，浪费token，特别是强模型。
 论坛助手,iPhone</blockquote>
 当然是傻x鸟蹬自行车啊！
 
+
+*****
+
+####  泰坦失足  
+##### 25899#       发表于 2027-1-2 09:39
+
+Grok5出了，要用开源教育业界的马大善人Grok3到现在还没开源呢。不如Qwen4-35B-A3B的东西，还在藏<img src="static/image/smiley/face2017/004.gif" referrerpolicy="no-referrer">
+
