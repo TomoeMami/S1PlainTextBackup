@@ -8694,3 +8694,11 @@ Edit返回diff没啥用，浪费token，特别是强模型。</blockquote>
 
 6.3 Astra出来后，用了下发现不错，从5.5 Opus换成了Astra。现在OpenAI不频繁重置了，试了下6.3 Astra之后才出的Opus 5.6，咋啥问题都能触发安全警报啊，Sonnet 5.6也是动不动安全警报。GPT在5.X时代动不动安全警报，现在都是一边说”你说的XX设计我不能完成，但是其他活我能继续干“一边继续干活。
 
+
+*****
+
+####  moekyo  
+##### 25920#       发表于 2027-1-2 14:52
+
+kyCUA 论文有说 9B 版本，但是没有放出来<img src="static/image/smiley/face2017/004.gif" referrerpolicy="no-referrer">
+
