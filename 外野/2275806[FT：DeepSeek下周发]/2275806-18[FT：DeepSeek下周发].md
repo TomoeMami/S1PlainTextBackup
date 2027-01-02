@@ -8534,3 +8534,13 @@ antigravity 又重置了 还是不延后自然重置时间
 今天一天得蹬完一周的额度</blockquote>
 从早上爬起来就开始蹬，我觉得应该立法禁止在双休日和节假日重置额度，还有为什么那些公司都不爱发重置卡<img src="static/image/smiley/face2017/068.png" referrerpolicy="no-referrer">
 
+
+*****
+
+####  tillnight  
+##### 25907#       发表于 2027-1-2 11:21
+
+<blockquote>lilisipis 发表于 2027-1-2 10:31
+果然大睡理论是对的，阿里这就放出了基于qwen35b的skydive，再过几周ai全自动玩游戏就可以达成了，6.1Terra ...</blockquote>
+你本地部署一个稠密35b的模型跑实时运算的负载还想打游戏？
+
